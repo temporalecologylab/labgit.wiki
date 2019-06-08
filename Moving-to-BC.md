@@ -1,4 +1,6 @@
-Some of the below is taken from info Lizzie received when moving to Vancouver as a postdoc in 2012.
+_Some of the below is taken from info Lizzie received when moving to Vancouver as a postdoc in 2012. Thanks to all those who prepared and shared that document with me! It also means much of the focus is on US folk moving for a postdoc in Canada ... so hopefully this will change over time..._
+
+**Please update this page with your experiences and info!**
 
 ## I.  Work permit
 
@@ -30,4 +32,53 @@ Also, if you aren’t used to the Northwest climate in the winter, be very wary 
 
 Info on your rights as a renter and more [can be found here](https://www2.gov.bc.ca/gov/content/housing-tenancy/residential-tenancies)
 
+## III.  Car, insurance, & licensing
+
+If you are a temporary visitor to Canada and will regularly return to the US by car, and your US insurance company is willing to insure your vehicle in Canada, you may have no worries.  However, you should check. When Lizzie was a postdoc and on Geico, she called, explained she was taking a two-year contract in BC and planned to move back to California/the States after; they said it was fine (but Lizzie has heard others are not so lucky). 
+
+Cars can be temporarily imported without paying duty.  This means that the car may not be sold in Canada, but will be licensed and insured here.  To do this, you need to have your letter of invitation or work permit in hand at the border.  You’ll fill out a “form 1, section 16”.  (This is not a common procedure at customs, so it might help things if you know to ask for this).  Your car will need a federal inspection, which is available at many mechanics, including Canada tire.  This is different, and more lenient, than the provincial inspection.  (We had good success with a mechanic at the corner of Main and King Edward).  Your car will need daytime running lights if it does not already have them and is a 1998 model year or newer.  Small mechanical problems (eg cracked windshield) will be required to be repaired.  Inspection cost is around $100 if there are no problems to fix.  (If your car is sufficiently old, it is exempt from these requirements).
+
+Next, you will need to register and insure your car.  BC has a government insurance monopoly (ICBC) which handles insurance and registration.  You will need your inspection report, your current US title, and your current US registration.  You will also need a letter from your US insurer giving your claims history.  The language is very important!  The letter must meet the requirements below exactly:  slight deviations will result in needing a new letter.  “No losses” will not be viewed as the same as “no at-fault claims”.  See http://www.icbc.com/insurance/.   This letter is valuable:  you receive a 5% discount for every year without an “at-fault claim”, up to eight years max.  Even with 8 years of discount, insurance in BC is still expensive (eg $1400 for a six year old Toyota Corolla for liability, comprehensive and collision).  
+
+**You will not get your US title back. ** BC does not issue an equivalent document, only a registration, so you will need a replacement title upon your return to the US.
+
+_Can newcomers to B.C. get a discount? _
+If you are new to the province, you can qualify for Claim-Rated Scale discounts. You need a letter from your previous insurance company(ies) on company letterhead verifying your claims history for up to 8 years before your move here. The letter(s) must include: 
+* The name of the policy holder
+* The names of any listed drivers on the policy
+* The policy number
+* The period of time during which you had coverage, and the dates of any at-fault claims
+Give the letter(s) to your Autoplan broker when you apply for your insurance. If you are returning to B.C. after having lived here at some other time since 1986, your claims history here will also be considered, along with your more recent history. 
+
+_Can you bring the letter in later?_
+If you don't have a letter when you first buy your insurance, you must pay the base rate for your premium. However, you can apply for a discount later if you get a letter verifying your claim-free record. 
+There's a $20 processing fee if you bring in the letter after you've bought your insurance. 
+You have up to 6 months to give ICBC a letter proving your discount eligibility. 
+
+_Driver’s license_
+If you have a valid US license and have had it for more than a year, getting your BC license is easy.  You must pass a vision test, pay a fee, and turn in your US license; sometimes it seems there is a short oral exam (long ago, some mentioned a written exam).  **You must obtain your license within 90 days of moving to BC! ** If you delay getting your license, or if you have had your current license less than one year, you will be treated as a new driver and will have an “L” or “N” placed on your license and your car, restricting your driving (eg no driving at night, no driving without another licensed driver in the car, etc.).  Licensing is on MacDonald, just S. of King Edward.
+
+If you had to renew your license before moving to BC, you must have a letter from your state DMV stating how long you have been licensed.  As before, there is a particular format that must be met, and deviations from this format will result in no license.  Other proof (eg your letter of how long insured without loss) will not be accepted either.
+
+## IV.  Health insurance and doctors
+
+90 days after becoming a BC resident, you will be eligible for the provincial health plan (‘medical services plan’ or MSP), which covers nearly everything.  If you are being paid in Canada and wish to have your employer cover medical expenses, you **need an SIN (social insurance number)**.  To obtain your SIN, take your work permit to a [Service Canada Centre](http://www.servicecanada.gc.ca/tbsc-fsco/sc-hme.jsp?lang=eng). (However, as of 2006, if your money is coming directly from the US (such as through NSF to an American account), you do not need a SIN and can go to the BC medical plan website for a form to self-enroll in the plan.)
+
+Non-UBC affiliated spouses / kids: As long as everyone is a legal resident of BC, your whole family can get a discounted “family rate”.  For a couple, you only save a few dollars a month, but each additional person is only a few dollars more.  You don’t have to be married to be considered a family – anyone living in the same household and sharing pooled  economic resources can be considered a couple (gay/straight etc.).
+
+During these 90 days, you will not be covered in Canada unless you obtain supplemental coverage. The department and other UBC services can advise on the places that provide this for a fairly reasonable rate. 
+
+For trips outside of Canada, you should check if your extended benefits cover medical expenses when abroad; if not, short-term travel insurance can be purchased quite cheaply through several sources, including VanCity credit union and other financial institutions.
+
+Primary care physicians:  access to medical care in Canada is similar to the US under HMOs.  If you do not have a primary care physician, you may still go to a walk-in clinic or emergency room, but to see a specialist you must be referred by your primary care physician (sort of: you can be referred for physical therapy and other things covered just under some extended benefit plans from a walk-in).  Many primary care physicians in Vancouver do not seem to be taking new patients.  If you find one that will, get on their roster immediately. The clinics on campus and environs seem to take new patients more often.
+
+## V.  Money
+
+Canadian banks will accept checks from US banks without a fee (while the reverse is rarely true:  most US banks will charge $25-75 for a non US check, even if it is in US dollars).  To get the best exchange rate, use cash or bank drafts rather than personal checks.  Travellers’ checks get a rate nearly equal to cash, while wire transfers lose 1% or more. Note that most banks will hold foreign checks for at least two weeks before making the cash available.
+
+US credit records do not transfer to Canada.  If you wish to have a Canadian credit card, you may need to secure it with a CD.  Your credit limit will be the amount in the CD.  (With on-line banking, it is easy to pay off your balance multiple times each month, so a $500 credit limit may not be as limiting as it would first appear, you can also often OVERPAY it off to cover large expenses).  After one year or less, you will have established a credit history and will no longer need to maintain a secured deposit and/or you can request an increase. 
+
+Note that some banks do maintain a policy of issuing unsecured credit cards to foreign UBC faculty, though most people at the banks do not know this and will try to funnel you into the secured credit card route.  If you are a postdoc appointed as “faculty” (check with whoever in your department puts your appointment in), and you have a written offer letter with your salary in it (needed for the work permit anyway, I think), you can leverage these two things for an unsecured card.  Vancity Visa offered Lizzie an unsecured $1000 card, but you may have to push them about it (previously threatening to switch banks has worked for some postdocs).  
+
+US credit cards are easily used in Canada, but some charge an international transaction fee of 1-3%. Check!
 
