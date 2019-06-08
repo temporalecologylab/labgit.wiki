@@ -82,3 +82,24 @@ Note that some banks do maintain a policy of issuing unsecured credit cards to f
 
 US credit cards are easily used in Canada, but some charge an international transaction fee of 1-3%. Check!
 
+## VI.  Moving
+
+You must be present at the border when your belongings cross (if you can afford a moving company or pod or such they will hold your stuff somewhere and you usually have to go to the border to `clear' your goods).  Have an itemized list of boxes, each of them labelled with a number, the contents, and the actual value.  
+
+Pets need certification of rabies vaccinations and tags (I’ve only had this checked once, at a tiny border crossing in Manitoba where it was probably the most exciting thing the guard had to do that week).
+
+Cars will require more paperwork and time (~ 1 hour).
+
+Note that, in theory, you only get one trip (your trip when you first move up) across the border to bring things in without having duty, etc assessed on your items.  After that first move, you are considered a Canadian resident and only get a limited dollar allowance worth of stuff that you can bring back each trip, depending on if you have been gone 24h, 48h or over a week, even you are just moving up items you already owned but left behind on the first move. Not sure how often this is an issue in practice, but I’d check before you try to bring a moving truck across the border on two separate occasions or something like that.  Note that on that first move you do not have to have everything with you- it’s fine to cross the border in a personal car but have most of your stuff in a shipping container (like U-Pack) or moving truck arrive later, so long as you have the list of stuff arriving separately with you when you cross and so long as you come back to the border when your stuff arrives to clear it through customs.
+
+## VII.  Misc.
+
+The **Canadian postal service **is much slower than the US Postal Services, but it delivers eventually (but not on Saturdays).
+
+**Many items are more expensive** in Vancouver:  Alcohol and cheese are included in this list. The good news is that better beer, wine, or cheese is only slightly more than you would expect in the US. Gas in Vancouver is more expensive than anywhere else in Canada, often 20 – 25% more than in the US, but that's because in part they are trying to tax CO2 (and, um, we work in a climate change lab folks). Shopping at smaller produce and Asian or Persian or other specialized stores can greatly reduce your costs! 
+
+**Air travel** is often more expensive from Vancouver than from west-coast US cities (but not always).  Cheaper flights may be available from Bellingham, and are always available from Seattle.  Seattle traffic is often horrible, so allow four hours to reach the airport. For cheap US flights out of Bellingham, it’s worth looking directly at the website for the budget airline Allegiant Air.  They aren’t indexed on travel sites (e.g. Kayak or Travelocity) but can have absurdly cheap flights if your plans can be made to fit into their limited schedules and service. 
+
+If you are planning to travel frequently between the US and Canada, you may want to consider getting a **NEXUS pass (US and Canadian citizens only)**, which will substantially speed up the processing at the border (there is a separate, much faster line in airports and major car crossings).  The paperwork is not too bad, and the cost reasonable (includes US Global Entry and TSA pre-check). For car travel all people in the car need to have NEXUS to use the NEXUS line.
+
+**Cell phones:** Canada is widely known to have among the most expensive cell service in the developed world, ostensibly because of Canada’s small population and large geographic area.  Major carriers include Rogers, Telus, Bell and Fido if you want to check for yourself. Depending on how long you will be here and your carrier you may want to check out just adding a Canada or some sort of international plan to your home phone.
