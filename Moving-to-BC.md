@@ -94,7 +94,7 @@ Note that, in theory, you only get one trip (your trip when you first move up) a
 
 ## VII.  Misc.
 
-The **Canadian postal service **is much slower than the US Postal Services, but it delivers eventually (but not on Saturdays).
+The **Canadian postal service** is much slower than the US Postal Services, but it delivers eventually (but not on Saturdays).
 
 **Many items are more expensive** in Vancouver:  Alcohol and cheese are included in this list. The good news is that better beer, wine, or cheese is only slightly more than you would expect in the US. Gas in Vancouver is more expensive than anywhere else in Canada, often 20 – 25% more than in the US, but that's because in part they are trying to tax CO2 (and, um, we work in a climate change lab folks). Shopping at smaller produce and Asian or Persian or other specialized stores can greatly reduce your costs! 
 
