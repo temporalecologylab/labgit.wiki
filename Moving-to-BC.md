@@ -1,4 +1,4 @@
-_Some of the below is taken from info Lizzie received when moving to Vancouver as a postdoc in 2012. Thanks to all those who prepared and shared that document with me! It also means much of the focus is on US folk moving for a postdoc in Canada ... so hopefully this will change over time..._
+_Some of the below is taken from info Lizzie received when moving to Vancouver as a postdoc in 2012 (thanks to all those who prepared and shared that document with her!) It also means much of the focus is on US folk moving for a postdoc in Canada ... so hopefully this will change over time..._
 
 **Please update this page with your experiences and info!**
 
