@@ -13,4 +13,4 @@ Now you are in the file, you need to add to the bottom:
 
 Save and close the file!
 
-Some helpful links are [here](https://askubuntu.com/questions/29239/where-is-bash-profile) and [here](https://unix.stackexchange.com/questions/501862/how-can-i-set-the-default-editor-as-nano-on-my-mac)
+Some helpful links are [here](https://askubuntu.com/questions/29239/where-is-bash-profile) and [here](https://unix.stackexchange.com/questions/501862/how-can-i-set-the-default-editor-as-nano-on-my-mac).
