@@ -8,6 +8,7 @@ Or you can go to your home directory and just type: `nano .bash_profile`
 Now you are in the file, you need to add to the bottom:
 
 `export EDITOR=nano`
+
 `export VISUAL="$EDITOR"`
 
 Save and close the file!
