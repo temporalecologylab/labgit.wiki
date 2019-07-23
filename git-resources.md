@@ -3,3 +3,4 @@ Branches
 
 Recommended tutorials
 * Deirdre has tried and like this one [here](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
+* [A non-programmer's introduction to git](https://blog.scottlowe.org/2015/01/14/non-programmer-git-intro/)
