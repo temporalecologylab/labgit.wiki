@@ -37,7 +37,7 @@ Cheat sheets etc.
 
 `git push # hopefully this goes well!`
 
-## Some more git code you may need 
+## Some more git code you may need (totally, entirely NOT a complete list)
 `git add -u # add all tracked files that are modified (be careful  with this, make sure you mean to add all files!)`
 
 `git log # view the commit history`
