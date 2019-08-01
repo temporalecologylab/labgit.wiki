@@ -8,3 +8,23 @@ Recommended tutorials
 
 Cheat sheets etc.
 * [cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf) by GitHub Education
+
+What your life in git in terminal may look like 
+
+`git pull # get those changes from the main server! `
+
+`git status # always check where you're at .. what branch, what files are edited etc.`
+
+`git add <filename A> # add file A`
+`git add <filename B> # add file B`
+
+`git status # check -- do you see what you expect? In this case it would be two files staged for commit`
+
+`git commit -m"added two critical files" # commit the files and include a commit message (example shown here)`
+
+`git status # just to be safe`
+
+`git pull # not a bad idea`
+
+`git push # hopefully this goes well!`
+
