@@ -3,6 +3,8 @@
 Branches
 * Apparently you can [clone a single branch](https://stackoverflow.com/questions/4811434/clone-only-one-branch/14930421#14930421)
 * [Branches in a nutshell](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
+* [Basic branching tutorial](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+* [Atlassian tutorial on branches](https://www.atlassian.com/git/tutorials/using-branches)
 * [Shows some useful branch code in action](https://uoftcoders.github.io/studyGroup/lessons/git/branches/lesson/)
 * Relevant code for branches ...
 
