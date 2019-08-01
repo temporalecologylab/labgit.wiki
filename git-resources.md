@@ -3,6 +3,7 @@
 Branches
 * Apparently you can [clone a single branch](https://stackoverflow.com/questions/4811434/clone-only-one-branch/14930421#14930421)
 * [Branches in a nutshell](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
+* [Useful tutorial on branches](https://backlog.com/git-tutorial/using-branches/)
 * Relevant code for branches ...
 
 `git checkout branchname # switch to the branch ...` here you do everything you would usually do ... edit files, commit, push etc. and it all happens ON THIS BRANCH 
