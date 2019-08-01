@@ -4,8 +4,11 @@ Branches
 * Apparently you can [clone a single branch](https://stackoverflow.com/questions/4811434/clone-only-one-branch/14930421#14930421)
 * [Branches in a nutshell](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
 * Relevant code for branches ...
+
 `git checkout branchname # switch to the branch ... here you do everything you would usually do ... edit files, commit, push etc. and it all happens ON THIS BRANCH `
-`git log # see what branch you are on`
+
+`git log # see what branch you are on'
+
 `git checkout master # get back on the master branch, all those changes you made on the branch are now gone (the file structure on your computer WILL change)`
 
 Recommended tutorials
