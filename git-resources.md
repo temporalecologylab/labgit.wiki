@@ -9,7 +9,7 @@ Recommended tutorials
 Cheat sheets etc.
 * [cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf) by GitHub Education
 
-What your life in git in terminal may look like 
+## What your life in git in terminal may look like 
 
 `git pull # get those changes from the main server! `
 
@@ -28,3 +28,13 @@ What your life in git in terminal may look like
 
 `git push # hopefully this goes well!`
 
+## Some more git code you may need 
+`git add -u # add all tracked files that are modified (be careful  with this, make sure you mean to add all files!)`
+
+`git log # view the commit history`
+
+`git rm # remove a file from git and your working directory (read more about this before using!)`
+
+`git mv # renames a git file `
+
+`git reset # should clean out your staging area`
