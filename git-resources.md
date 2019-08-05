@@ -10,7 +10,7 @@ Branches
 
 `git checkout branchname # switch to the branch ...` here you do everything you would usually do ... edit files, commit, push etc. and it all happens ON THIS BRANCH 
 
-`git log # see what branch you are on` ... you can also use `git log --online` either way you may need to type `q` to get out of the long list of commits
+`git log # see what branch you are on` ... you can also use `git log --oneline` either way you may need to type `q` to get out of the long list of commits
 
 `git checkout master # get back on the master branch` all those changes you made on the branch are now gone (the file structure on your computer WILL change)
 
