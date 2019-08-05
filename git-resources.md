@@ -14,6 +14,8 @@ Branches
 
 `git checkout master # get back on the master branch` all those changes you made on the branch are now gone (the file structure on your computer WILL change)
 
+* What if you want to merge in just some files from your branch to master? Then be careful about your commits and you can use [git cherry-pick](https://git-scm.com/docs/git-cherry-pick)... See also [this helpful page](https://www.christianengvall.se/git-cherry-pick/)
+
 Recommended tutorials
 * Deirdre has tried and like this one [here](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
 * [A non-programmer's introduction to git](https://blog.scottlowe.org/2015/01/14/non-programmer-git-intro/)
@@ -55,5 +57,3 @@ Cheat sheets etc.
 All your repos should have one of these (in the MAIN folder, for example in ospree the .gitignore file is in the ospree folder, be careful to not start one in ospree/analyses or ospree/data or such as at that can get confusing. 
 
 [This tutorial](https://coursework.vschool.io/create-a-gitignore/) has some good info, though I personally would use `nano` instead of `vim` ... (more info on [setting up your text editor](https://github.com/temporalecologylab/labgit/wiki/helpful-unix-stuff))
-
-
