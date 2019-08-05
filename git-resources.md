@@ -51,7 +51,7 @@ Cheat sheets etc.
 
 `git reset # should clean out your staging area`
 
-## gitignore files
+## .gitignore files
 All your repos should have one of these (in the MAIN folder, for example in ospree the .gitignore file is in the ospree folder, be careful to not start one in ospree/analyses or ospree/data or such as at that can get confusing. 
 
 [This tutorial](https://coursework.vschool.io/create-a-gitignore/) has some good info, though I personally would use `nano` instead of `vim` ... (more info on [setting up your text editor](https://github.com/temporalecologylab/labgit/wiki/helpful-unix-stuff))
