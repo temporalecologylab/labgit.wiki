@@ -13,63 +13,62 @@ Finally, all individuals in the lab should complete an Individual Safety Plan (I
 **1. Hazards:**
 
 Lab:
-*lifting/bending/crouching while moving boxes or equipment 
-*currently there are no chemicals or hazardous materials or equipment
+* lifting/bending/crouching while moving boxes or equipment 
+* currently there are no chemicals or hazardous materials or equipment
 
 
 Field:
-*walking over uneven ground
-*carrying equipment
-*exposure to cold and heat
-*encountering wildlife
-*traveling by car
+* walking over uneven ground
+* carrying equipment
+* exposure to cold and heat
+* encountering wildlife
+* traveling by car
 
 **2. Training or procedures to deal with hazards**
 
 Lab:
-*standard lab safety 
-*wearing closed toed shoes/pants/lab coat/glasses
-*not consuming food or drink in the lab
-*proper form will also be used when lifting heavy objects. 
+* standard lab safety 
+* wearing closed toed shoes/pants/lab coat/glasses
+* not consuming food or drink in the lab
+* proper form will also be used when lifting heavy objects. 
 
 Field:
-*wear proper clothing for the activity 
-*use sunscreen and bug spray
-*bring ample food and water 
-
-*work with minimum of one other person 
-*always have a GPS and maps, creating a GPS point at the car and where you leave the trail
-*always have emergency safety equipment: first aid kits, whistles, and headlamps, bear safety equipment
-*vehicle used for fieldwork is properly maintained 
-*no driver will drive for long periods without breaks 
-*inexperienced drivers with < 5 years of driving experience and a full license not allowed to drive
-*avoid driving in the dark or under inclement weather conditions. 
+* wear proper clothing for the activity 
+* use sunscreen and bug spray
+* bring ample food and water 
+* work with minimum of one other person 
+* always have a GPS and maps, creating a GPS point at the car and where you leave the trail
+* always have emergency safety equipment: first aid kits, whistles, and headlamps, bear safety equipment
+* vehicle used for fieldwork is properly maintained 
+* no driver will drive for long periods without breaks 
+* inexperienced drivers with < 5 years of driving experience and a full license not allowed to drive
+* avoid driving in the dark or under inclement weather conditions. 
 
 3. Safety equipment that can be used to avoid hazards 
 
 Lab:
-*first aid kit, eye-wash stations, chemical showers, and fire extinguishers
-*location of spill kit is known  
-*personal protective equipment: liquid-repellent closed-shoes, trousers, lab coats, gloves, and safety glasses)
+* first aid kit, eye-wash stations, chemical showers, and fire extinguishers
+* location of spill kit is known  
+* personal protective equipment: liquid-repellent closed-shoes, trousers, lab coats, gloves, and safety glasses)
 
 Field work:
-*first aid kit
-*spot/cellphone/radio
-*bear spray
-*printed copy of the lab emergency procedure, emergency contacts, MSP information, and the location of the *nearest hospital or clinic 
+* first aid kit
+* spot/cellphone/radio
+* bear spray
+* printed copy of the lab emergency procedure, emergency contacts, MSP information, and the location of the nearest hospital or clinic 
 
 4. Check in procedure, particularly pertinent for fieldwork
 
 Tentative itinerary left with Lizzie Wolkovich and family member that will include:
-*route taken
-*expected day and time of return 
+* route taken
+* expected day and time of return 
 
 Both parities will receive weekly email updates of changes to this schedule  
 
 5. Specialized training needed to use equipment or complete fieldwork safely
 
-review UBC policies and the Forestry Field Student Safety Planning handbook
-familiar with the location of safety equipment in the lab
+* review UBC policies and the Forestry Field Student Safety Planning handbook
+* familiar with the location of safety equipment in the lab
 
 6. Addresses of nearest hospitals and emergency services
 
