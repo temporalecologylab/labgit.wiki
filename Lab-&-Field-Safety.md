@@ -44,7 +44,7 @@ Field:
 * inexperienced drivers with < 5 years of driving experience and a full license not allowed to drive
 * avoid driving in the dark or under inclement weather conditions. 
 
-3. Safety equipment that can be used to avoid hazards 
+**3. Safety equipment that can be used to avoid hazards** 
 
 Lab:
 * first aid kit, eye-wash stations, chemical showers, and fire extinguishers
@@ -57,7 +57,7 @@ Field work:
 * bear spray
 * printed copy of the lab emergency procedure, emergency contacts, MSP information, and the location of the nearest hospital or clinic 
 
-4. Check in procedure, particularly pertinent for fieldwork
+**4. Check in procedure, particularly pertinent for fieldwork**
 
 Tentative itinerary left with Lizzie Wolkovich and family member that will include:
 * route taken
@@ -65,12 +65,12 @@ Tentative itinerary left with Lizzie Wolkovich and family member that will inclu
 
 Both parities will receive weekly email updates of changes to this schedule  
 
-5. Specialized training needed to use equipment or complete fieldwork safely
+**5. Specialized training needed to use equipment or complete fieldwork safely**
 
 * review UBC policies and the Forestry Field Student Safety Planning handbook
 * familiar with the location of safety equipment in the lab
 
-6. Addresses of nearest hospitals and emergency services
+**6. Addresses of nearest hospitals and emergency services**
 
 **Vancouver:**
 UBC Hospital (until 10pm), 2211 Wesbrook Mall, Vancouver, BC V6T 2B5
@@ -89,7 +89,7 @@ Bulkley Valley District Hospital, 3950 8 Ave, Smithers, BC V0J 2N0
 **Near Alex Fraser Research Forest:**
 Cariboo Memorial Hospital, 517 North 6th Avenue, Williams Lake, BC V2G 2G8
 
-7. Emergency contact information
-8. Medical conditions pertinent to your safety in the lab or field (ie allergies)
+**7. Emergency contact information**
+**8. Medical conditions pertinent to your safety in the lab or field (ie allergies)**
 
 Upon completion of the above forms and ISP, all documents and certifications should be submitted to the main office. 
