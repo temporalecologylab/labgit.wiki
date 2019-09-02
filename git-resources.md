@@ -1,6 +1,7 @@
 ## Links, etc. 
 
 * **gitignore** best link [here, including how to remove and untrack files you never should have tracked in the first place](https://www.atlassian.com/git/tutorials/saving-changes/gitignore)
+* [git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf) from git Education
 
 Branches
 * Apparently you can [clone a single branch](https://stackoverflow.com/questions/4811434/clone-only-one-branch/14930421#14930421)
