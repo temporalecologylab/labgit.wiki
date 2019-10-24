@@ -8,6 +8,6 @@ All eligible Canadian citizens are also expected to apply for NSERC Graduate Sch
 
 **North American Scholarships:**
 The Northern Scientific Training Program (NSTP) is a supplementary granting program to offset the
-additional costs of northern research. Information can be found: [here](https://www.canada.ca/en/polar-knowledge/fundingforresearchers/nstp-information-manual-2020-2021.html) and online application [here](https://nstp-pfsn.fluidreview.com. You must also submit a Research Project Information Form which can be found [here](https://ors.ubc.ca/resources-links/electronic-forms). 
+additional costs of northern research. Information can be found: [here](https://www.canada.ca/en/polar-knowledge/fundingforresearchers/nstp-information-manual-2020-2021.html) and online application [here](https://nstp-pfsn.fluidreview.com). You must also submit a Research Project Information Form which can be found [here](https://ors.ubc.ca/resources-links/electronic-forms). 
 
 **Global Scholarships:**
