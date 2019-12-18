@@ -8,7 +8,7 @@
 
 [Statistical Rethinking](https://github.com/rmcelreath/statrethinking_winter2019)
 
-[A Student’s Guide to Bayesian Statistics](https://ben-lambert.com/a-students-guide-to-bayesian-statistics/)
+[A Student’s Guide to Bayesian Statistics](https://ben-lambert.com/a-students-guide-to-bayesian-statistics/) ... see also [this link, with link to some videos](https://statmodeling.stat.columbia.edu/2019/03/29/ben-lambert-2018-a-students-guide-to-bayesian-statistics/)
 
 [Data Analysis Using Regression and Multilevel/Hierarchical Models](http://www.stat.columbia.edu/~gelman/arm/) (with links to new volumes)
 
