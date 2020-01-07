@@ -1,5 +1,7 @@
 [UBC's Bayesian Inference Discussion Group](https://ubcbayesian.weebly.com/)
 
+[Fundamentals of Data Visualization]{https://serialmentor.com/dataviz/} Oooh, so nice!
+
 [Bayesian Workflow Using Stan (R edition)](http://www.stat.columbia.edu/~gelman/workflow_book/bayes-workflow-book-master/_book/index.html) (in development)
 
 [Bayesian Methods for Hackers](http://camdavidsonpilon.github.io/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/#contents)
