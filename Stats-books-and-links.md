@@ -14,3 +14,5 @@
 
 [Data Analysis Using Regression and Multilevel/Hierarchical Models](http://www.stat.columbia.edu/~gelman/arm/) (with links to new volumes)
 
+### Useful articles
+[Some guidance on using mathematical notation in ecology](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13105)
