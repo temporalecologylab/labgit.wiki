@@ -1,5 +1,3 @@
-[UBC's Bayesian Inference Discussion Group](https://ubcbayesian.weebly.com/)
-
 [Bayesian Workflow Using Stan (R edition)](http://www.stat.columbia.edu/~gelman/workflow_book/bayes-workflow-book-master/_book/index.html) (in development)
 
 [Bayesian Methods for Hackers](http://camdavidsonpilon.github.io/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/#contents)
@@ -13,6 +11,8 @@
 [Data Analysis Using Regression and Multilevel/Hierarchical Models](http://www.stat.columbia.edu/~gelman/arm/) (with links to new volumes)
 
 ### Useful articles/books/links
+[UBC's Bayesian Inference Discussion Group](https://ubcbayesian.weebly.com/)
+
 [Some guidance on using mathematical notation in ecology](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13105)
 
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) Oooh, pretty pictures!
