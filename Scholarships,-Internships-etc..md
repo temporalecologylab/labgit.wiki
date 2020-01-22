@@ -11,3 +11,12 @@ The Northern Scientific Training Program (NSTP) is a supplementary granting prog
 additional costs of northern research. Information can be found: [here](https://www.canada.ca/en/polar-knowledge/fundingforresearchers/nstp-information-manual-2020-2021.html) and online application [here](https://nstp-pfsn.fluidreview.com). You must also submit a Research Project Information Form which can be found [here](https://ors.ubc.ca/resources-links/electronic-forms). 
 
 **Global Scholarships:**
+
+**Internships:**
+BRITE internships, from their website: 
+
+> The annual application timelines is listed below. If funding remains after this application season then the program will accept additional applications at any time; funding would be allocated to the suitable applications on a first-come first-served basis.
+
+> January 15th - Deadline for BRITE partner organizations to submit internship advertisements
+
+> February 15th - Student deadline to apply for internship advertisements
