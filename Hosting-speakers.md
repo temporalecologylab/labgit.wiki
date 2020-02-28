@@ -1,0 +1,12 @@
+## Hosting speaker tasks
+### If you're organizing the schedule, you need to:
+1. Email the speaker, introduce yourself and that you're setting up the schedule, ask if they want to meet with anyone during their visit and explain the usual schedule on Wednesday to see if they are okay with it.
+1. Reach out to anyone they mention to try to get them on the schedule.  
+1. We follow the general lead of how others in the BRC do it -- we set up a reasonable schedule in a google doc, leaving time for meals and seminar and other pre-reqs (i.e., there is usually a grad/postdoc lunch after BRC seminars, and usually Lizzie takes the speaker to dinner the night before and on Wednesday Lizzie and Jonathan host pizza and beers at 6:30) then we fill in for ourselves and any people who the speaker wants to meet with.  
+1. Send out the google doc to the BRC research list noting that people who do not wish to put in their names can put an 'x' and email you their name (long story). Ideally do this about a week before seminar.
+1. Keep track of the schedule, book Forestry rooms as needed if people want a space to meet (often we have swing space in FSC for this).
+
+### If you're organizing pizza and beers, you need to:
+1. Email the BRC list with the plan (can someone post an old email here, minus my address?) and ask people to RSVP
+1. Keep a list of who's coming and dietary restrictions. Get it to Lizzie by 4pm (hopefully) on the day of the dinner.
+1. Email everyone attending my address (ask Lizzie for an email) before the event.
