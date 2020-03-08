@@ -10,3 +10,6 @@
 1. Email the BRC list with the plan (can someone post an old email here, minus my address?) and ask people to RSVP
 1. Keep a list of who's coming and dietary restrictions. Get it to Lizzie by 4pm (hopefully) on the day of the dinner.
 1. Email everyone attending my address (ask Lizzie for an email) before the event.
+
+### A few more random notes
+1. Current pizza recommendation, can order online, but be sure to choose the UBC location [Pizza Garden](http://www.pizzagarden.ca/zgrid/themes/13110/portal/index.jsp)
