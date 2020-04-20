@@ -4,7 +4,7 @@
 
 [Towards A Principled Bayesian Workflow](https://betanalpha.github.io/assets/case_studies/principled_bayesian_workflow.html)
 
-[Statistical Rethinking](https://github.com/rmcelreath/statrethinking_winter2019)
+[Statistical Rethinking](https://github.com/rmcelreath/statrethinking_winter2019) -- Note that the 2020 edition of the book (2nd edition) is available online through UBC and Harvard libraries
 
 [A Student’s Guide to Bayesian Statistics](https://ben-lambert.com/a-students-guide-to-bayesian-statistics/) ... see also [this link, with link to some videos](https://statmodeling.stat.columbia.edu/2019/03/29/ben-lambert-2018-a-students-guide-to-bayesian-statistics/)
 
