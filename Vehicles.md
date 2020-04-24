@@ -1,0 +1,27 @@
+# Lab Vehicles
+
+## The vehicles
+### 1. Nissan Xterra 
+The [Nissan Xterra](https://en.wikipedia.org/wiki/Nissan_Xterra) in older (1st gen) 4x4 rugged vehicle with a manual transmission, 5 doors, max 5 seats. It has some quirks, like the ever present engine check light and the lack of internal lighting so you might need a torch if you plan on being in the vehicle in the dark. 
+
+### 2. Subaru Ascent
+The [Subaru Ascent](https://www.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=22611&Range=Ascent&ModelYear=2020) 
+is a 2019 Family-Size, automatic transmission, 5 door, 3-Row SUV which can seat up to 8 people (although better put smaller people in the back seats)‎. Alternatively it functions a a big shinny van, and has more space in it than the Exterra. Parking is great with this car because it has loads of sensors and cameras, but make sure everything is turned off when you shut it down or the battery might die. 
+
+## Using the vehicles
+### Conditions
+To drive a lab car you must have held a valid licence for at least a year, and have at least 5 years of driving experience. Lizzie may also want to take you out for a spin in the car just to make sure you are comfortable with it. Only drive the Xterra if you are capable of using a manual transition, and beware that this car does not have a handbrake (ebrake). 
+ 
+### Mileage 
+In each vehicle there is a log book and a pen. You must log the millage at the beginning and end of your journey, as well as the reason for your journey. 
+
+### Fuel 
+The Ascent has a gas card in the glove box. This car generally works like a normal credit card (it has a pin code). **Always keep your receipts.** Also beware that the gas card cannot be used to pay for anything else and that some rural petrol garages may not accept it. Wherever possible use the bigger name garages in more populated areas. If you have to buy fuel in a garage where the fuel card doesn't work then you will need to use your own money and get reimbursed using the receipt.
+The Xterra does not currently have a gas card, so either borrow the Ascent card (and put it back after!) or pay and get reimbursed.
+
+### Parking
+Parking in the Forestry building is a tightly managed enterprise, with little room for error. Lizzie's bays are Bay 5 and Bay 6. **Do not park in any other bay, and do not leave any vehicle other than our Ascent and Xterra in these spaces.** If there is a problem with unauthorised parking contact Natasha and Lizzie. 
+You need special card access to open the Forestry garage doors. Speak to Natasha about this. To get out of the garage, you just use a pressure sensor (black rubber ribbon thing near the exit). If you need to exit as a pedestrian or cyclist just jump on this rubber strip and the door will open.    
+
+### Insurance
+If you want to drive the vehicles in March or April, just double check they have the updated insurance stickers on the back licence plate. If not, speak to Lizzie.  
