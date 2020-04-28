@@ -18,3 +18,6 @@
 [Some guidance on using mathematical notation in ecology](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13105)
 
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) Oooh, pretty pictures!
+
+### Stan
+Discrete parameters in Stan: [Stan manual](https://mc-stan.org/docs/2_22/stan-users-guide/change-point-section.html); and a [blog post by Bob Carpenter](https://statmodeling.stat.columbia.edu/2020/01/29/rao-blackwellization-and-discrete-parameters-in-stan/)
