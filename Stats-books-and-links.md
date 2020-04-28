@@ -13,6 +13,8 @@
 ### Useful articles/books/links
 [UBC's Bayesian Inference Discussion Group](https://ubcbayesian.weebly.com/)
 
+[Andrew Gelman's collection of why simulated data is great](https://statmodeling.stat.columbia.edu/2019/03/23/yes-i-really-really-really-like-fake-data-simulation-and-i-cant-stop-talking-about-it/)
+
 [Some guidance on using mathematical notation in ecology](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13105)
 
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) Oooh, pretty pictures!
