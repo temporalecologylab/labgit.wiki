@@ -17,9 +17,13 @@
 
 [Some guidance on using mathematical notation in ecology](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13105)
 
-[Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) Oooh, pretty pictures!
 
 ### Stan
 Discrete parameters in Stan: [Stan manual](https://mc-stan.org/docs/2_22/stan-users-guide/change-point-section.html); and a [blog post by Bob Carpenter](https://statmodeling.stat.columbia.edu/2020/01/29/rao-blackwellization-and-discrete-parameters-in-stan/)
 
 Good link on [beta regression](http://mc-stan.org/rstanarm/articles/betareg.html)
+
+### Data visualization 
+Graphical Data Analysis with R [This link has most of the code and lots of pictures](http://www.gradaanwr.net/content/) so you can get a LOT out of it by poking around
+
+[Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) Oooh, pretty pictures!
