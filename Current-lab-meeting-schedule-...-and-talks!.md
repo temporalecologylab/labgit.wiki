@@ -1,3 +1,4 @@
+## Our current schedule
 * 22 April: Joint model review and data check in
 * 29 April: Second big data checkup, traits, etc.
 * _6 May: Cancelled -- due to field work_
