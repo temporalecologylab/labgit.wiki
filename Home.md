@@ -9,7 +9,7 @@ While I am here, doing a knowledge dump: you can also see Will's programming clu
 * 8 June: Mira -- something about work in the Okanagan: 
 * 15 June: Dan -- me and my Pi
 * 22 June: Faith -- something else about work in the Okanagan
-* 29 June Darwin -- American/Canadian translator of academic terms or suggest a top
+* 29 June Darwin -- American/Canadian translator of academic terms or suggest a topic?
 * 6 July: Deirdre -- photographing phenology
 * 13 July: Cat -- common garden update or Part 2 of your series?
 * 20 July: Geoff -- update on GDD models or climate projections?
