@@ -13,3 +13,5 @@ While I am here, doing a knowledge dump: you can also see Will's programming clu
 * 6 July: Deirdre -- photographing phenology
 * 13 July: Cat -- common garden update or Part 2 of your series?
 * 20 July: Geoff -- update on GDD models or climate projections?
+* TBA: Adam updates
+* TBA: Phoebe updates
