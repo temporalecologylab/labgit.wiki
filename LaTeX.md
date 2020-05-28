@@ -1,14 +1,12 @@
 ### Cross-referencing ...
 
-`\usepackage{xr-hyper}`
-
+`\usepackage{xr-hyper}`<br/>
 `\externaldocument{phencc_supp}`
 
 Don't forget you need aux files on both files for this to work.
 
 ### Adding S (or whatever) to tables, figures
-`\renewcommand{\thetable}{S\arabic{table}}`
-
+`\renewcommand{\thetable}{S\arabic{table}}`<br/>
 `\renewcommand{\thefigure}{S\arabic{figure}}`
 
 ### Cross reference your line numbers for revision letters!
