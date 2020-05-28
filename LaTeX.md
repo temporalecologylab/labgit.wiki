@@ -14,7 +14,7 @@ Don't forget you need aux files on both files for this to work.
 ### Cross reference your line numbers for revision letters!
 Use tex to save yourself from line number hell in revisions! We've been following [this guide](https://seananderson.ca/2013/04/28/cross-referencing-reviewer-replies-in-latex/) ... which is pretty simple. You set up this code in the preamble of letter and main text:
 
-`\newcommand{\R}[1]{\label{#1}\linelabel{#1}}`
+`\newcommand{\R}[1]{\label{#1}\linelabel{#1}}` \br
 `\newcommand{\lr}[1]{line~\lineref{#1}}`
 
 Use `\R{refline1}` in your main text and `\lr{refline1}` in your letter. Then you need to cross ref your files ... or you can paste your letter at the end of your main text (if you already cross ref your supp ... Lizzie has not checked if you can cross-ref multiple files). 
