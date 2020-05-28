@@ -5,3 +5,5 @@
 [Rstudio](https://rstudio.com/products/rstudio/download/) (we use the free version!)
 
 While many find they really like the Hadleyverse (tidyverse, dplyr, ggplot2 and on and on) Lizzie is actually not a big fan, nor is Geoff who recommends [this excellent overview](https://github.com/matloff/TidyverseSkeptic/blob/master/README.md) of some issues in the Hadleyverse. Maybe once reading it you too will be [all about that base](https://www.youtube.com/watch?v=yKWGUPy3n3Q) R.
+
+Want to learn more about why open source and its history? Check out the [Revolution OS documentary](https://www.youtube.com/watch?v=4vW62KqKJ5A)
