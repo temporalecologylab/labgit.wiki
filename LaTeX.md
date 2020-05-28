@@ -20,4 +20,4 @@ Use tex to save yourself from line number hell in revisions! We've been followin
 Use `\R{refline1}` in your main text and `\lr{refline1}` in your letter. Then you need to cross ref your files ... or you can paste your letter at the end of your main text (if you already cross ref your supp ... Lizzie has not checked if you can cross-ref multiple files). 
 
 Doing a second revision? You can remove your old references with this regexp `\\R{\w*}` 
- and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions)
+ and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions).
