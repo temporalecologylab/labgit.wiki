@@ -3,3 +3,5 @@
 [Recommended beginner Swirl courses](https://github.com/swirldev/swirl_courses#swirl-courses)
 
 [Rstudio](https://rstudio.com/products/rstudio/download/) (we use the free version!)
+
+While many find they really like RStudio and the Hadleyverse (tidyverse, dplyr, ggplot2 and on and on) Lizzie is actually not a big fan, nor is Geoff who recommends [https://github.com/matloff/TidyverseSkeptic/blob/master/README.md](this excellent overview) of some issues in the Hadleyverse
