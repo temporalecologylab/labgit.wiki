@@ -4,4 +4,4 @@
 
 [Rstudio](https://rstudio.com/products/rstudio/download/) (we use the free version!)
 
-While many find they really like the Hadleyverse (tidyverse, dplyr, ggplot2 and on and on) Lizzie is actually not a big fan, nor is Geoff who recommends [this excellent overview](https://github.com/matloff/TidyverseSkeptic/blob/master/README.md) of some issues in the Hadleyverse. See also, [All about that Base R](https://www.youtube.com/watch?v=yKWGUPy3n3Q)
+While many find they really like the Hadleyverse (tidyverse, dplyr, ggplot2 and on and on) Lizzie is actually not a big fan, nor is Geoff who recommends [this excellent overview](https://github.com/matloff/TidyverseSkeptic/blob/master/README.md) of some issues in the Hadleyverse. Maybe you once reading it you too will be [all about that base](https://www.youtube.com/watch?v=yKWGUPy3n3Q) R.
