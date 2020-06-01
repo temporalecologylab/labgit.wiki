@@ -21,4 +21,4 @@ Here's what Lizzie usually adds to her .gitignore files:
 *.bbl
 *.out
 ```
-This gets rid of 
+This gets rid of usually large R output files, some nuisance files for R (Rhistory) and LaTeX output and also some files git cannot track so they should not generally be on git anyway (MS office files). 
