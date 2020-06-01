@@ -11,13 +11,13 @@ Here's what Lizzie usually adds to her .gitignore files:
 
 *.xlsx
 *.docx
+*.doc
+*.xls
 
 *synctex.gz
 *.log
 *.aux
 *.blg
-*.log
-*.log
 *.bbl
 *.out
 
