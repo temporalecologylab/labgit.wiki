@@ -19,4 +19,6 @@ Here's what Lizzie usually adds to her .gitignore files:
 *.log
 *.log
 *.bbl
-*.out'''
+*.out
+```
+This gets rid of 
