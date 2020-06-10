@@ -19,3 +19,6 @@ Use `\R{refline1}` in your main text and `\lr{refline1}` in your letter. Then yo
 
 Doing a second revision? You can remove your old references with this regexp `\\R{\w*}` 
  and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions).
+
+### Beamer
+Here's the [Beamer tutorial](https://www.lucidchart.com/techblog/2016/12/07/how-to-make-a-presentation-in-latex/) Lizzie has used
