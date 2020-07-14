@@ -11,15 +11,12 @@ In the field (only things that can get dirty or torn):
 * Hiking socks
 * Toque
 * Gloves 
-
 * Hiking boots -waterproof
 * Hiking poles (if needed)
-
 * Sun hat
 * Sunglasses
 * Bugspray 
 * Sunscreen
-
 * Water bottles (1L minimum, 3L recommended)
 * Headlamp 
 * Whistle 
