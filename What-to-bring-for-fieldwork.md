@@ -39,8 +39,8 @@ Personal items you might consider depending on the trip:
 * watch
 
 
-Personal -- for days off:
+Personal -- for days off, consider depending on the trip:
 * Normal clothes 
 * Sandals
-* Bathing suit *lake at Manning park
+* Bathing suit 
 * Change for laundromat 
