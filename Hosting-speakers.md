@@ -17,7 +17,7 @@
 
 ## Speakers we have invited or would like to ...
 
-Nominated for BRC 2020: [Allison Donnelly](https://uwm.edu/geography/people/donnelly-alison/)
+Nominated for BRC 2020: [Alison Donnelly](https://uwm.edu/geography/people/donnelly-alison/)
 ### People we have wanted to invite ...
 * [Ryosuke Iritani](https://ryosukeiritani.wordpress.com/)
 * [Isabelle Chuine](https://www.cefe.cnrs.fr/fr/recherche/ef/dream/829-c/132-isabelle-chuine)
