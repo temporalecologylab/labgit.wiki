@@ -26,6 +26,11 @@ Nominated for BRC 2020: [Allison Donnelly](https://uwm.edu/geography/people/donn
 * [Jacob Johansson](https://www.biology.lu.se/jacob-johansson)
 * [Elsa Cleland](http://labs.biology.ucsd.edu/cleland/cleland/Home.html)
 * [Stefano Allesina](https://allesinalab.uchicago.edu/)
+
+### Less directly relevant to lab but doing cool work
+* [Drew Lanham](https://jdlanham.wixsite.com/blackbirder)
+* [Eve R. Rickenbaker](https://www.com.washington.edu/2018/03/opening-the-garden-gate-for-all/) and [Abra Lee](https://longwoodgardens.org/education/longwood-fellows-program/meet-fellows) led TNC talk/discussion on "Uprooting Racism in Public Gardens"
+
 ### We have invited
 * Janneke Hille Ris Lambers
 * Peter Chesson
