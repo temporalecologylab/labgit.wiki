@@ -13,3 +13,20 @@
 
 ### A few more random notes
 1. Current pizza recommendation, can order online, but be sure to choose the UBC location [Pizza Garden](http://www.pizzagarden.ca/zgrid/themes/13110/portal/index.jsp)
+
+
+## Speakers we have invited or would like to ...
+
+Nominated for BRC 2020: [Allison Donnelly](https://uwm.edu/geography/people/donnelly-alison/)
+### People we have wanted to invite ...
+* [Ryosuke Iritani] (https://ryosukeiritani.wordpress.com/)
+* [Isabelle Chuine](https://www.cefe.cnrs.fr/fr/recherche/ef/dream/829-c/132-isabelle-chuine)
+* [Jordi Bascompte](http://www.bascompte.net/)
+* [Nora Underwood](https://www.bio.fsu.edu/faculty.php?faculty-id=nunderwood)
+* [Jacob Johansson](https://www.biology.lu.se/jacob-johansson)
+* [Elsa Cleland](http://labs.biology.ucsd.edu/cleland/cleland/Home.html)
+* [Stefano Allesina](https://allesinalab.uchicago.edu/)
+### We have invited
+* Janneke Hille Ris Lambers
+* Peter Chesson
+* Mike Betancourt (course + seminar)
