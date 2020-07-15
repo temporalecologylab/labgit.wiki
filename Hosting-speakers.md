@@ -12,7 +12,7 @@
 1. Email everyone attending my address (ask Lizzie for an email) before the event.
 
 ### A few more random notes
-1. Current pizza recommendation, can order online, but be sure to choose the UBC location [Pizza Garden](http://www.pizzagarden.ca/zgrid/themes/13110/portal/index.jsp)
+1. Current pizza recommendation, can order online, but be sure to choose the UBC (or closest) location: [Pizza Garden](http://www.pizzagarden.ca/zgrid/themes/13110/portal/index.jsp)
 
 
 ## Speakers we have invited or would like to ...
