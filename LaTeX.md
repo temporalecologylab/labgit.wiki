@@ -22,3 +22,6 @@ Doing a second revision? You can remove your old references with this regexp `\\
 
 ### Beamer
 Here's the [Beamer tutorial](https://www.lucidchart.com/techblog/2016/12/07/how-to-make-a-presentation-in-latex/) Lizzie has used
+
+### todo notes
+[This page](https://tex.stackexchange.com/questions/9796/how-to-add-todo-notes) has nice formatting for todo notes.
