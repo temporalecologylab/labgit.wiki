@@ -27,4 +27,5 @@ You need special card access to open the Forestry garage doors. Speak to Natasha
 
 ### Insurance
 * If you want to drive the vehicles in March or April, just double check they have the updated insurance stickers on the back licence plate. If not, speak to Lizzie.  
-* The cars have UBC insurance so if you are driving them for work (to do field work, to get to field sites, or to get about on weekends while at field sites where you have no other transit, or to keep cars moving when otherwise inactive for long periods) you are covered under UBC insurance. 
+* The cars have UBC insurance so if you are driving them for work (to do field work, to get to field sites, or to get about on weekends while at field sites where you have no other transit, or to keep cars moving when otherwise inactive for long periods) you are covered under UBC insurance.""
+* Faith asked about insurance in relation to a windshield chip, and was told:  UBC’s insurance covers windshield repair however your department is responsible for a deductible of $200.  You may go ahead with the repair and submit a copy of the paid invoice to Blossom Sobrinho, cc’d,  for reimbursement less the deductible of $200. 
