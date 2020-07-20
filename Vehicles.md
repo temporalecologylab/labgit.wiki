@@ -6,7 +6,7 @@ The [Nissan Xterra](https://en.wikipedia.org/wiki/Nissan_Xterra) in older (1st g
 
 ### 2. Subaru Ascent
 The [Subaru Ascent](https://www.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=22611&Range=Ascent&ModelYear=2020) 
-is a 2019 Family-Size, automatic transmission, 5 door, 3-Row SUV which can seat up to 8 people (although better put smaller people in the back seats)‎. Alternatively it functions a a big shinny van, and has more space in it than the Xterra. Parking is great with this car because it has loads of sensors and cameras, but make sure everything is turned off when you shut it down or the battery might die. 
+is a 2019 Family-Size, automatic transmission, 5 door, 3-Row SUV which can seat up to 8 people (although better put smaller people in the back seats)‎. Alternatively it functions as a big shinny van, and has more space in it than the Xterra. Parking is great with this car because it has loads of sensors and cameras, but make sure everything is turned off when you shut it down or the battery might die. 
 
 ## Using the vehicles
 ### Conditions
