@@ -1,5 +1,10 @@
 # Lab Vehicles
 
+## Checklist of questions to ask yourself before you use a lab vehicle
+1. Does it have the proper tires (we have two sets of tires with rims, so you can change them yourself with a buddy)? Be sure winter tires are on for winter conditions, and summer tires are on otherwise.
+1. Does it have a first aid kit, fire extinguisher (if you're going in the winter, we need to add a small shovel to our kit)?
+1. Is the insurance up to date?
+
 ## The vehicles
 ### 1. Nissan Xterra 
 The [Nissan Xterra](https://en.wikipedia.org/wiki/Nissan_Xterra) in older (1st gen) 4x4 rugged vehicle with a manual transmission, 5 doors, max 5 seats. It has some quirks, like the ever present engine Service light and the lack of internal lighting so you might need a torch if you plan on being in the vehicle in the dark. 
