@@ -6,6 +6,8 @@
 1. Is the insurance up to date?
 1. When is the last time the vehicle was serviced (oil change, check-over)? Does it need one before I use it?
 
+_If you're not sure of the answers, please reach out to the lab (do not reach out just Lizzie)._
+
 ## The vehicles
 ### 1. Nissan Xterra 
 The [Nissan Xterra](https://en.wikipedia.org/wiki/Nissan_Xterra) in older (1st gen) 4x4 rugged vehicle with a manual transmission, 5 doors, max 5 seats. It has some quirks, like the ever present engine Service light and the lack of internal lighting so you might need a torch if you plan on being in the vehicle in the dark. 
