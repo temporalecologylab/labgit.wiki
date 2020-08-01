@@ -6,7 +6,7 @@
 1. Is the insurance up to date?
 1. When is the last time the vehicle was serviced (oil change, check-over)? Does it need one before I use it?
 
-_If you're not sure of the answers, please reach out to the lab (do not reach out just to Lizzie)._
+_If you're not sure of the answers, please reach out to the lab (please do not reach out just to Lizzie if you can think of others who might know)._
 
 ## The vehicles
 ### 1. Nissan Xterra 
