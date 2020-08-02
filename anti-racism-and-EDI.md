@@ -3,3 +3,5 @@ Read, watched or listened to a good resource recently? Please note it [here](htt
 [List of anti-racism resources](https://github.com/temporalecologylab/labgit/blob/master/antiracism/antiracism_resources.pdf)resources
 
 PDFs of papers [here](https://github.com/temporalecologylab/labgit/tree/master/antiracism/papers)
+
+[Project Diversify](https://projectbiodiversify.org/)
