@@ -5,4 +5,6 @@ Generally we provide: your transit, food (at $50 per person per week) and housin
 Excellent question! [We have a list.](https://github.com/temporalecologylab/labgit/wiki/What-to-bring-for-fieldwork)
 
 ### How should I bill my travel hours? 
-We don't normally cover travel to field sites, except for travel greater than 3 hours. Once your travel is greater than 3 hours, we cover at 25% hours for time actively moving (not stopped for lunch, sleeping en route, etc.). We also aim to keep this even across hourly workers (e.g., in summer 2019 one undergrad in the lab went to all the far sites, while another did the close sites, so we adjusted hours to make it more even).
+As a lab policy, we don't normally consider travel from your home to where you're working (lab/local field site) as billable but we do make an exception for field work further away where you are staying overnight (and for long dayhops). In these cases we cover travel to and from the overnight location at 25% hours for time actively moving (not stopped for lunch, sleeping en route, etc.). Once you're at the location, you can bill for travel from where you're sleeping to the day's field site(s) at 50%. 
+
+We also aim to keep this even across hourly workers (e.g., in summer 2019 one undergrad in the lab went to all the far sites, while another did the close sites, so we adjusted hours to make it more even).
