@@ -16,6 +16,8 @@ The [Nissan Xterra](https://en.wikipedia.org/wiki/Nissan_Xterra) in older (1st g
 The [Subaru Ascent](https://www.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=22611&Range=Ascent&ModelYear=2020) 
 is a 2019 Family-Size, automatic transmission, 5 door, 3-Row SUV which can seat up to 8 people (although better put smaller people in the back seats)‎. Alternatively it functions as a big shinny van, and has more space in it than the Xterra. Parking is great with this car because it has loads of sensors and cameras, but make sure everything is turned off when you shut it down or the battery might die. 
 
+**The Subaru has a special warranty that covers the CVT assembly replacement (oh dear). If we need this replaced it should be COVERED. Ask Lizzie for the file WarrantyEnhancedCVTTransmission.pdf.**
+
 ## Using the vehicles
 ### Conditions
 To drive a lab car you must have held a valid licence for at least a year, and have at least 5 years of driving experience. Lizzie may also want to take you out for a spin in the car just to make sure you are comfortable with it. Only drive the Xterra if you are capable of using a manual transition, and beware that this car does not have a handbrake (ebrake). 
