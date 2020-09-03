@@ -34,7 +34,7 @@ To reconcile mileage and transfer funds you must complete the Wolkovich Lab's in
 
 ### Fuel 
 The Ascent has a gas card in the glove box. This car generally works like a normal credit card (it has a pin code). **Always keep your receipts.** Also beware that the gas card cannot be used to pay for anything else and that some rural petrol garages may not accept it. Wherever possible use the bigger name garages in more populated areas. If you have to buy fuel in a garage where the fuel card doesn't work then you will need to use your own money and get reimbursed using the receipt.
-The Xterra does not currently have a gas card, so either borrow the Ascent card (and put it back after!) or pay and get reimbursed.
+The Xterra has a gas card, but Lizzie needs to activate it before it will work.
 
 ### Parking
 Parking in the Forestry building is a tightly managed enterprise, with little room for error. Lizzie's bays are Bay 5 and Bay 6. **Do not park in any other bay, and do not leave any vehicle other than our Ascent and Xterra in these spaces.** If there is a problem with unauthorised parking contact Natasha and Lizzie. 
