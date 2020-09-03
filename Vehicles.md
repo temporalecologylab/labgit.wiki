@@ -8,6 +8,11 @@
 
 _If you're not sure of the answers, please reach out to the lab (please do not reach out just to Lizzie if you can think of others who might know)._
 
+## When you leave the lab vehicle after using it...
+1. Make sure it's clean -- especially on the inside (outside should be cleaned every so often, not so critical)
+1. Confirm it has at least 1/2 tank of gas.
+1. Battery dead? We have a lab policy on who jumps it -- it is whoever drove it last (when possible)
+
 ## The vehicles
 ### 1. Nissan Xterra 
 The [Nissan Xterra](https://en.wikipedia.org/wiki/Nissan_Xterra) in older (1st gen) 4x4 rugged vehicle with a manual transmission, 5 doors, max 5 seats. It has some quirks, like the ever present engine Service light and the lack of internal lighting so you might need a torch if you plan on being in the vehicle in the dark. 
