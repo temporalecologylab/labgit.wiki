@@ -9,7 +9,7 @@ While many find they really like the Hadleyverse (tidyverse, dplyr, ggplot2 and 
 Want to learn more about why open source and its history? Check out the [Revolution OS documentary](https://www.youtube.com/watch?v=4vW62KqKJ5A)
 
 ## How to write readable R code
-These are rules according to Lizzie, they may seem anal-retentive and in some ways they are, but these formatting rules are standard for R and make your code easier to read; they communicate to others that you care about making your code readable.
+These are rules according to Lizzie, they may seem anal-retentive and in some ways they are, but these formatting rules are standard for R and make your code easier to read; they communicate to others that you care about making your code readable (more info [here](https://www.khanacademy.org/computing/computer-programming/programming/writing-clean-code/pt/readable-code) and [here](https://www.freecodecamp.org/news/the-junior-developers-guide-to-writing-super-clean-and-readable-code-cd2568e08aae/)).
 1. Use the assign key (<-) when appropriate instead of using the equals (=) key too much.
 2. Use space where appropriate and consistently. For example use one white space after and before assign, before commas, etc..
 `new.dataframe <- old.dataframe`
