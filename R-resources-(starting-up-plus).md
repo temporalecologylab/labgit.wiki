@@ -17,7 +17,7 @@ not ...
 `new.dataframe<-old.dataframe`
 3. Do not reference rows or columns by numbers, reference by names or logical subsets (this is both easier to read and much safer).
 4. Don't use `T' as a shorthand for TRUE.
-5. Indent four spaces for a line that wraps.
+5. Indent four spaces for a line that wraps (or two spaces, or just something consistent).
 6. Comment your code.
 7. Be consistent in using underscores or dots to separate things (old.dataframe or old_dataframe), do not use both in the same file or project if you can manage it.
 
