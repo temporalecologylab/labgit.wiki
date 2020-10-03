@@ -7,3 +7,15 @@
 While many find they really like the Hadleyverse (tidyverse, dplyr, ggplot2 and on and on) Lizzie is actually not a big fan, nor is Geoff who recommends [this excellent overview](https://github.com/matloff/TidyverseSkeptic/blob/master/README.md) of some issues in the Hadleyverse. Maybe once reading it you too will be [all about that base](https://www.youtube.com/watch?v=yKWGUPy3n3Q) R.
 
 Want to learn more about why open source and its history? Check out the [Revolution OS documentary](https://www.youtube.com/watch?v=4vW62KqKJ5A)
+
+## How to write nice code
+These are rules according to Lizzie, they may seem anal-retentive and in some ways they are, but these formatting rules are standard for R and make your code easier to read; they communicate to others that you care about making your code readable.
+1. Use the assign key (<-) when appropriate instead of using the equals (=) key too much.
+2. Use space where appropriate and consistently. For example use one white space after and before assign, before commas, etc..
+`new.dataframe <- old.dataframe`
+not ...
+`new.dataframe<-old.dataframe`
+3. Do not reference rows or columns by numbers, reference by names or logical subsets (this is both easier to read and much safer).
+4. Don't use `T' as a shorthand for TRUE.
+5. Indent four spaces for a line that wraps.
+
