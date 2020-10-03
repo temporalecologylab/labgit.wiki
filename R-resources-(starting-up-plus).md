@@ -8,7 +8,7 @@ While many find they really like the Hadleyverse (tidyverse, dplyr, ggplot2 and 
 
 Want to learn more about why open source and its history? Check out the [Revolution OS documentary](https://www.youtube.com/watch?v=4vW62KqKJ5A)
 
-## How to write nice code
+## How to write readable R code
 These are rules according to Lizzie, they may seem anal-retentive and in some ways they are, but these formatting rules are standard for R and make your code easier to read; they communicate to others that you care about making your code readable.
 1. Use the assign key (<-) when appropriate instead of using the equals (=) key too much.
 2. Use space where appropriate and consistently. For example use one white space after and before assign, before commas, etc..
@@ -18,4 +18,6 @@ not ...
 3. Do not reference rows or columns by numbers, reference by names or logical subsets (this is both easier to read and much safer).
 4. Don't use `T' as a shorthand for TRUE.
 5. Indent four spaces for a line that wraps.
+6. Comment your code.
+7. Be consistent in using underscores or dots to separate things (old.dataframe or old_dataframe), do not use both in the same file or project if you can manage it.
 
