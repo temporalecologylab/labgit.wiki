@@ -20,4 +20,5 @@ not ...
 5. Indent four spaces for a line that wraps (or two spaces, or just something consistent).
 6. Comment your code.
 7. Be consistent in using underscores or dots to separate things (old.dataframe or old_dataframe), do not use both in the same file or project if you can manage it (I am bad at this, but I hope to get better).
+8. Put sensible things together. For example, introduce all the variables you're about to use together versus as you think of them.
 
