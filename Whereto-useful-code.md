@@ -1,13 +1,11 @@
 ## GDD
 
 From Ailene
-`#specify the temperature threshold etc for forcing sum calculation (this is from a recent paper- happy to send a long the ):`
-
-`force = ifelse(daily_temp>5, 28.4/(1+exp(-.185*(daily_temp-18.4))),0)`
-
-`#add up all the forcing       `
-
-`forcesum <- sapply(1:ncol(force), function(x) (cumsum(force[1:nrow(force),x])))`
+```#specify the temperature threshold etc for forcing sum calculation (this is from a recent paper- happy to send a long the ):
+force = ifelse(daily_temp>5, 28.4/(1+exp(-.185*(daily_temp-18.4))),0)
+#add up all the forcing    
+forcesum <- sapply(1:ncol(force), function(x) (cumsum(force[1:nrow(force),x])))
+```
 
 The full code is [here](https://github.com/scelmendorf/wood_formation_phenology/blob/master/scripts/gddsims_huang.R) if you’re interested.
 
