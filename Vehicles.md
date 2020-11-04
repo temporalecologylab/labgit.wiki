@@ -15,7 +15,7 @@ _If you're not sure of the answers, please reach out to the lab (please do not r
 
 ## The vehicles
 ### 1. Nissan Xterra 
-The [Nissan Xterra](https://en.wikipedia.org/wiki/Nissan_Xterra) in older (1st gen) 4x4 rugged vehicle with a manual transmission, 5 doors, max 5 seats. It has some quirks, like the ever present engine Service light and the lack of internal lighting so you might need a torch if you plan on being in the vehicle in the dark. 
+The [Nissan Xterra](https://en.wikipedia.org/wiki/Nissan_Xterra) is an older (1st gen) 4x4 rugged vehicle with a manual transmission, 5 doors, max 5 seats. It has some quirks, like the ever present engine Service light and the lack of internal lighting so you might need a torch if you plan on being in the vehicle in the dark. 
 
 ### 2. Subaru Ascent
 The [Subaru Ascent](https://www.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=22611&Range=Ascent&ModelYear=2020) 
