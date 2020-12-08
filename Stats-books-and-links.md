@@ -31,3 +31,5 @@ Good link on [beta regression](http://mc-stan.org/rstanarm/articles/betareg.html
 Graphical Data Analysis with R -- [This link has most of the code and lots of pictures](http://www.gradaanwr.net/content/) so you can get a LOT out of it by poking around
 
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) Oooh, pretty pictures!
+
+[A good overview on network visualization](https://www.data-to-viz.com/graph/network.html)
