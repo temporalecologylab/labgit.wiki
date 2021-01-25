@@ -13,7 +13,7 @@ You can swap dates with others if you need to or refine/improve your topic.
 
 Blog schedule:
 
-Jan 25 - Darwin 
+Jan 25 - Darwin <br />
 Feb 08 - Geoff
 March 01 - Mira
 March 22 -  Faith - blog about winter and winegrapes
