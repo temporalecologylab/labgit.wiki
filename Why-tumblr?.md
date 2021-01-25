@@ -3,7 +3,7 @@ _The below is by Lizzie_
 Why I like tumblr ...
 * I like the style of tumblr, and that it makes various different post types (photos, quote, video) look relatively nice with ease
 * I like the fact that it exists somewhere between instagram and a blog. You can easily post just a photo or a few photos, or include a full blog. 
-* I like the archive feature, which is like a camera-roll [see here for an example](https://gcecology.tumblr.com/archive)
+* I like the archive feature, which is like a camera-roll, [see here for an example](https://gcecology.tumblr.com/archive)
 * I am not good at moving with the times, and I started and have used tumblr since I was a postdoc 
 
 What is not great about tumblr ...
