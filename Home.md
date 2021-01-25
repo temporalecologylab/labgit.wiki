@@ -13,12 +13,12 @@ You can swap dates with others if you need to or refine/improve your topic.
 
 Blog schedule:
 
-Jan 25 - Darwin <br />
-Feb 08 - Geoff
-March 01 - Mira
-March 22 -  Faith - blog about winter and winegrapes
-April 12 - Dan 
-May 03 - Cat 
-May 24 - Deirdre
-June 14 - Lizzie
+Jan 25 - Darwin - Comps overview <br />
+Feb 08 - Geoff <br />
+March 01 - Mira <br />
+March 22 -  Faith - blog about winter and winegrapes <br />
+April 12 - Dan  <br />
+May 03 - Cat <br />
+May 24 - Deirdre <br />
+June 14 - Lizzie <br />
  
