@@ -29,10 +29,10 @@ Here's the [Beamer tutorial](https://www.lucidchart.com/techblog/2016/12/07/how-
 ### Sweave
 So you want to learn Sweave? Of course you do, it's the tweaked version of Tex that we use for most manuscripts in the lab!
 
-Step 1 is to get Sweave installed on your machine and make sure it is working. Lizzie used to recommend Eli Holmes' intro to Sweave from a workshop she gave at ESA ([here's her list of workshop](http://faculty.washington.edu/eeholmes/workshops.shtml)). [The updated link she gave me is down](http://www.ecologybox.org/chinook/view_node.php?id=2123). Here's a few websites to try, if you use one and it works or not -- or you find a better website, please update this wiki!
+**Step 1 **is to get Sweave installed on your machine and make sure it is working. Lizzie used to recommend Eli Holmes' intro to Sweave from a workshop she gave at ESA ([here's her list of workshop](http://faculty.washington.edu/eeholmes/workshops.shtml)). [The updated link she gave me is down](http://www.ecologybox.org/chinook/view_node.php?id=2123). Here's a few websites to try, if you use one and it works or not -- or you find a better website, please update this wiki!
 * [This blog includes some notes on Sweave](https://www.alexandersavi.nl/blog/latex-osx/)
 * [University of Arizona on installed LaTeX and Sweave](https://statlab.bio5.org/latexsweave)
 
-Step 2 is to try it out!
+**Step 2** is to try it out!
 * I gave a talk on Sweave long ago, the example file I wrote is [located on demoweave repo here](https://github.com/lizzieinvancouver/demoSweave/tree/master/docs)
 * [This repo has an example of a recent ms Lizzie wrote with Sweave](https://github.com/lizzieinvancouver/buds/tree/master/docs/ms) -- in particular check out SuppMat_Budburst.Rnw and Buburst.Rnw ... you'll see an example of an R file written with Stan and Sweave in mind [here](https://github.com/lizzieinvancouver/buds/blob/master/analyses/Pheno%20Budburst%20analysis.R)
