@@ -33,3 +33,6 @@ Step 1 is to get Sweave installed on your machine and make sure it is working. L
 * [This blog includes some notes on Sweave](https://www.alexandersavi.nl/blog/latex-osx/)
 * [University of Arizona on installed LaTeX and Sweave](https://statlab.bio5.org/latexsweave)
 
+Step 2 is to try it out!
+* I gave a talk on Sweave long ago, the example file I wrote is [located on demoweave repo here](https://github.com/lizzieinvancouver/demoSweave/tree/master/docs)
+* [This repo has an example of a recent ms Lizzie wrote with Sweave](https://github.com/lizzieinvancouver/buds/tree/master/docs/ms) -- in particular check out SuppMat_Budburst.Rnw and Buburst.Rnw ... you'll see an example of an R file written with Stan and Sweave in mind [here](https://github.com/lizzieinvancouver/buds/blob/master/analyses/Pheno%20Budburst%20analysis.R)
