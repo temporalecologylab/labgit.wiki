@@ -6,7 +6,11 @@
 
 While many find they really like the Hadleyverse (tidyverse, dplyr, ggplot2 and on and on) Lizzie is actually not a big fan, nor is Geoff who recommends [this excellent overview](https://github.com/matloff/TidyverseSkeptic/blob/master/README.md) of some issues in the Hadleyverse. Maybe once reading it you too will be [all about that base](https://www.youtube.com/watch?v=yKWGUPy3n3Q) R.
 
+[Dolph maintains a friendly website on how to g et started in R](https://www.zoology.ubc.ca/~schluter/R/)
+
 Want to learn more about why open source and its history? Check out the [Revolution OS documentary](https://www.youtube.com/watch?v=4vW62KqKJ5A)
+
+**Highly recommended:** This SWC (Software Carpentry) [overview of debugging](https://swcarpentry.github.io/python-novice-inflammation/11-debugging/index.html) is technically for Python, but has very little Python and code and generally applies to R.
 
 ## How to write readable R code
 These are rules according to Lizzie, they may seem anal-retentive and in some ways they are, but these formatting rules are standard for R and make your code easier to read; they communicate to others that you care about making your code readable (more info [here](https://www.khanacademy.org/computing/computer-programming/programming/writing-clean-code/pt/readable-code) and [here](https://www.freecodecamp.org/news/the-junior-developers-guide-to-writing-super-clean-and-readable-code-cd2568e08aae/)).
@@ -22,3 +26,4 @@ not ...
 7. Be consistent in using underscores or dots to separate things (old.dataframe or old_dataframe), do not use both in the same file or project if you can manage it (I am bad at this, but I hope to get better).
 8. Put sensible things together. For example, introduce all the variables you're about to use together versus as you think of them.
 
+See also [SWC's Best Practices for Writing R Code](http://swcarpentry.github.io/r-novice-inflammation/06-best-practices-R/)
