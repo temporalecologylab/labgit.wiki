@@ -17,6 +17,25 @@ Use tex to save yourself from line number hell in revisions! We've been followin
 
 Use `\R{refline1}` in your main text and `\lr{refline1}` in your letter. Then you need to cross ref your files ... or you can paste your letter at the end of your main text (if you already cross ref your supp ... Lizzie has not checked if you can cross-ref multiple files). 
 
+Here's an example of what my main text code looks like:
+
+```
+\usepackage{xr-hyper}
+\externaldocument{phenncc_supp}
+% \externaldocument{letters/phencc/revision2/phencc_ELE_revletter2_p2} % Don't need to cross-reference letter.
+% \usepackage{hyperref} % Don't use hyperref! It will screw things up. 
+\newcommand{\R}[1]{\label{}\linelabel{#1}}
+\newcommand{\lr}[1]{line~\lineref{#1}} % Not actually sure I needed this
+```
+
+And for the letter:
+
+```
+\usepackage{xr-hyper}
+\externaldocument{..//..//..//phencc}
+\newcommand{\lr}[1]{line~\lineref{#1}}
+```
+
 Doing a second revision? You can remove your old references with this regexp `\\R{\w*}` 
  and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions).
 
