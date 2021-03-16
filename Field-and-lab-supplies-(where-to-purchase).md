@@ -4,6 +4,7 @@ Flagging
 * [Universal Field Supplies](https://theforestrystore.com/pages/flagging-tape)
 * [The Arborist](https://thearboriststore.com/)
 * [IRL Supplies](https://www.irlsupplies.com/)
+
 We're actually still working out where to buy flagging, field notebooks etc. in Canada so shop around the above and make a note HERE of what seemed best for what you were buying. Also, *please* update with any other stores or options you find. 
 
 Bags
