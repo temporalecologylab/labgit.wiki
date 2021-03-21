@@ -39,6 +39,15 @@ And for the letter:
 Doing a second revision? You can remove your old references with this regexp `\\R{\w*}` 
  and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions).
 
+### Citations
+Lots of people love [biblatex](https://en.wikibooks.org/wiki/LaTeX/Bibliographies_with_biblatex_and_biber). If you use it or end up using it, please add notes here on how to use it!
+
+If, like Lizzie, you're are stuck with [natbib](https://gking.harvard.edu/files/natnotes2.pdf) here's a few hints:
+
+* If you want the classic (author, year), for example: we know the earth is round (Galileo, 1600), then write: `we know the earth is round \citep{Galileo, 1600}`. You can add details before or after the citation within the parentheses by adding square brackets to this command (you must add two sets in my experience) so `\citep[e.g.,][]{Galileo, 1600}` would give you (e.g., Galileo).
+* If you want author (year), for example: Daru et al. (2019) said such and such .. then write: `\citet{daru2019} said such and such`
+
+
 ### Beamer
 Here's the [Beamer tutorial](https://www.lucidchart.com/techblog/2016/12/07/how-to-make-a-presentation-in-latex/) Lizzie has used
 
