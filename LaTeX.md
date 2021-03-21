@@ -44,7 +44,8 @@ Lots of people love [biblatex](https://en.wikibooks.org/wiki/LaTeX/Bibliographie
 
 If, like Lizzie, you're are stuck with [natbib](https://gking.harvard.edu/files/natnotes2.pdf) here's a few hints:
 
-* If you want the classic (author, year), for example: we know the earth is round (Galileo, 1600), then write: `we know the earth is round \citep{Galileo, 1600}`. You can add details before or after the citation within the parentheses by adding square brackets to this command (you must add two sets in my experience) so `\citep[e.g.,][]{Galileo, 1600}` would give you (e.g., Galileo).
+* If you want the classic (author, year), for example: we know the earth is round (Galileo, 1600), then write: `we know the earth is round \citep{Galileo, 1600}`. 
+* You can add details before or after the citation within the parentheses by adding square brackets to this command (you must add two sets in my experience) so `\citep[e.g.,][]{Galileo, 1600}` would give you (e.g., Galileo).
 * If you want author (year), for example: Daru et al. (2019) said such and such .. then write: `\citet{daru2019} said such and such`
 
 
