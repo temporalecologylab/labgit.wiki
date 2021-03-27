@@ -90,6 +90,7 @@ Bulkley Valley District Hospital, 3950 8 Ave, Smithers, BC V0J 2N0
 Cariboo Memorial Hospital, 517 North 6th Avenue, Williams Lake, BC V2G 2G8
 
 **7. Emergency contact information**
+
 **8. Medical conditions pertinent to your safety in the lab or field (ie allergies)**
 
 Upon completion of the above forms and ISP, all documents and certifications should be submitted to the main office. 
