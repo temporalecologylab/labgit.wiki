@@ -1,7 +1,7 @@
 # Lab Vehicles
 
 ## Ask yourself yourself these questions before you use a lab vehicle
-1. Does it have the proper tires (we have two sets of tires with rims, so you can change them yourself with a buddy)? Be sure winter tires are on for winter conditions, and summer tires are on otherwise. The winter tires are Michelin X-ice.
+1. Does it have the proper tires (we have two sets of tires with rims, so you can change them yourself with a buddy)? Be sure winter tires are on for winter conditions, and summer tires are on otherwise. The winter tires are Michelin X-ice. Also if the car hasn't been used in a while please check tire pressure with the tire pressure reader in the glove box of the Ascent!
 1. Does it have a first aid kit, fire extinguisher (if you're going in the winter, we need to add a small shovel to our kit)?
 1. Is the insurance up to date?
 1. When is the last time the vehicle was serviced (oil change, check-over)? Does it need one before I use it?
