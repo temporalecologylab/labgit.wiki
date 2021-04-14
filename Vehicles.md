@@ -16,6 +16,8 @@ _If you're not sure of the answers, please reach out to the lab (please do not r
 ## When I should I change the tires on the Ascent?
 Generally if you're taking the car somewhere beyond metro-Vancouver between November and April (we don't switch to winter tires every winter unless the Ascent is heading out of town). Once the tires are changed to winter ones, they stay on through sometime in April. 
 
+If you don't know how to change the tires to winter tires please ask either Darwin, Mira or Faith how to do so, we would all love to show you how to do this (especially since writing instructions for this aren't particularly useful). 
+
 ## The vehicles
 ### 1. Nissan Xterra 
 The [Nissan Xterra](https://en.wikipedia.org/wiki/Nissan_Xterra) is an older (1st gen) 4x4 rugged vehicle with a manual transmission, 5 doors, max 5 seats. It has some quirks, like the ever present engine Service light and the lack of internal lighting so you might need a torch if you plan on being in the vehicle in the dark. 
