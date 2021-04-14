@@ -28,6 +28,8 @@ is a 2019 Family-Size, automatic transmission, 5 door, 3-Row SUV which can seat 
 
 The Subaru has a special warranty that covers the **CVT assembly replacement (oh dear).** If we need this replaced it should be COVERED. Ask Lizzie for the file WarrantyEnhancedCVTTransmission.pdf.
 
+This car comes with both lane assist, cruise control and vehicle distance sensor. When these three are turned on and used together they provide the driver with a chance to take off their foot from the pedal, when in this mode the car will automatically adjust its speed based on the distance to the vehicle in-front and will even come to a complete stop if the car in-front of you breaks steadily. The lab would not recommend using this setting for city driving as there are too many potential hazards and even on the highway it is important to be aware of your surrounding. This feature is especially useful for long drives with one primary driver. Please use at your own discretion. 
+
 ## Using the vehicles
 ### Conditions
 To drive a lab car you must have held a valid licence for at least a year, and have at least 5 years of driving experience. Lizzie may also want to take you out for a spin in the car just to make sure you are comfortable with it. Only drive the Xterra if you are capable of using a manual transition, and beware that this car does not have a handbrake (ebrake). 
