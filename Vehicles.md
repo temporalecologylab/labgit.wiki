@@ -16,7 +16,7 @@ _If you're not sure of the answers, please reach out to the lab (please do not r
 ## When I should I change the tires on the Ascent?
 Generally if you're taking the car somewhere beyond metro-Vancouver between November and April (we don't switch to winter tires every winter unless the Ascent is heading out of town). Once the tires are changed to winter ones, they stay on through sometime in April. 
 
-If you don't know how to change the tires to winter tires please ask either Darwin, Mira or Faith how to do so, we would all love to show you how to do this (especially since writing instructions for this aren't particularly useful). 
+If you don't know how to change the tires or are unsure which tires are already on the Ascent, please ask either Darwin, Mira or Faith for assistance, we would all love to show you how to do this (especially since writing instructions for this aren't particularly useful given the first step is finding the jack point under the car). 
 
 ## The vehicles
 ### 1. Nissan Xterra 
@@ -24,7 +24,7 @@ The [Nissan Xterra](https://en.wikipedia.org/wiki/Nissan_Xterra) is an older (1s
 
 ### 2. Subaru Ascent
 The [Subaru Ascent](https://www.subaru.ca/WebPage.aspx?WebSiteID=282&WebPageID=22611&Range=Ascent&ModelYear=2020) 
-is a 2019 Family-Size, automatic transmission, 5 door, 3-Row SUV which can seat up to 8 people (although better put smaller people in the back seats)‎. Alternatively it functions as a big shinny van, and has more space in it than the Xterra. Parking is great with this car because it has loads of sensors and cameras, but make sure everything is turned off when you shut it down or the battery might die. 
+is a 2020 Family-Size, automatic transmission, 5 door, 3-Row SUV which can seat up to 8 people (although better put smaller people in the back seats)‎. Alternatively it functions as a big shinny van, and has more space in it than the Xterra. Parking is great with this car because it has loads of sensors and cameras, but make sure everything is turned off when you shut it down or the battery might die. 
 
 The Subaru has a special warranty that covers the **CVT assembly replacement (oh dear).** If we need this replaced it should be COVERED. Ask Lizzie for the file WarrantyEnhancedCVTTransmission.pdf.
 
