@@ -55,7 +55,7 @@ Sometimes journals want you to show all the changes you made on revision. They s
 2. I use this [this code](https://texblog.org/2018/08/14/track-changes-with-latexdiff/) which is ...
 
 ```
-latexdiff oldfile.tex currentfule.tex > file_diff.tex
+latexdiff oldfile.tex currentfile.tex > file_diff.tex
 bibtex file_diff
 pdflatex file_diff.tex
 ```
