@@ -6,7 +6,7 @@
 1. Is the insurance up to date?
 1. When is the last time the vehicle was serviced (oil change, check-over)? Does it need one before I use it?
 
-_If you're not sure of the answers, please reach out to the lab (please do not reach out just to Lizzie, please reach out to the vehicle lead people in lab tasks)._
+_If you're not sure of the answers, please reach out to the lab (please do not automatically reach out to Lizzie, please reach out to the vehicle lead people in lab tasks)._
 
 ## When you leave the lab vehicle after using it...
 1. Make sure it's clean -- especially on the inside (outside should be cleaned every so often, not so critical)
