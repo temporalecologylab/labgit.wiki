@@ -54,9 +54,11 @@ Sometimes journals want you to show all the changes you made on revision. They s
 1. Make a folder with a copy of your unrevised text and all figures. (I often end up putting the .tex files all in one folder, because otherwise the paths were annoying).  
 2. I use this [this code](https://texblog.org/2018/08/14/track-changes-with-latexdiff/) which is ...
 
-`latexdiff oldfile.tex currentfule.tex > file_diff.tex`
-`bibtex file_diff`
-`pdflatex file_diff.tex`
+```
+latexdiff oldfile.tex currentfule.tex > file_diff.tex
+bibtex file_diff
+pdflatex file_diff.tex
+```
 
 To get the ref lines not to wrap I just manually added breaks (`//`) as needed. Not pretty but worked. 
 
