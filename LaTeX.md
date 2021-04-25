@@ -48,6 +48,17 @@ If, like Lizzie, you're are stuck with [natbib](https://gking.harvard.edu/files/
 * You can add details before or after the citation within the parentheses by adding square brackets to this command (you must add two sets in my experience) so `\citep[e.g.,][]{Galileo, 1600}` would give you (e.g., Galileo).
 * If you want author (year), for example: Daru et al. (2019) said such and such .. then write: `\citet{daru2019} said such and such`
 
+### Diff your file
+Sometimes journals want you to show all the changes you made on revision. They suggest color-coding your file or track changes. This is fairly straightforward in Latex. Here's how Lizzie does it:
+
+1. Make a folder with a copy of your unrevised text and all figures. (I often end up putting the .tex files all in one folder, because otherwise the paths were annoying).  
+2. I use this [this code](https://texblog.org/2018/08/14/track-changes-with-latexdiff/) which is ...
+
+`latexdiff oldfile.tex currentfule.tex > file_diff.tex`
+`bibtex file_diff`
+`pdflatex file_diff.tex`
+
+To get the ref lines not to wrap I just manually added breaks (`//`) as needed. Not pretty but worked. 
 
 ### Beamer
 Here's the [Beamer tutorial](https://www.lucidchart.com/techblog/2016/12/07/how-to-make-a-presentation-in-latex/) Lizzie has used
