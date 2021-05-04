@@ -62,21 +62,25 @@ pdflatex file_diff.tex
 
 To get the ref lines not to wrap I just manually added breaks (`//`) as needed. Not pretty but worked. 
 
-### Beamer
-Here's the [Beamer tutorial](https://www.lucidchart.com/techblog/2016/12/07/how-to-make-a-presentation-in-latex/) Lizzie has used
+### To comment out large sections in LaTeX
+
+```
+\iffalse 
+Here's
+a
+couple
+lines 
+I want to comment out.
+\fi
+```
 
 ### todo notes
 [This page](https://tex.stackexchange.com/questions/9796/how-to-add-todo-notes) has nice formatting for todo notes.
 
-### To comment out large sections in LaTeX
 
-`\iffalse `
-`Here's`
-`a`
-`couple`
-`lines `
-`I want to comment out.`
-`\fi`
+### Beamer
+Here's the [Beamer tutorial](https://www.lucidchart.com/techblog/2016/12/07/how-to-make-a-presentation-in-latex/) Lizzie has used
+
 
 ### Sweave
 So you want to learn Sweave? Of course you do, it's the tweaked version of Tex that we use for most manuscripts in the lab!
