@@ -68,6 +68,16 @@ Here's the [Beamer tutorial](https://www.lucidchart.com/techblog/2016/12/07/how-
 ### todo notes
 [This page](https://tex.stackexchange.com/questions/9796/how-to-add-todo-notes) has nice formatting for todo notes.
 
+### To comment out large sections in LaTeX
+
+`\iffalse `
+`Here's`
+`a`
+`couple`
+`lines `
+`I want to comment out.`
+`\fi`
+
 ### Sweave
 So you want to learn Sweave? Of course you do, it's the tweaked version of Tex that we use for most manuscripts in the lab!
 
