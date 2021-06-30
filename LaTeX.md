@@ -48,6 +48,10 @@ If, like Lizzie, you're are stuck with [natbib](https://gking.harvard.edu/files/
 * You can add details before or after the citation within the parentheses by adding square brackets to this command (you must add two sets in my experience) so `\citep[e.g.,][]{Galileo, 1600}` would give you (e.g., Galileo).
 * If you want author (year), for example: Daru et al. (2019) said such and such .. then write: `\citet{daru2019} said such and such`
 
+A bunch of small weird things Lizzie has had to change ...
+* If you want to have a reference in your reference list that is not cited in your paper use `\nocite{}`
+* Alternatively, if you want to have cited references, but no reference list ... then use `\usepackage{bibentry}` and `\nobibliography{}` where you would usually use `\bibliography{}`
+
 ### Diff your file
 Sometimes journals want you to show all the changes you made on revision. They suggest color-coding your file or track changes. This is fairly straightforward in Latex. Here's how Lizzie does it:
 
@@ -73,6 +77,15 @@ lines
 I want to comment out.
 \fi
 ```
+
+### Other stuff ... 
+
+`\renewcommand{\thesection}{\thechapter\arabic{section}.} % period after section numbers`
+
+`\renewcommand{\figurename}{Fig.} % change figure names to Fig.`
+
+`\usepackage[labelsep=period]{caption} % period instead of a colon after Table`
+
 
 ### todo notes
 [This page](https://tex.stackexchange.com/questions/9796/how-to-add-todo-notes) has nice formatting for todo notes.
