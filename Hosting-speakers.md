@@ -17,8 +17,10 @@
 
 ## Speakers we have invited or would like to ...
 
-Nominated for BRC 2020: [Alison Donnelly](https://uwm.edu/geography/people/donnelly-alison/)
+Invited for BRC 2021: [Vianey Leos Barajas](https://vleosbarajas.com/)
+
 ### People we have wanted to invite ...
+* Kathleen Donohue
 * [Ryosuke Iritani](https://ryosukeiritani.wordpress.com/)
 * [Isabelle Chuine](https://www.cefe.cnrs.fr/fr/recherche/ef/dream/829-c/132-isabelle-chuine)
 * [Jordi Bascompte](http://www.bascompte.net/)
@@ -33,6 +35,7 @@ Nominated for BRC 2020: [Alison Donnelly](https://uwm.edu/geography/people/donne
 * [Eve R. Rickenbaker](https://www.com.washington.edu/2018/03/opening-the-garden-gate-for-all/) and [Abra Lee](https://longwoodgardens.org/education/longwood-fellows-program/meet-fellows) led TNC talk/discussion on "Uprooting Racism in Public Gardens"
 
 ### We have invited
+* [Alison Donnelly](https://uwm.edu/geography/people/donnelly-alison/)
 * Janneke Hille Ris Lambers
 * Peter Chesson
 * Mike Betancourt (course + seminar)
