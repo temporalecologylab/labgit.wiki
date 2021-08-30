@@ -34,3 +34,5 @@ Graphical Data Analysis with R -- [This link has most of the code and lots of pi
 [Fundamentals of Data Visualization](https://serialmentor.com/dataviz/) Oooh, pretty pictures!
 
 [A good overview on network visualization](https://www.data-to-viz.com/graph/network.html)
+
+[Tidyverse Skills for Data Science](https://jhudatascience.org/tidyversecourse/)
