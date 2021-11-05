@@ -4,8 +4,9 @@ You can swap dates with others if you need to or refine/improve your topic.
 
 Blog schedule:
 
-Sep 28 - Faith <br>
-Oct 22 - Mira <br>
-Nov 12 - Geoff <br>
-Dec 1 - Deirdre <br>
-Dec 20 - Dan <br>
+
+
+Nov 12 - Mira and Deirdre <br>
+Nov 26 - Geoff <br>
+Dec 10 - Dan <br>
+Dec 21 - Faith <br>
