@@ -29,3 +29,6 @@ not ...
 8. Put sensible things together. For example, introduce all the variables you're about to use together versus as you think of them.
 
 See also [SWC's Best Practices for Writing R Code](http://swcarpentry.github.io/r-novice-inflammation/06-best-practices-R/)
+
+## Shiny
+See also [Google Charts](https://developers.google.com/chart)
