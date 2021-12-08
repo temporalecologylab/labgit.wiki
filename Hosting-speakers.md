@@ -35,6 +35,7 @@ Invited for BRC 2021: [Vianey Leos Barajas](https://vleosbarajas.com/)
 * [Eve R. Rickenbaker](https://www.com.washington.edu/2018/03/opening-the-garden-gate-for-all/) and [Abra Lee](https://longwoodgardens.org/education/longwood-fellows-program/meet-fellows) led TNC talk/discussion on "Uprooting Racism in Public Gardens"
 
 ### We have invited
+* Vianey Leos Barajas
 * [Alison Donnelly](https://uwm.edu/geography/people/donnelly-alison/)
 * Janneke Hille Ris Lambers
 * Peter Chesson
