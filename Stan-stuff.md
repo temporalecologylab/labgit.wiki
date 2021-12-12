@@ -4,3 +4,5 @@
 > If you imagine the posterior (or the typical set) as a tall hill in the middle of a flat plain, then what a Monte Carlo sampler does is it tries to map out the shape of the hill by taking random steps around the hill & measuring height at each step. Additionally, it only takes a step if the elevation is higher in the next location, or takes the step with probability = (next location elevation / current location elevation) when the elevation of the next location is lower. If the steps that the sampler takes are very big, it will often miss or “overshoot” the area of higher elevation, and as such it’s acceptance rate will be lower. If the sampler takes very small steps, its acceptance rate will be high but it will be very slow and take a long time to explore the hill.
 
 [Cromwell's Rule](https://en.wikipedia.org/wiki/Cromwell%27s_rule)
+
+[Good post on divergences](https://www.martinmodrak.cz/2018/02/19/taming-divergences-in-stan-models/)
