@@ -14,6 +14,8 @@ Want to learn more about why open source and its history? Check out the [Revolut
 
 **Highly recommended:** This SWC (Software Carpentry) [overview of debugging](https://swcarpentry.github.io/python-novice-inflammation/11-debugging/index.html) is technically for Python, but has very little Python and code and generally applies to R.
 
+oma, mfrow and mar [all explained here](https://www.r-graph-gallery.com/74-margin-and-oma-cheatsheet.html)
+
 ## How to write readable R code
 These are rules according to Lizzie, they may seem anal-retentive and in some ways they are, but these formatting rules are standard for R and make your code easier to read; they communicate to others that you care about making your code readable (more info [here](https://www.khanacademy.org/computing/computer-programming/programming/writing-clean-code/pt/readable-code) and [here](https://www.freecodecamp.org/news/the-junior-developers-guide-to-writing-super-clean-and-readable-code-cd2568e08aae/)).
 1. Use the assign key (<-) when appropriate instead of using the equals (=) key too much.
