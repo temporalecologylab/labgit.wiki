@@ -6,3 +6,5 @@
 [Cromwell's Rule](https://en.wikipedia.org/wiki/Cromwell%27s_rule)
 
 [Good post on divergences](https://www.martinmodrak.cz/2018/02/19/taming-divergences-in-stan-models/)
+
+Lizzie's write-up on the [Bayesian/Stan workflow](https://github.com/lizzieinvancouver/bayesforever/blob/master/misc/bayesworkflow_tempeco.pdf)
