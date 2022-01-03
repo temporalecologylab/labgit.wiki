@@ -6,8 +6,8 @@ Blog schedule:
 
 
 
-Nov 12 - Mira  <br>
-Nov 26 - Deirdre <br>
-Dec 10 - Dan <br>
-Dec 21 - Geoff <br>
-Jan 04 - Faith <br>
+Jan 21 - Lizzie  <br>
+Feb 04 - Dan <br>
+Feb 18 - Geoff <br>
+Mar 04 - Deirdre <br>
+Mar 18 - Faith <br>
