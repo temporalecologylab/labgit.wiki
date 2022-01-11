@@ -8,3 +8,5 @@
 [Good post on divergences](https://www.martinmodrak.cz/2018/02/19/taming-divergences-in-stan-models/)
 
 Lizzie's write-up on the [Bayesian/Stan workflow](https://github.com/lizzieinvancouver/bayesforever/blob/master/misc/bayesworkflow_tempeco.pdf)
+
+Making cool plots [like the eye ones Dan had](https://cran.r-project.org/web/packages/tidybayes/vignettes/tidybayes.html#intervals-with-posterior-violins-eye-plots-stat_eye)
