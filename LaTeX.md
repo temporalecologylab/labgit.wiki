@@ -3,6 +3,8 @@
 `\usepackage{xr-hyper}`<br/>
 `\externaldocument{phencc_supp}`
 
+Faith found this link useful: https://tex.stackexchange.com/questions/41539/does-hyperref-work-between-two-files
+
 Don't forget you need aux files on both files for this to work.
 
 ### Adding S (or whatever) to tables, figures
