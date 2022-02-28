@@ -37,7 +37,7 @@ To drive a lab car you must have held a valid licence for at least a year, and h
 ### Mileage 
 In each vehicle there is a log book and a pen. You must log the millage at the beginning and end of your journey, as well as the reason for your journey. 
 
-To reconcile mileage and transfer funds you must complete the Wolkovich Lab's invoice template found in the _Wolkovich lab general/UBC Orders& Travel_ drive. The mileage rate is $0.49/km and the invoice should include a line detailing the travel destination and dates for each trip to and from campus.  
+To reconcile mileage and transfer funds you must complete the Wolkovich Lab's invoice template found in the _Wolkovich lab general/UBC Orders& Travel_ drive. The mileage rate is $0.49/km and the invoice should include a line detailing the travel destination and dates for each trip to and from campus. It is the responsibility of the vehicle manager to enter the mileage logged into the "mileage" tab of the "labexpense" Google sheet and draft the mileage invoice annually. This should be done prior to the end of the fiscal year, in late February.
 
 ### Fuel 
 The Ascent has a gas card in the glove box. This car generally works like a normal credit card (it has a pin code). **Always keep your receipts.** Also beware that the gas card cannot be used to pay for anything else and that some rural petrol garages may not accept it. Wherever possible use the bigger name garages in more populated areas. If you have to buy fuel in a garage where the fuel card doesn't work then you will need to use your own money and get reimbursed using the receipt.
