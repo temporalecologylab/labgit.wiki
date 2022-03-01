@@ -7,7 +7,7 @@ Faith found [this link useful](https://tex.stackexchange.com/questions/41539/doe
 
 Don't forget you need aux files on both files for this to work.
 
-Dan found that if you are compiling in RStudio, make sure to check your Preferences because there is a box you must uncheck to prevent RStudio from cleanup (IE not making) the necessary .aux files for cross-referencing. 
+Dan found that if you are compiling in RStudio, make sure to check your Preferences because there is a box you must uncheck to prevent RStudio from cleaning-up (IE not making) the necessary .aux files for cross-referencing. 
 
 ### Adding S (or whatever) to tables, figures
 `\renewcommand{\thetable}{S\arabic{table}}`<br/>
