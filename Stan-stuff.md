@@ -16,3 +16,12 @@ Making cool plots [like the eye ones Dan had](https://cran.r-project.org/web/pac
 [Good post on least squares versus Bayesian linear regression](https://towardsdatascience.com/introduction-to-bayesian-linear-regression-e66e60791ea7)
 
 [Comparing partial pooling, no pooling and other models with shrinkage plots etc.](https://www.tjmahr.com/plotting-partial-pooling-in-mixed-effects-models/)
+
+
+## MCMC
+
+Some good links that Lizzie has picked up along the way ... 
+* [MCMC for Bayesian posteriors for dummies](https://twiecki.io/blog/2015/11/10/mcmc-sampling/) -- lots of places explain MCMC, this explains it for a posterior
+* [A Practical Guide to MCMC](https://jellis18.github.io/post/2018-01-02-mcmc-part1/)
+* [Code your own MCMC in R](http://eriqande.github.io/sisg_mcmc_course/s03-01-intro-mcmc-in-R.nb.html)
+* Comparing algorithms? There's [my favorite comparison of samplers](https://chi-feng.github.io/mcmc-demo/) and [a big list](https://m-clark.github.io/docs/ld_mcmc/index_onepage.html)
