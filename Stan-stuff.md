@@ -26,5 +26,5 @@ Some good links that Lizzie has picked up along the way ...
 * [A Practical Guide to MCMC](https://jellis18.github.io/post/2018-01-02-mcmc-part1/)
 * [Code your own MCMC in R](http://eriqande.github.io/sisg_mcmc_course/s03-01-intro-mcmc-in-R.nb.html)
 * Comparing algorithms? There's [my favorite comparison of samplers](https://chi-feng.github.io/mcmc-demo/) and [a big list](https://m-clark.github.io/docs/ld_mcmc/index_onepage.html)
-* Best [brief explanation](https://arogozhnikov.github.io/2016/12/19/markov_chain_monte_carlo.html) HMC that I have found 
+* Best [brief explanation](https://arogozhnikov.github.io/2016/12/19/markov_chain_monte_carlo.html) of HMC that I have found 
 * Betancourt [video explaining HMC](https://www.youtube.com/watch?v=jUSZboSq1zg)
