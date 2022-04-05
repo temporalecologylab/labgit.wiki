@@ -24,6 +24,7 @@ Use `\R{refline1}` in your main text and `\lr{refline1}` in your letter. Then yo
 Here's an example of what my main text code looks like:
 
 ```
+\usepackage{lineno}
 \usepackage{xr-hyper}
 \externaldocument{phenncc_supp}
 % \externaldocument{letters/phencc/revision2/phencc_ELE_revletter2_p2} % Don't need to cross-reference letter.
@@ -35,6 +36,7 @@ Here's an example of what my main text code looks like:
 And for the letter:
 
 ```
+\usepackage{lineno}
 \usepackage{xr-hyper}
 \externaldocument{..//..//..//phencc}
 \newcommand{\lr}[1]{line~\lineref{#1}}
