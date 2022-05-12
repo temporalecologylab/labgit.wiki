@@ -61,9 +61,10 @@ A bunch of small weird things Lizzie has had to change ...
 **When journals accept tex files you generally need to embed your bibliography.** This is easy:
 1. LaTeX your file and do NOT trash the extra files. You need the .bbl file. Find it, copy the contents.
 2. Go to you tex file (journals do not take Sweave, so use your tex produced by Sweave) and find the line that builds the bibliography, for example: 
-`\bibliography{..//..//refs/ospreebibplusminimal}`. Replace it with the stuff you just copied. Tex this file to check it works (it should).
+`\bibliography{..//..//refs/ospreebibplusminimal}`. Replace it with the stuff you just copied. 
 3. Delete also your bibstyle line (e.g., `\bibliographystyle{/Users/Lizzie/Documents/EndnoteRelated/Bibtex/styles/gcb10authors}`).
-3. Voila! That was easy.
+4. Tex this file to check it works (it should).
+5. Voila! That was easy.
 
 ### Diff your file
 Sometimes journals want you to show all the changes you made on revision. They suggest color-coding your file or track changes. This is fairly straightforward in Latex. Here's how Lizzie does it:
