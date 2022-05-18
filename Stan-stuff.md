@@ -1,3 +1,9 @@
+## See also, the Bayes repo
+
+This covers Bayes reading groups 2018 (UBC) onward. Check out the [wiki](https://github.com/lizzieinvancouver/bayesforever/wiki)
+
+This repo includes Faith's [lovely drawings of normal distributions](https://github.com/lizzieinvancouver/bayesforever/blob/master/Projects/Faith/NormalDistributions.png). More of her drawings on NCP, funnels etc. [one level up](https://github.com/lizzieinvancouver/bayesforever/blob/master/Projects/Faith)
+
 * Note on `adapt_delta` (from [Stan warnings](https://mc-stan.org/misc/warnings.html)), "adapt_delta parameter (see below for example code). This is the target average proposal acceptance probability during Stan’s adaptation period, and increasing it will force Stan to take smaller steps."[This](https://discourse.mc-stan.org/t/adapt-delta/7947/2) has a nice explanation of how acceptance and step size relate: 
 > I’m still a beginner with Stan too, but as far as I understand, adapt_delta is the average probability of accepting a posterior draw. The probability of accepting a posterior draw is related to step size - how far the sampler “jumps” on each draw. To increase probability of acceptance, the sampler needs to decrease step size, and take smaller, more careful steps.
 
