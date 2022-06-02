@@ -6,7 +6,8 @@ All eligible Canadian citizens are also expected to apply for NSERC Graduate Sch
 
 **Canadian Scholarships:**
 
-** 2022 wildlife science scholarships**
+**2022 wildlife science scholarships**
+
 From Adam Ford:
 New wildlife science 'scholarships' available for graduate students based at any post-secondary institution in British Columbia. This funding call comes through [Together for Wildlife](https://www2.gov.bc.ca/gov/content/environment/plants-animals-ecosystems/wildlife/together-for-wildlife), which is a government effort focused on the stewardship of terrestrial, not-at-risk species and habitat in BC. The funds are being administered by the Interior Universities Research Coalition (https://iurc.ca/home.html). The Call for Proposals includes a preference for projects working across regions and universities and for those centering Indigenous-led research and students. Scholarships are to be distributed as grants to a Principal Investigator based at a BC university, with >$20,000 for stipend and up to $5000 additional for non-stipend funds (0% overhead). I kindly encourage everyone to reach out to their 'wildlife science' colleagues inside and outside of academia to share this information widely.
 
