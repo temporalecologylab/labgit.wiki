@@ -10,6 +10,6 @@ Here's my experience with Spoonflower in June 2022. You should follow [their inf
 
 ![mydesign](https://user-images.githubusercontent.com/2153556/171935824-8e53b764-bedf-4e68-9682-33f392cfedf4.png)
 
-The poster was $22 USD or $28 CAD. I ordered on 3 June to get it by 16 June was an additional $17 USD or about $19 CAD so I just ordered rush (guaranteed by 13 June for an additional $34 USD beyond the base $3 price, or $41 additional CAD; I did rushed so I would have time to print it elsewhere if there were issues). 
+The poster was $22 USD or $28 CAD. Base shipping of 7-9 days is $3 USD or $3.77 CAD. Cheap! I ordered on 3 June to get it by 16 June was an additional $19 USD or about $24 CAD so I just ordered rush (guaranteed by 13 June for an additional $34 USD beyond the base $3 price, or $41 additional CAD; I did rushed so I would have time to print it elsewhere if there were issues). 
 
 Basically, if you need your poster soon, then UBC printing may be a fair price; if you can plan ahead Spoonflower is cheap! 
