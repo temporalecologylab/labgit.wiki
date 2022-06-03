@@ -2,11 +2,11 @@
 
 Lizzie recommends fabric posters if you're traveling. In June 2022 she did some searching on options.
 * [UBC has a printing service](https://it.ubc.ca/services/desktop-print-services/printing-services/details-and-pricing)... an A0 fabric is $77 and it sounds like they may be quick ....
-* [Spoonflower](https://www.spoonflower.com/) is commonly recommended, though I cannot figure out speed [(see here for the most info I found)](https://support.spoonflower.com/hc/en-us/articles/209604846-How-Long-Will-It-Take-to-Get-My-Order-) or cost. But here's one [one positive review with good photos](https://blogs.nicholas.duke.edu/fuelforthought/how-to-print-your-conference-poster/) and [one more](https://www.ascb.org/careers/how-to-print-a-fabric-poster/). 
+* [Spoonflower](https://www.spoonflower.com/) is commonly recommended, though I cannot figure out speed [(see here for the most info I found)](https://support.spoonflower.com/hc/en-us/articles/209604846-How-Long-Will-It-Take-to-Get-My-Order-) or cost exactly (but see below!). But here's one [one positive review with good photos](https://blogs.nicholas.duke.edu/fuelforthought/how-to-print-your-conference-poster/) and [one more](https://www.ascb.org/careers/how-to-print-a-fabric-poster/). 
 
 What's the minimum font? 24 pt is recommended by [UCLA guidelines](https://guides.library.ucla.edu/c.php?g=223540&p=1480858) and [The Molecular Ecologist](https://www.molecularecologist.com/2016/06/03/10-simple-rules-for-designing-a-scientific-poster/) seconds that, plus 36 pt for subheaders and 85 pt for the main title.
 
-Here's my experience with Spoonflower in June 2022. You should follow [their info on how to print a poster here.](https://support.spoonflower.com/hc/en-us/articles/204266984-How-to-Create-a-Fabric-Poster-from-a-PowerPoint-or-PDF). You need your file setup to 150 DPI as an image (I did JPG) and then, since I needed A0 (about 33" by 46.8") and the fabric they recommend is 56" wide I rotated my image, so I only needed to buy 1 yard. 
+Here's my experience with Spoonflower in June 2022. You should follow [their info on how to print a poster here.](https://support.spoonflower.com/hc/en-us/articles/204266984-How-to-Create-a-Fabric-Poster-from-a-PowerPoint-or-PDF). You need your file setup to 150 DPI as an image (I did JPG) and then, since I needed A0 (about 33" by 46.8") and the fabric they recommend is 56" wide I rotated my image, so I only needed to buy 1 yard. I also found this website on [pricing and speed.](https://www.spoonflower.com/presentation-posters)
 
 ![mydesign](https://user-images.githubusercontent.com/2153556/171935824-8e53b764-bedf-4e68-9682-33f392cfedf4.png)
 
