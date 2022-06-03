@@ -6,7 +6,7 @@ Lizzie recommends fabric posters if you're traveling. In June 2022 she did some 
 
 What's the minimum font? 24 pt is recommended by [UCLA guidelines](https://guides.library.ucla.edu/c.php?g=223540&p=1480858) and [The Molecular Ecologist](https://www.molecularecologist.com/2016/06/03/10-simple-rules-for-designing-a-scientific-poster/) seconds that, plus 36 pt for subheaders and 85 pt for the main title.
 
-Here's my experience with Spoonflower in June 2022. You should follow [their info on how to print a poster here.](https://support.spoonflower.com/hc/en-us/articles/204266984-How-to-Create-a-Fabric-Poster-from-a-PowerPoint-or-PDF). You need your file setup to 150 DPI as an image (I did JPG) and then, since I needed A0 (about 33" by 46.8") and the fabric they recommend is 56" wide I rotated my image, so I only needed to buy 1 yard. I also found this website on [pricing and speed.](https://www.spoonflower.com/presentation-posters)
+Here's my (Lizzie's) experience with Spoonflower in June 2022. You should follow [their info on how to print a poster here.](https://support.spoonflower.com/hc/en-us/articles/204266984-How-to-Create-a-Fabric-Poster-from-a-PowerPoint-or-PDF). You need your file setup to 150 DPI as an image (I did JPG) and then, since I needed A0 (about 33" by 46.8") and the fabric they recommend is 56" wide I rotated my image, so I only needed to buy 1 yard. I also found this website on [pricing and speed.](https://www.spoonflower.com/presentation-posters)
 
 ![mydesign](https://user-images.githubusercontent.com/2153556/171935824-8e53b764-bedf-4e68-9682-33f392cfedf4.png)
 
