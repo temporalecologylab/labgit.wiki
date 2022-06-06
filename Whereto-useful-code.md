@@ -13,7 +13,8 @@ The full code is [here](https://github.com/scelmendorf/wood_formation_phenology/
 From Mira:
 
 Here's the GDD code I adapted for winegrapes from Cat's code.
-
-`# GDD for vassal - GDD base temp = 10`
-`vas$gddbase <- ifelse(vas$mean_temp >=10, vas$mean_temp-10, 0)`
-`vas$gdd <- ave(vas$gddbase, vas$year, FUN=cumsum)`
+```
+# GDD for vassal - GDD base temp = 10
+vas$gddbase <- ifelse(vas$mean_temp >=10, vas$mean_temp-10, 0)
+vas$gdd <- ave(vas$gddbase, vas$year, FUN=cumsum)
+```
