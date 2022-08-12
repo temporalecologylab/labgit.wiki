@@ -1,3 +1,10 @@
+## Talks and info
+
+* [Here are the slides I organized based on what people sent](https://github.com/temporalecologylab/labgit/blob/master/careers/TempEcoSkillTranslationPost.pdf)
+* Here is where I will eventually link to Tim's great slides. 
+
+## Translating skills lab meeting
+
 On 11 August 2022, we had a great lab meeting about careers. The topic was: Translating skills gained in research to other industries outside academia, but we covered a lot thanks to Tim and Cat who joined us. Here are my notes from the meeting:
 
 Top quotes:
