@@ -34,5 +34,38 @@ not ...
 
 See also [SWC's Best Practices for Writing R Code](http://swcarpentry.github.io/r-novice-inflammation/06-best-practices-R/)
 
+## R info/starting new scripts 
+
+Every time you make a new R file, please add a description of what is does in the README file (should be one in the folder, if not -- add one). Also when you make an R file Please annotate at the top:
+
+    who started the script
+    when it was started
+    what it is for
+    extra info that might be useful
+    Also do some housekeeping (clear working directory and set stringsasfactors = false) before running any other code. For example, here is the start of one of R r scripts
+```
+        #Napa Climate analysis code
+        #started December 29th, but heavily based on a pervious code called TrialOneLayer that got too messy
+        #Started by Faith during a very cold winter break (-7C and snow)
+
+
+        #Questions relate to climate, and what climate variables are important for winegrapes, so I
+        #can ask if there has been important changes in the Nappa valley recently
+
+        #This code either runs on Midge, where is uses the larger Napa extent that runs to the coast, or it runs a small trial on
+        #Faith's local computer using a smaler definition of Napa Valley. The Midge version saves all the output stacks
+        # as .nc files, wherease the local computer version reads in an rData file. You will need to either run this code
+        #on Midge first or get a copy of the .nc files from someone who has.
+        #Either type requires tiles of min and max temps extracted from
+        #Daymet.
+
+        #Housekeeping
+        rm(list = ls())
+        options(stringsAsFactors = FALSE)
+
+        #Libraries
+```
+ 
+
 ## Shiny
 See also [Google Charts](https://developers.google.com/chart)
