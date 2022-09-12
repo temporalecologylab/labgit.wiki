@@ -35,6 +35,7 @@ not ...
 See also [SWC's Best Practices for Writing R Code](http://swcarpentry.github.io/r-novice-inflammation/06-best-practices-R/)
 
 ## R info/starting new scripts 
+(Thanks for Faith for typing this up.)
 
 Every time you make a new R file, please add a description of what is does in the README file (should be one in the folder, if not -- add one). Also when you make an R file Please annotate at the top:
 
@@ -43,6 +44,7 @@ Every time you make a new R file, please add a description of what is does in th
     what it is for
     extra info that might be useful
     Also do some housekeeping (clear working directory and set stringsasfactors = false) before running any other code. For example, here is the start of one of R r scripts
+
 ```
         #Napa Climate analysis code
         #started December 29th, but heavily based on a pervious code called TrialOneLayer that got too messy
