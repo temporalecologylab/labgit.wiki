@@ -1,7 +1,9 @@
 ## Talks and info
 
 * [Here are the slides I organized based on what people sent](https://github.com/temporalecologylab/labgit/blob/master/careers/TempEcoSkillTranslationPost.pdf) (the last slide is not exact to this presentation! I forgot to edit and wanted a lab photo in there). 
-* [Here is Tim's great talk](https://github.com/temporalecologylab/labgit/blob/master/careers/2022-08-10_savas_tips.pdf). 
+* [Here is Tim's great talk](https://github.com/temporalecologylab/labgit/blob/master/careers/2022-08-10_savas_tips.pdf) 
+
+For both talks, Lizzie also has the Keynote versions; just ask if you want them. 
 
 ## Translating skills lab meeting
 
