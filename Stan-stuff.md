@@ -7,7 +7,9 @@
 
 [Cromwell's Rule](https://en.wikipedia.org/wiki/Cromwell%27s_rule)
 
-[Good post on divergences](https://www.martinmodrak.cz/2018/02/19/taming-divergences-in-stan-models/)
+`Variable definition base type mismatch, variable declared as base type real[ ] variable definition has base type vector error` -- Betancourt helpfully explains, "The problem is that the right hand side is a `vector` type in Stan, but you’re trying to define a `real[]` array on the left-hand side.  In `R` these are equivalent but Stan differentiates linear algebra vectors from containers of real numbers, hence the error message.  The easiest solution would be to use vector type on the left hand side..." `vector[N] mu = a_z + a[species] + ((b_z + b[species]))' * year; `
+
+[Post on divergences](https://www.martinmodrak.cz/2018/02/19/taming-divergences-in-stan-models/)
 
 [Useful post on how to plot divergences, and deal with divergences due to small values of sigma](https://discourse.mc-stan.org/t/help-reparameterize-gp-model-to-remove-divergent-transitions/26425/22)
 
@@ -20,6 +22,12 @@ Making cool plots [like the eye ones Dan had](https://cran.r-project.org/web/pac
 [Comparing partial pooling, no pooling and other models with shrinkage plots etc.](https://www.tjmahr.com/plotting-partial-pooling-in-mixed-effects-models/)
 
 Dan Simpson on [conjugate priors](https://dansblog.netlify.app/posts/2021-10-14-priors2/) or, as he calls them, 'The crystal deoderant of Bayesian statistics'
+
+## N effective
+
+I used to aim for 10% of samples, but Betancourt explained, "Formally it depends on your inferential goals.  If you’re looking at broad summaries then an effective sample size of a few hundred for all relevant variables is often sufficient, but if you need really precise summaries, such an extreme tail probabilities or corresponding quantiles, then you might need thousands or even ten thousands.
+
+A decent incremental effective sample size, n_eff / iteration of 0.10 or higher, indicates that the sampler is working pretty efficiently.  Conveniently it also means that for Stan’s default of 4000 iterations (1000 iterations from 4 Markov chains) the total effective sample size should hit the 100 heuristic needed for broad summaries."
 
 ## See also the Bayes repo
 
