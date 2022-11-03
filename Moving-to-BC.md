@@ -4,7 +4,7 @@ _Some of the below is taken from info Lizzie received when moving to Vancouver a
 
 ## I.  Work permit
 
-When you arrive at the border (or at the airport), have your letter of invitation in hand.  Make sure that the dates on your letter of invitation are correct.  
+When you arrive at the border (or at the airport), have your letter of invitation in hand.  Make sure that the dates on your letter of invitation are correct. Bring any other documentation you can imagine they may want such as: LMIA (if you have one), evidence of your PhD (Lizzie brought her physical document) etc..
 
 The work permit will be issued fairly quickly (45 minutes to 3 hours).  Before leaving, double-check that everything on it is correct.  All other documents in Canada will have the same spelling of your name as your work permit, right or wrong.  If there is an error, it will take a month to correct and multiple office visits, so better to catch it immediately.
 
