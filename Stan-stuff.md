@@ -1,3 +1,38 @@
+# Stan (spelled with only one capital letter, despite what else you may see)
+
+## How to get started?
+
+_This 'how to get started' part is in development, if you can help improve it, please do! _
+
+We use the Stan language for many of our models in the lab. So a first step is to get Stan running and -- if you have time -- read up a little on it. Here are some resources to do that:
+
+[Stan](https://mc-stan.org/)
+[Stan Discourse (forum)](https://discourse.mc-stan.org/)
+
+[Get rstan running on your machine](https://mc-stan.org/users/interfaces/rstan) (if you have issues, review Discourse above, and if it's not answered there consider posting).
+
+f you have more time, you could read up a little on the langauge. There's lots of intros to Stan out there, which I have not fully perused, so if you find a better one (or one you like more), please let me know. For now, here's one that seems fine:
+https://bookdown.org/marklhc/notes_bookdown/brief-introduction-to-stan.html
+
+Mike Betancourt has great writing on Stan:
+https://betanalpha.github.io/assets/case_studies/stan_intro.html -- An Introduction to Stan
+Though it is more math focused than other overviews of Stan it is very good; so try not to be overwhelmed by the math and see what you can learn from it.
+
+There's also an in-progress book that introduces Stan and has some good info (but some parts of the book are not done, so it's definitely pretty hit or miss): http://www.stat.columbia.edu/~gelman/workflow_book/bayes-workflow-book-master/_book/introduction.html 
+
+Mike's other resources:
+https://betanalpha.github.io/writing/
+https://betanalpha.github.io/assets/case_studies/modeling_and_inference.html Probabilistic Modeling and Statistical Inference (tricky)
+
+When you start, we are note going to be asking you to write models de novo, we'll be asking for your help running models, so things to focus on reading up on are diagnostics of Stan models. Some reading on that:
+https://betanalpha.github.io/assets/case_studies/identifiability.html
+https://mc-stan.org/misc/warnings.html
+
+
+https://github.com/temporalecologylab/labgit/wiki/Stan-stuff
+https://github.com/temporalecologylab/labgit/wiki/Stats-books-and-links
+https://github.com/lizzieinvancouver/bayesforever/wiki/Useful-links
+
 ## Warnings and miscellaneous links
 
 * Note on `adapt_delta` (from [Stan warnings](https://mc-stan.org/misc/warnings.html)), "adapt_delta parameter (see below for example code). This is the target average proposal acceptance probability during Stan’s adaptation period, and increasing it will force Stan to take smaller steps."[This](https://discourse.mc-stan.org/t/adapt-delta/7947/2) has a nice explanation of how acceptance and step size relate: 
