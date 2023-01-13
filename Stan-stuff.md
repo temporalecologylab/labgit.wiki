@@ -1,10 +1,14 @@
-# Stan (spelled with only one capital letter, despite what else you may see)
+### Stan 
+
+Spelled with only one capital letter, despite what else you may see.
+
+We use the Stan language for many of our models in the lab. To use it you need both programming expertise and stats knowledge.
 
 ## How to get started?
 
-_This 'how to get started' part is in development, if you can help improve it, please do! _
+_This 'how to get started' part is in development, if you can help improve it, please do!_
 
-We use the Stan language for many of our models in the lab. So a first step is to get Stan running and -- if you have time -- read up a little on it. Here are some resources to do that:
+So a first step is to get Stan running and -- if you have time -- read up a little on it. Here are some resources to do that:
 
 [Stan](https://mc-stan.org/)
 [Stan Discourse (forum)](https://discourse.mc-stan.org/)
