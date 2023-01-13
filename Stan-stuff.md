@@ -15,7 +15,7 @@ So a first step is to get Stan running and -- if you have time -- read up a litt
 
 [Get rstan running on your machine](https://mc-stan.org/users/interfaces/rstan) (if you have issues, review Discourse above, and if it's not answered there consider posting).
 
-f you have more time, you could read up a little on the langauge. There's lots of intros to Stan out there, which I have not fully perused, so if you find a better one (or one you like more), please let me know. For now, here's one that seems fine:
+If you have more time, you could read up a little on the langauge. There's lots of intros to Stan out there, which I have not fully perused, so if you find a better one (or one you like more), please let me know. For now, here's one that seems fine:
 https://bookdown.org/marklhc/notes_bookdown/brief-introduction-to-stan.html
 
 Mike Betancourt has great writing on Stan:
@@ -32,10 +32,11 @@ When you start, we are note going to be asking you to write models de novo, we'l
 https://betanalpha.github.io/assets/case_studies/identifiability.html
 https://mc-stan.org/misc/warnings.html
 
-
 https://github.com/temporalecologylab/labgit/wiki/Stan-stuff
 https://github.com/temporalecologylab/labgit/wiki/Stats-books-and-links
 https://github.com/lizzieinvancouver/bayesforever/wiki/Useful-links
+
+Lizzie (or someone) need to make a Sweave file to show others how to understand rstanarm output. I do have some notes [here](https://github.com/lizzieinvancouver/localadaptclim/blob/main/Analyses/script_stan_glmer.R) for now.
 
 ## Warnings and miscellaneous links
 
