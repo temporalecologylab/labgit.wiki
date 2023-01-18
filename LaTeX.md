@@ -120,7 +120,7 @@ So you want to learn Sweave? Of course you do, it's the tweaked version of Tex t
 * I gave a talk on Sweave long ago, the example file I wrote is [located on demoweave repo here](https://github.com/lizzieinvancouver/demoSweave/tree/master/docs)
 * [This repo has an example of a recent ms Lizzie wrote with Sweave](https://github.com/lizzieinvancouver/buds/tree/master/docs/ms) -- in particular check out SuppMat_Budburst.Rnw and Buburst.Rnw ... you'll see an example of an R file written with Stan and Sweave in mind [here](https://github.com/lizzieinvancouver/buds/blob/master/analyses/Pheno%20Budburst%20analysis.R)
 
-### Sweave
+### Rmarkdown and knitr
 Sweave is pretty awesome, but everyone seems to be talking about Markdown and knitr, so maybe you want to learn about them too! 
 
 **Step 1** 
