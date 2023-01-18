@@ -120,6 +120,13 @@ So you want to learn Sweave? Of course you do, it's the tweaked version of Tex t
 * I gave a talk on Sweave long ago, the example file I wrote is [located on demoweave repo here](https://github.com/lizzieinvancouver/demoSweave/tree/master/docs)
 * [This repo has an example of a recent ms Lizzie wrote with Sweave](https://github.com/lizzieinvancouver/buds/tree/master/docs/ms) -- in particular check out SuppMat_Budburst.Rnw and Buburst.Rnw ... you'll see an example of an R file written with Stan and Sweave in mind [here](https://github.com/lizzieinvancouver/buds/blob/master/analyses/Pheno%20Budburst%20analysis.R)
 
+### Sweave
+Sweave is pretty awesome, but everyone seems to be talking about Markdown and knitr, so maybe you want to learn about them too! 
+
+**Step 1** 
+Overleaf has some great resources to start: [Writing Markdown in LaTeX Documents](https://www.overleaf.com/learn/how-to/Writing_Markdown_in_LaTeX_Documents)
+Xie et al. (2022) also has a great [online book to reference.](https://bookdown.org/yihui/rmarkdown/)
+
 ### Sublime
 Faith likes to write her code in Sublime. She likes the colouring system, the navigation bar and how highlighting a word lets me search for every occurrence in the code. This helps with debugging. She also loves that she can do all her coding in the same place - Stan, Latex, Sweave, R, plain text. That said, getting set up in the first place is a was a bit of a headache. It took days of scouring the internet and trying things for her to get each language working. She does have a linux machine though, which always makes things harder.
 
