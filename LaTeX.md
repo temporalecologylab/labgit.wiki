@@ -130,7 +130,7 @@ intall.packages("rmarkdown")
 ```
 
 There are a lot of great resources to start and handy cheatsheets available, some resources you might want to review are:
-* Rstudio's resources: [Introductory video](https://rmarkdown.rstudio.com/lesson-1.html)
+* Rstudio's resources: [Introductory material and cheatsheet](https://rmarkdown.rstudio.com/lesson-1.html)
 * Alex Douglas also has a great tutorial: [Introduction to R markdown](https://alexd106.github.io/intro2R/Rmarkdown_intro.html)
 * Overleaf's: [Writing Markdown in LaTeX Documents](https://www.overleaf.com/learn/how-to/Writing_Markdown_in_LaTeX_Documents)
 * Xie et al. (2022) also has a great [online book to reference.](https://bookdown.org/yihui/rmarkdown/)
