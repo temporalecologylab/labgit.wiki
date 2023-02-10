@@ -80,7 +80,12 @@ if you want to use base R graphics then just call
 ```
 hist(x, breaks=bins, prob=T)
 ```
+The `prob=T` argument normalizes each bin by the total length of `x` and the individual bin width.  If the bins all have the same width then this is basically equivalent to normalizing by the total counts.
+
+In the limit that the bin widths go to zero the `prob=T` histogram will converge to a probability density function, but for finite bin widths it’s really just a scaled histogram.  One _can_ interpret the scaled histogram as a density function estimator but at the same time one doesn’t _have_ to bring in this baggage and just enjoy a nice looking normalized histogram.  :-)
 I’ve used transparency to decent effect for comparing two histograms — see for example the last figure in Section 4.3 of https://betanalpha.github.io/assets/case_studies/factor_modeling.html#43_Overlapping_Factor_Models_in_Action, but I don’t think that it scales well to more than two histograms.
+
+What about overlapping a bunch Lizzie asked and Mike replied:
 
 If I had to compare more than two histograms I would probably try to work with unfilled histograms with the common borders also removed.  See for example the output of the “line_hist_comp” function in the second figure of Section 2.2.4 in https://betanalpha.github.io/assets/case_studies/general_taylor_models.html#224_BinaryLogitLogistic_Regression.  Without removing the lines in between the bins I think that it’s too hard to differentiate the histograms without fill colors.
 
