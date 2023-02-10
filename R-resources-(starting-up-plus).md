@@ -76,6 +76,10 @@ You can get the counts from an R histogram with:
 counts <- hist(x, breaks=breaks)$counts
 counts <- counts / sum(counts)
 ```
+if you want to use base R graphics then just call
+```
+hist(x, breaks=bins, prob=T)
+```
 I’ve used transparency to decent effect for comparing two histograms — see for example the last figure in Section 4.3 of https://betanalpha.github.io/assets/case_studies/factor_modeling.html#43_Overlapping_Factor_Models_in_Action, but I don’t think that it scales well to more than two histograms.
 
 If I had to compare more than two histograms I would probably try to work with unfilled histograms with the common borders also removed.  See for example the output of the “line_hist_comp” function in the second figure of Section 2.2.4 in https://betanalpha.github.io/assets/case_studies/general_taylor_models.html#224_BinaryLogitLogistic_Regression.  Without removing the lines in between the bins I think that it’s too hard to differentiate the histograms without fill colors.
