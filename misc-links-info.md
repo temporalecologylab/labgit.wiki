@@ -8,3 +8,6 @@ The official travis docs: https://docs.travis-ci.com/user/languages/r/ are an ok
 
 ## Stats courses
 [Recommended Coursera basic stats class](https://www.coursera.org/learn/stanford-statistics?action=enroll)
+
+## Icebreaker questions
+[A giant list, thanks to Dorris Scott for pointing me to this.](https://museumhack.com/list-icebreakers-questions/)
