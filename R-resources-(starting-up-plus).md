@@ -65,7 +65,22 @@ options(stringsAsFactors = FALSE)
 
 # libraries
 ```
- 
+
+## Visualizing histograms
+
+From Mike Betancourt:
+When trying to compare two histograms with different numbers of total counts you can always just normalize by the total counts!  In fact if you normalize by the total counts * bin_width then the histogram becomes a crude density estimator in the sense that as the bin width goes to zero the bin heights will converge to the local density values.  For finite bin widths, however, you get the benefit of having an interpretable histogram.
+
+You can get the counts from an R histogram with:
+```
+counts <- hist(x, breaks=breaks)$counts
+counts <- counts / sum(counts)
+```
+I’ve used transparency to decent effect for comparing two histograms — see for example the last figure in Section 4.3 of https://betanalpha.github.io/assets/case_studies/factor_modeling.html#43_Overlapping_Factor_Models_in_Action, but I don’t think that it scales well to more than two histograms.
+
+If I had to compare more than two histograms I would probably try to work with unfilled histograms with the common borders also removed.  See for example the output of the “line_hist_comp” function in the second figure of Section 2.2.4 in https://betanalpha.github.io/assets/case_studies/general_taylor_models.html#224_BinaryLogitLogistic_Regression.  Without removing the lines in between the bins I think that it’s too hard to differentiate the histograms without fill colors.
+
+At the same time once you start trying to overlap more than two histograms I think that it may be useful to step back and ask what you’re actually trying to achieve in the figure.  Are you comparing all of the individual histograms to each other?  Or is there a natural baseline to which the histograms can be compared?  For example if you really want to compare different histograms of x_n values to a common baseline histogram of x_baseline values then you can create histograms of differences (x_n - x_baseline) values.  Or if there’s a natural baseline value, for example zero, then you can plot each histogram separately and then fill in the bins above (or below) zero which will quickly communicate how much each histogram is above (or below) that baseline value.
 
 ## Shiny
 See also [Google Charts](https://developers.google.com/chart)
