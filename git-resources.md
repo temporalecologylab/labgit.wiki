@@ -5,6 +5,7 @@
 * [Become a git pro in one blog](https://itnext.io/become-a-git-pro-in-just-one-blog-a-thorough-guide-to-git-architecture-and-command-line-interface-93fbe9bdb395)
 * Recommended [happygitwithR](https://happygitwithr.com/)
 * Software Carpentry's [Version Control with git](http://swcarpentry.github.io/git-novice/guide/)
+* Good [starting tutorial for RStudio users](https://nceas.github.io/training-git-intro/getting-started-with-git-rstudio.html)
 
 Branches
 * Apparently you can [clone a single branch](https://stackoverflow.com/questions/4811434/clone-only-one-branch/14930421#14930421)
