@@ -2,15 +2,10 @@
 * There are a number of free vector files (e.g. in .svg or .ai format) available to download in different websites (https://www.freepik.com/vectors/illustrations and similar ones). I tend to search for the topic or silhouette I'm interested in and then download those without copyright and usually modify them after in illustrator. 
 * I use mostly Inkscape fod my figures, which is the freecode version of Adobe creator/Illustrator. The icons and image usually I do myself in inkscape too (having a stylus touch screen helps).
 
-* For my figures, I use R with the ggplot2 package. Once I have the backbone, I use the program GIMP to change the colors and distribution if I place multiple graphs in one figure. I use this program because it is free, but photoshop or illustrator can do the same. For the presentations, I only use power point with lots of photos. 
-
-Sometimes having inspiration helps to know how to present data:
-
-[This is a good guideline for graphs in R (using ggplot or base R)](https://r-graph-gallery.com/index.html)
-
-[This has lots of color palettes that you can use in your figures](https://colorpalettes.net/category/orange/page/5/)
-
-[This is a good way to find the best way to present your data accordingly to what you have.](https://datavizproject.com/)
+* For my figures, I use R with the ggplot2 package. Once I have the backbone, I use the program GIMP to change the colors and distribution if I place multiple graphs in one figure. I use this program because it is free, but photoshop or illustrator can do the same. For the presentations, I only use power point with lots of photos. Sometimes having inspiration helps to know how to present data (see below links):
+* [This is a good guideline for graphs in R (using ggplot or base R)](https://r-graph-gallery.com/index.html)
+* [This has lots of color palettes that you can use in your figures](https://colorpalettes.net/category/orange/page/5/)
+* [This is a good way to find the best way to present your data accordingly to what you have.](https://datavizproject.com/)
 
 
 ## Travis
