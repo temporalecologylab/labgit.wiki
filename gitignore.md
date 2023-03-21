@@ -6,6 +6,7 @@ Here's what Lizzie usually adds to her .gitignore files:
 *.rda
 *.Rds
 *.Rhistory
+*.Rapp.history
 
 *.DS_Store
 
