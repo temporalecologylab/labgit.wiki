@@ -11,10 +11,10 @@ Applications can be submitted using the Forestry TA portal:
 [https://teachingsupport.forestry.ubc.ca/ta-portal-landing-page/](https://teachingsupport.forestry.ubc.ca/ta-portal-landing-page/)
 
 Courses TAed by previous students include:
-*CONS101 - Introduction to Conservation
-*FRST201 - Introduction to Forest Sciences
-*CONS310 - Lizzie's climate change class
-*FRST150 - Scientific writing
+* CONS101 - Introduction to Conservation
+* FRST201 - Introduction to Forest Sciences
+* CONS310 - Lizzie's climate change class
+* FRST150 - Scientific writing
 
 It is also possible to TA in other departments, such as Geography or Biology. But these are through different application portals.
 
