@@ -8,7 +8,7 @@ Note: Chemical Safety training includes an in person portion that is located at 
 
 New graduate students should also ask to be shown the location of shared equipment, specifically the autoclave machine, ice making machine, freezers, ultra-pure water filter, and walk-in cold room. 
 
-Finally, all individuals in the lab should complete an Individual Safety Plan (ISP). The first page of this document is included in your orientation package with the POTR form. As outlined on this cover page, your ISP should address the following topics:
+Finally, all individuals in the lab should complete an Individual Safety Plan (ISP) annually. The first page of this document is included in your orientation package with the POTR form. As outlined on this cover page, your ISP should address the following topics:
 
 **1. Hazards:**
 
