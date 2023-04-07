@@ -1,6 +1,7 @@
 Here's what Lizzie usually adds to her .gitignore files:
 
-```*.RData
+```
+*.RData
 *.Rda
 *.rds
 *.rda
