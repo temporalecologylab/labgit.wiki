@@ -22,7 +22,7 @@ The official travis docs: https://docs.travis-ci.com/user/languages/r/ are an ok
 ## Icebreaker questions
 [A giant list, thanks to Dorris Scott for pointing me to this.](https://museumhack.com/list-icebreakers-questions/)
 
-## Introduction to atmospheric science book
+## Climate stuff
 Temporal versus spatial scales in climate requested from Ben Cook in fall 2020:
 
 You mean something like the figure 10.24 from here:
@@ -30,3 +30,11 @@ You mean something like the figure 10.24 from here:
 
 It’s from here (a free, excellent algebra based introduction to atmospheric science):
 	https://www.eoas.ubc.ca/books/Practical_Meteorology/
+
+
+Is spring and fall climate linear? I asked Ben, and he replied:
+
+So, I’m not sure if I’ve seen any references for that. I have seen people approximate the full seasonal cycle in temperatures using a simple sinusoidal model to test certain hypotheses. For example (see their Figure 2):
+	https://journals.ametsoc.org/jcli/article/13/24/4229/29443
+
+The descending/ascending limbs of a sinusoid can be closely approximated as linear (depending where you start or end), so maybe that’s enough? I guess if you really wanted to push back on this critique, if they were really hard core about it, is you could compare your linear model in the figures you sent against something more complex and use the fit and information criteria to show that a linear model really is the best approximation. 
