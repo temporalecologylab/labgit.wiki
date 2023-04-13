@@ -21,3 +21,12 @@ The official travis docs: https://docs.travis-ci.com/user/languages/r/ are an ok
 
 ## Icebreaker questions
 [A giant list, thanks to Dorris Scott for pointing me to this.](https://museumhack.com/list-icebreakers-questions/)
+
+## Introduction to atmospheric science book
+Temporal versus spatial scales in climate requested from Ben Cook in fall 2020:
+
+You mean something like the figure 10.24 from here:
+	https://www.eoas.ubc.ca/books/Practical_Meteorology/prmet102/Ch10-forces_winds-v102b.pdf
+
+It’s from here (a free, excellent algebra based introduction to atmospheric science):
+	https://www.eoas.ubc.ca/books/Practical_Meteorology/
