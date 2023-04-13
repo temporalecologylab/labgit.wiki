@@ -23,7 +23,7 @@ The official travis docs: https://docs.travis-ci.com/user/languages/r/ are an ok
 [A giant list, thanks to Dorris Scott for pointing me to this.](https://museumhack.com/list-icebreakers-questions/)
 
 ## Climate stuff
-Temporal versus spatial scales in climate requested from Ben Cook in fall 2020:
+_Temporal versus spatial scales in climate requested from Ben Cook in fall 2020:_
 
 You mean something like the figure 10.24 from here:
 	https://www.eoas.ubc.ca/books/Practical_Meteorology/prmet102/Ch10-forces_winds-v102b.pdf
@@ -32,7 +32,7 @@ It’s from here (a free, excellent algebra based introduction to atmospheric sc
 	https://www.eoas.ubc.ca/books/Practical_Meteorology/
 
 
-Is spring and fall climate linear? I asked Ben, and he replied:
+_Is spring and fall climate linear? I asked Ben, and he replied:_
 
 So, I’m not sure if I’ve seen any references for that. I have seen people approximate the full seasonal cycle in temperatures using a simple sinusoidal model to test certain hypotheses. For example (see their Figure 2):
 	https://journals.ametsoc.org/jcli/article/13/24/4229/29443
