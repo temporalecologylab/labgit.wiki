@@ -10,7 +10,7 @@ While many find they really like the Hadleyverse (tidyverse, dplyr, ggplot2 and 
 
 [Dolph maintains a friendly website on how to g et started in R](https://www.zoology.ubc.ca/~schluter/R/)
 
-Want to learn more about why open source and its history? Check out the [Revolution OS documentary](https://www.youtube.com/watch?v=4vW62KqKJ5A)
+Want to learn more about why open source and its history? Check out the [Revolution OS documentary](https://www.youtube.com/watch?v=k0RYQVkQmWU&t=1s)
 
 **Highly recommended:** This SWC (Software Carpentry) [overview of debugging](https://swcarpentry.github.io/python-novice-inflammation/11-debugging/index.html) is technically for Python, but has very little Python and code and generally applies to R.
 
