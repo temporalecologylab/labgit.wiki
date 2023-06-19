@@ -120,7 +120,7 @@ So you want to learn Sweave? Of course you do, it's the tweaked version of Tex t
 * I gave a talk on Sweave long ago, the example file I wrote is [located on demoweave repo here](https://github.com/lizzieinvancouver/demoSweave/tree/master/docs)
 * [This repo has an example of a recent ms Lizzie wrote with Sweave](https://github.com/lizzieinvancouver/buds/tree/master/docs/ms) -- in particular check out SuppMat_Budburst.Rnw and Buburst.Rnw ... you'll see an example of an R file written with Stan and Sweave in mind [here](https://github.com/lizzieinvancouver/buds/blob/master/analyses/Pheno%20Budburst%20analysis.R)
 
-### Get Greek letters in your xtable
+### Get Greek letters or other math formatting in your xtable
 You can write them in R as you would in Latex with an extra `\` -- so usually you will have `\\` -- see some example code [here](https://github.com/lizzieinvancouver/ospree/blob/master/analyses/phylogeny/phylo_ospree_tables.R). You also need to then read it into Sweave properly, which usually means adding `sanitize.text.function = function(x){x}` to your print statement. Here's a [file](https://github.com/lizzieinvancouver/ospree/blob/master/docs/phylogeny/PhenoPhylo_SuppMat.rnw) where Lizzie recently had it working. 
 
 ### Rmarkdown
