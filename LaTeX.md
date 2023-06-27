@@ -142,6 +142,9 @@ There are a lot of great resources to start and handy cheatsheets available, som
 
 Knitr is essentially the embedded package in Rmarkdown (the rendering button is called "knit" after all). But it can also be used to convert other document types with embedded text and code to generate dynamic reports. Knitr allows you to convert Rmarkdown files (.Rmd) to standard markdown files (.md), or Sweave files (.Rnw) to text files (.txt). For example using "knitr:knit2pdf", you can convert a .Rnw file to a handy .pdf.
 
+### Collaborating
+Lots of people use [Overleaf](https://www.overleaf.com/) though it costs money generally to share it well and supports knitr (but not clear it supports Swave); Lizzie also heard of [Trackdown](https://cran.r-project.org/web/packages/trackdown/vignettes/trackdown-workflow.html) in 2023. 
+
 ### Sublime
 Faith likes to write her code in Sublime. She likes the colouring system, the navigation bar and how highlighting a word lets me search for every occurrence in the code. This helps with debugging. She also loves that she can do all her coding in the same place - Stan, Latex, Sweave, R, plain text. That said, getting set up in the first place is a was a bit of a headache. It took days of scouring the internet and trying things for her to get each language working. She does have a linux machine though, which always makes things harder.
 
