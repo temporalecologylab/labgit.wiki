@@ -28,3 +28,5 @@ Here's what Lizzie usually adds to her .gitignore files:
 \notposting
 ```
 This gets rid of usually large R output files, some nuisance files for R (Rhistory) and LaTeX output and also some files git cannot track so they should not generally be on git anyway (MS office files). It also will ignore everything in a folder called 'notposting.'
+
+You can still add these files to git if you need, you just need to read the git hints on how to do it (usually add `-f` to override). 
