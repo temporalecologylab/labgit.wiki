@@ -10,7 +10,9 @@ Here's what Lizzie usually adds to her .gitignore files:
 *.Rapp.history
 
 *.DS_Store
+*.DS_store
 
+*.key
 *.xlsx
 *.docx
 *.doc
