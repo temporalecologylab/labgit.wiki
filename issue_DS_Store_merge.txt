@@ -1,0 +1,295 @@
+### Git pull error message
+christophe_rouleau-desrochers@dhcp-206-87-202-62 ~ % cd ~/Documents/github/PhaenoFlex/
+christophe_rouleau-desrochers@dhcp-206-87-202-62 PhaenoFlex % git pull
+error: You have not concluded your merge (MERGE_HEAD exists).
+hint: Please, commit your changes before merging.
+fatal: Exiting because of unfinished merge.
+christophe_rouleau-desrochers@dhcp-206-87-202-62 PhaenoFlex % git status
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 3 and 32 different commits each, respectively.
+  (use "git pull" to merge the remote branch into yours)
+All conflicts fixed but you are still merging.
+  (use "git commit" to conclude merge)
+
+Changes to be committed:
+	renamed:    magnetic/.DS_Store -> analyses/magnetic/.DS_Store
+	renamed:    magnetic/.Rhistory -> analyses/magnetic/.Rhistory
+	renamed:    magnetic/dat/.DS_Store -> analyses/magnetic/dat/.DS_Store
+	renamed:    magnetic/dat/10/UBC_Dendrometer_0.csv -> analyses/magnetic/dat/10/UBC_Dendrometer_0.csv
+	renamed:    magnetic/dat/10/UBC_Dendrometer_1.csv -> analyses/magnetic/dat/10/UBC_Dendrometer_1.csv
+	renamed:    magnetic/dat/10/UBC_Dendrometer_2.csv -> analyses/magnetic/dat/10/UBC_Dendrometer_2.csv
+	renamed:    magnetic/dat/23_Acma_Con_B2_R6/UBC_Dendrometer_0.csv -> analyses/magnetic/dat/23_Acma_Con_B2_R6/UBC_Dendrometer_0.csv
+	renamed:    magnetic/dat/24_Acma_Con_B2_R9/UBC_Dendrometer_0.csv -> analyses/magnetic/dat/24_Acma_Con_B2_R9/UBC_Dendrometer_0.csv
+	renamed:    magnetic/dat/24_Acma_Con_B2_R9/UBC_Dendrometer_1.csv -> analyses/magnetic/dat/24_Acma_Con_B2_R9/UBC_Dendrometer_1.csv
+	renamed:    magnetic/dat/30/UBC_Dendrometer_0.csv -> analyses/magnetic/dat/30/UBC_Dendrometer_0.csv
+	renamed:    magnetic/dat/30/UBC_Dendrometer_1.csv -> analyses/magnetic/dat/30/UBC_Dendrometer_1.csv
+	renamed:    magnetic/dat/33_Acma_Con_B2_R10/UBC_Dendrometer_0.csv -> analyses/magnetic/dat/33_Acma_Con_B2_R10/UBC_Dendrometer_0.csv
+	renamed:    magnetic/dat/49_Acma_Con_B2_R7/UBC_Dendrometer_0.csv -> analyses/magnetic/dat/49_Acma_Con_B2_R7/UBC_Dendrometer_0.csv
+	renamed:    magnetic/dat/54/UBC_Dendrometer_0.csv -> analyses/magnetic/dat/54/UBC_Dendrometer_0.csv
+	renamed:    magnetic/dat/54/UBC_Dendrometer_1.csv -> analyses/magnetic/dat/54/UBC_Dendrometer_1.csv
+	renamed:    magnetic/dat/56/UBC_Dendrometer_0.csv -> analyses/magnetic/dat/56/UBC_Dendrometer_0.csv
+	renamed:    magnetic/dat/56/UBC_Dendrometer_1.csv -> analyses/magnetic/dat/56/UBC_Dendrometer_1.csv
+	renamed:    magnetic/dat/61_Acma_Con_B2_R8/.DS_Store -> analyses/magnetic/dat/61_Acma_Con_B2_R8/.DS_Store
+	renamed:    magnetic/dat/61_Acma_Con_B2_R8/UBC_Dendrometer_0.csv -> analyses/magnetic/dat/61_Acma_Con_B2_R8/UBC_Dendrometer_0.csv
+	renamed:    magnetic/dat/61_Acma_Con_B2_R8/UBC_Dendrometer_1.csv -> analyses/magnetic/dat/61_Acma_Con_B2_R8/UBC_Dendrometer_1.csv
+	renamed:    magnetic/dat/61_Acma_Con_B2_R8/UBC_Dendrometer_2.csv -> analyses/magnetic/dat/61_Acma_Con_B2_R8/UBC_Dendrometer_2.csv
+	renamed:    magnetic/dat/68/UBC_Dendrometer_0.csv -> analyses/magnetic/dat/68/UBC_Dendrometer_0.csv
+	renamed:    magnetic/dat/68/UBC_Dendrometer_1.csv -> analyses/magnetic/dat/68/UBC_Dendrometer_1.csv
+	renamed:    magnetic/r/.DS_Store -> analyses/magnetic/r/.DS_Store
+	renamed:    magnetic/r/10.R -> analyses/magnetic/r/10.R
+	renamed:    magnetic/r/23.R -> analyses/magnetic/r/23.R
+	renamed:    magnetic/r/24.R -> analyses/magnetic/r/24.R
+	renamed:    magnetic/r/dendrometer_V1.R -> analyses/magnetic/r/dendrometer_V1.R
+	renamed:    magnetic/res/.DS_Store -> analyses/magnetic/res/.DS_Store
+	renamed:    magnetic/res/10.pdf -> analyses/magnetic/res/10.pdf
+	renamed:    magnetic/res/10_cleaned.csv -> analyses/magnetic/res/10_cleaned.csv
+	renamed:    magnetic/res/10_plot.pdf -> analyses/magnetic/res/10_plot.pdf
+	renamed:    magnetic/res/23.pdf -> analyses/magnetic/res/23.pdf
+	renamed:    magnetic/res/23_Acma_Con_B2_R6_cleaned.csv -> analyses/magnetic/res/23_Acma_Con_B2_R6_cleaned.csv
+	renamed:    magnetic/res/23_Acma_Con_B2_R6_plot.pdf -> analyses/magnetic/res/23_Acma_Con_B2_R6_plot.pdf
+	renamed:    magnetic/res/24.pdf -> analyses/magnetic/res/24.pdf
+	renamed:    magnetic/res/24_Acma_Con_B2_R9_cleaned.csv -> analyses/magnetic/res/24_Acma_Con_B2_R9_cleaned.csv
+	renamed:    magnetic/res/24_Acma_Con_B2_R9_plot.pdf -> analyses/magnetic/res/24_Acma_Con_B2_R9_plot.pdf
+	renamed:    magnetic/res/30.pdf -> analyses/magnetic/res/30.pdf
+	renamed:    magnetic/res/30_cleaned.csv -> analyses/magnetic/res/30_cleaned.csv
+	renamed:    magnetic/res/30_plot.pdf -> analyses/magnetic/res/30_plot.pdf
+	renamed:    magnetic/res/33_Acma_Con_B2_R10_cleaned.csv -> analyses/magnetic/res/33_Acma_Con_B2_R10_cleaned.csv
+	renamed:    magnetic/res/33_Acma_Con_B2_R10_plot.pdf -> analyses/magnetic/res/33_Acma_Con_B2_R10_plot.pdf
+	renamed:    magnetic/res/49_Acma_Con_B2_R7_cleaned.csv -> analyses/magnetic/res/49_Acma_Con_B2_R7_cleaned.csv
+	renamed:    magnetic/res/49_Acma_Con_B2_R7_plot.pdf -> analyses/magnetic/res/49_Acma_Con_B2_R7_plot.pdf
+	renamed:    magnetic/res/54_cleaned.csv -> analyses/magnetic/res/54_cleaned.csv
+	renamed:    magnetic/res/54_plot.pdf -> analyses/magnetic/res/54_plot.pdf
+	renamed:    magnetic/res/56_cleaned.csv -> analyses/magnetic/res/56_cleaned.csv
+	renamed:    magnetic/res/56_plot.pdf -> analyses/magnetic/res/56_plot.pdf
+	renamed:    magnetic/res/61_Acma_Con_B2_R8_cleaned.csv -> analyses/magnetic/res/61_Acma_Con_B2_R8_cleaned.csv
+	renamed:    magnetic/res/61_Acma_Con_B2_R8_plot.pdf -> analyses/magnetic/res/61_Acma_Con_B2_R8_plot.pdf
+	renamed:    magnetic/res/68_cleaned.csv -> analyses/magnetic/res/68_cleaned.csv
+	renamed:    magnetic/res/68_plot.pdf -> analyses/magnetic/res/68_plot.pdf
+	renamed:    magnetic/res/cleaned_10.csv -> analyses/magnetic/res/cleaned_10.csv
+	renamed:    magnetic/res/cleaned_23.csv -> analyses/magnetic/res/cleaned_23.csv
+	renamed:    magnetic/res/cleaned_24.csv -> analyses/magnetic/res/cleaned_24.csv
+	renamed:    magnetic/res/cleaned_30.csv -> analyses/magnetic/res/cleaned_30.csv
+	modified:   cleaning/Swiss_raw.R
+	new file:   cleaning/magnetic_raw.R
+	new file:   cleaning/output/Swiss/calibMagnetic.csv
+	new file:   cleaning/output/Swiss/calibSwiss.csv
+	modified:   cleaning/output/Swiss/rawSwiss.csv
+	new file:   cleaning/output/magnetic/rawMagnetic.csv
+	modified:   data/.DS_Store
+	modified:   data/2023/.DS_Store
+	new file:   data/2023/Swiss/CR3000_Output_07_07.dat
+	modified:   data/2023/dendrometer_timeline.xlsx
+	deleted:    data/2023/magnetic/Checkthisout.txt
+	new file:   data/2023/magnetic/data_dendrometer_1.csv
+	new file:   data/2023/magnetic/data_dendrometer_10.csv
+	new file:   data/2023/magnetic/data_dendrometer_11.csv
+	new file:   data/2023/magnetic/data_dendrometer_12.csv
+	new file:   data/2023/magnetic/data_dendrometer_13.csv
+	new file:   data/2023/magnetic/data_dendrometer_14.csv
+	new file:   data/2023/magnetic/data_dendrometer_15.csv
+	new file:   data/2023/magnetic/data_dendrometer_16.csv
+	new file:   data/2023/magnetic/data_dendrometer_17.csv
+	new file:   data/2023/magnetic/data_dendrometer_18.csv
+	new file:   data/2023/magnetic/data_dendrometer_19.csv
+	new file:   data/2023/magnetic/data_dendrometer_2.csv
+	new file:   data/2023/magnetic/data_dendrometer_20.csv
+	new file:   data/2023/magnetic/data_dendrometer_21.csv
+	new file:   data/2023/magnetic/data_dendrometer_22.csv
+	new file:   data/2023/magnetic/data_dendrometer_23.csv
+	new file:   data/2023/magnetic/data_dendrometer_24.csv
+	new file:   data/2023/magnetic/data_dendrometer_25.csv
+	new file:   data/2023/magnetic/data_dendrometer_26.csv
+	new file:   data/2023/magnetic/data_dendrometer_27.csv
+	new file:   data/2023/magnetic/data_dendrometer_28.csv
+	new file:   data/2023/magnetic/data_dendrometer_29.csv
+	new file:   data/2023/magnetic/data_dendrometer_3.csv
+	new file:   data/2023/magnetic/data_dendrometer_30.csv
+	new file:   data/2023/magnetic/data_dendrometer_31.csv
+	new file:   data/2023/magnetic/data_dendrometer_32.csv
+	new file:   data/2023/magnetic/data_dendrometer_33.csv
+	new file:   data/2023/magnetic/data_dendrometer_34.csv
+	new file:   data/2023/magnetic/data_dendrometer_35.csv
+	new file:   data/2023/magnetic/data_dendrometer_36.csv
+	new file:   data/2023/magnetic/data_dendrometer_37.csv
+	new file:   data/2023/magnetic/data_dendrometer_38.csv
+	new file:   data/2023/magnetic/data_dendrometer_39.csv
+	new file:   data/2023/magnetic/data_dendrometer_4.csv
+	new file:   data/2023/magnetic/data_dendrometer_40.csv
+	new file:   data/2023/magnetic/data_dendrometer_41.csv
+	new file:   data/2023/magnetic/data_dendrometer_42.csv
+	new file:   data/2023/magnetic/data_dendrometer_43.csv
+	new file:   data/2023/magnetic/data_dendrometer_44.csv
+	new file:   data/2023/magnetic/data_dendrometer_45.csv
+	new file:   data/2023/magnetic/data_dendrometer_46.csv
+	new file:   data/2023/magnetic/data_dendrometer_47.csv
+	new file:   data/2023/magnetic/data_dendrometer_48.csv
+	new file:   data/2023/magnetic/data_dendrometer_49.csv
+	new file:   data/2023/magnetic/data_dendrometer_5.csv
+	new file:   data/2023/magnetic/data_dendrometer_50.csv
+	new file:   data/2023/magnetic/data_dendrometer_51.csv
+	new file:   data/2023/magnetic/data_dendrometer_52.csv
+	new file:   data/2023/magnetic/data_dendrometer_53.csv
+	new file:   data/2023/magnetic/data_dendrometer_54.csv
+	new file:   data/2023/magnetic/data_dendrometer_55.csv
+	new file:   data/2023/magnetic/data_dendrometer_56.csv
+	new file:   data/2023/magnetic/data_dendrometer_57.csv
+	new file:   data/2023/magnetic/data_dendrometer_58.csv
+	new file:   data/2023/magnetic/data_dendrometer_59.csv
+	new file:   data/2023/magnetic/data_dendrometer_6.csv
+	new file:   data/2023/magnetic/data_dendrometer_60.csv
+	new file:   data/2023/magnetic/data_dendrometer_61.csv
+	new file:   data/2023/magnetic/data_dendrometer_62.csv
+	new file:   data/2023/magnetic/data_dendrometer_63.csv
+	new file:   data/2023/magnetic/data_dendrometer_64.csv
+	new file:   data/2023/magnetic/data_dendrometer_65.csv
+	new file:   data/2023/magnetic/data_dendrometer_66.csv
+	new file:   data/2023/magnetic/data_dendrometer_67.csv
+	new file:   data/2023/magnetic/data_dendrometer_68.csv
+	new file:   data/2023/magnetic/data_dendrometer_69.csv
+	new file:   data/2023/magnetic/data_dendrometer_7.csv
+	new file:   data/2023/magnetic/data_dendrometer_70.csv
+	new file:   data/2023/magnetic/data_dendrometer_71.csv
+	new file:   data/2023/magnetic/data_dendrometer_72.csv
+	new file:   data/2023/magnetic/data_dendrometer_8.csv
+	new file:   data/2023/magnetic/data_dendrometer_9.csv
+	deleted:    data/2023/magnetic/dendro_19_dat.csv
+	deleted:    data/2023/magnetic/dendro_24_dat.csv
+	deleted:    data/2023/magnetic/dendro_31_dat.csv
+	deleted:    data/2023/magnetic/dendro_33_dat.csv
+	deleted:    data/2023/magnetic/dendro_44_dat.csv
+	deleted:    data/2023/magnetic/dendro_46_dat.csv
+	deleted:    data/2023/magnetic/dendro_50_dat.csv
+	deleted:    data/2023/magnetic/dendro_71_dat.csv
+	new file:   deployment/Dashboard/Graphs/CalibCompare.pdf
+	new file:   deployment/Dashboard/Graphs/CalibCompare.png
+	new file:   deployment/Dashboard/Graphs/Magnetic-Dendro.png
+	new file:   deployment/Dashboard/Graphs/MagneticCalib-Dendro.png
+	new file:   deployment/Dashboard/Graphs/MagneticCalibdendrometer_19-pico_con_B2R9.png
+	new file:   deployment/Dashboard/Graphs/MagneticCalibdendrometer_24-acma_con_B2R9.png
+	new file:   deployment/Dashboard/Graphs/MagneticCalibdendrometer_31-prvi_con_B2R7.png
+	new file:   deployment/Dashboard/Graphs/MagneticCalibdendrometer_33-acma_con_B2R10.png
+	new file:   deployment/Dashboard/Graphs/MagneticCalibdendrometer_44-prvi_con_B2R6.png
+	new file:   deployment/Dashboard/Graphs/MagneticCalibdendrometer_46-sese_con_B2R6.png
+	new file:   deployment/Dashboard/Graphs/MagneticCalibdendrometer_50-bepa_con_B2R9.png
+	new file:   deployment/Dashboard/Graphs/MagneticCalibdendrometer_71-quma_con_B2R7.png
+	new file:   deployment/Dashboard/Graphs/Magneticdendrometer_19-pico_con_B2R9.png
+	new file:   deployment/Dashboard/Graphs/Magneticdendrometer_24-acma_con_B2R9.png
+	new file:   deployment/Dashboard/Graphs/Magneticdendrometer_31-prvi_con_B2R7.png
+	new file:   deployment/Dashboard/Graphs/Magneticdendrometer_33-acma_con_B2R10.png
+	new file:   deployment/Dashboard/Graphs/Magneticdendrometer_44-prvi_con_B2R6.png
+	new file:   deployment/Dashboard/Graphs/Magneticdendrometer_46-sese_con_B2R6.png
+	new file:   deployment/Dashboard/Graphs/Magneticdendrometer_50-bepa_con_B2R9.png
+	new file:   deployment/Dashboard/Graphs/Magneticdendrometer_71-quma_con_B2R7.png
+	modified:   deployment/Dashboard/Graphs/Swiss-Battery.png
+	modified:   deployment/Dashboard/Graphs/Swiss-Dendro.png
+	modified:   deployment/Dashboard/Graphs/Swiss1-prvi_con_B2R6.png
+	modified:   deployment/Dashboard/Graphs/Swiss2-sese_con_B2R6.png
+	modified:   deployment/Dashboard/Graphs/Swiss3-acma_con_B2R9.png
+	modified:   deployment/Dashboard/Graphs/Swiss4-acma_con_B2R10.png
+	modified:   deployment/Dashboard/Graphs/Swiss5-bepa_con_B2R9.png
+	modified:   deployment/Dashboard/Graphs/Swiss6-pico_con_B2R9.png
+	modified:   deployment/Dashboard/Graphs/Swiss7-prvi_con_B2R7.png
+	modified:   deployment/Dashboard/Graphs/Swiss8-quma_con_B2R7.png
+	new file:   deployment/Dashboard/Graphs/SwissCalib-Dendro.png
+	new file:   deployment/Dashboard/Graphs/SwissCalib1-prvi_con_B2R6.png
+	new file:   deployment/Dashboard/Graphs/SwissCalib2-sese_con_B2R6.png
+	new file:   deployment/Dashboard/Graphs/SwissCalib3-acma_con_B2R9.png
+	new file:   deployment/Dashboard/Graphs/SwissCalib4-acma_con_B2R10.png
+	new file:   deployment/Dashboard/Graphs/SwissCalib5-bepa_con_B2R9.png
+	new file:   deployment/Dashboard/Graphs/SwissCalib6-pico_con_B2R9.png
+	new file:   deployment/Dashboard/Graphs/SwissCalib7-prvi_con_B2R7.png
+	new file:   deployment/Dashboard/Graphs/SwissCalib8-quma_con_B2R7.png
+	modified:   deployment/Dashboard/Preliminary.R
+	new file:   deployment/magnetic/dendrometerbatteryvoltagesort.py
+	new file:   deployment/magnetic/dendrometeremailreport.py
+	new file:   deployment/magnetic/mongoexportcommand.py
+	new file:   docs/Dendrometer Preliminary Report.pdf
+	modified:   drought_treatment/.DS_Store
+	modified:   drought_treatment/R/.DS_Store
+	modified:   drought_treatment/R/.Rhistory
+	modified:   drought_treatment/R/output/all_species_C.pdf
+	new file:   drought_treatment/R/output/correlation_acma.pdf
+	new file:   drought_treatment/R/output/correlation_allspecies.pdf
+	new file:   drought_treatment/R/output/correlation_bepa.pdf
+	new file:   drought_treatment/R/output/correlation_pico.pdf
+	new file:   drought_treatment/R/output/correlation_prvi.pdf
+	new file:   drought_treatment/R/output/correlation_quma.pdf
+	new file:   drought_treatment/R/output/correlation_sese.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_acmaM.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_acmaW.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_bepaM.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_bepaW.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_picoM.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_picoW.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_prviM.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_prviW.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_qumaM.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_qumaW.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_seseM.pdf
+	modified:   drought_treatment/R/output/dro1/soil_moist_seseW.pdf
+	modified:   drought_treatment/R/output/dro2/soil_moist_acma2.pdf
+	modified:   drought_treatment/R/output/dro2/soil_moist_bepa2.pdf
+	modified:   drought_treatment/R/output/dro2/soil_moist_pico2.pdf
+	modified:   drought_treatment/R/output/dro2/soil_moist_prvi2.pdf
+	modified:   drought_treatment/R/output/dro2/soil_moist_quma2.pdf
+	modified:   drought_treatment/R/output/dro2/soil_moist_sese2.pdf
+	modified:   drought_treatment/R/output/dro2/water_loss_acma2.pdf
+	modified:   drought_treatment/R/output/dro2/water_loss_bepa2.pdf
+	modified:   drought_treatment/R/output/dro2/water_loss_pico2.pdf
+	modified:   drought_treatment/R/output/dro2/water_loss_prvi2.pdf
+	modified:   drought_treatment/R/output/dro2/water_loss_quma2.pdf
+	modified:   drought_treatment/R/output/dro2/water_loss_sese2.pdf
+	modified:   drought_treatment/R/scripts/.DS_Store
+	new file:   drought_treatment/R/scripts/archive/OLDdro1_soilmoisture.R
+	new file:   drought_treatment/R/scripts/correlation_per_species.R
+	modified:   drought_treatment/R/scripts/soil_moisture_correlation_perc.R
+	modified:   drought_treatment/R/scripts/soil_moisture_master.R
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   .DS_Store
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	cleaning/.DS_Store
+	dendrometer/
+	deployment/.DS_Store
+
+
+
+### When I try to commit, then pushed, this shows up : 
+christophe_rouleau-desrochers@dhcp-206-87-202-62 Phaenoflex % git commit -m "Test"
+[main 48e4960] Test
+christophe_rouleau-desrochers@dhcp-206-87-202-62 Phaenoflex % git push
+To https://github.com/soleil-nocturne123/PhaenoFlex.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/soleil-nocturne123/PhaenoFlex.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+
+#### I solved the issue by doing the following:
+I tried git reset --soft HEAD~1. It didn't work as I think I was too far ahead in the problem:
+fatal: Cannot do a soft reset in the middle of a merge.
+From the link you provided, I tried: git merge --abort, then:
+3. git pull
+Updating 57115e9..50148db
+error: Your local changes to the following files would be overwritten by merge:
+	.DS_Store
+	.gitignore
+	analyses/magnetic/.DS_Store
+	analyses/magnetic/.Rhistory
+	analyses/magnetic/dat/.DS_Store
+	analyses/magnetic/r/.DS_Store
+	analyses/magnetic/r/dendrometer_V1.R
+	analyses/magnetic/res/.DS_Store
+	analyses/magnetic/res/10_cleaned.csv
+	analyses/magnetic/res/10_plot.pdf
+[...]
+I git stash and git pull, and everything seemed to be back to normal. 
+
