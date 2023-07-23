@@ -6,8 +6,8 @@
 * Recommended [happygitwithR](https://happygitwithr.com/)
 * Software Carpentry's [Version Control with git](http://swcarpentry.github.io/git-novice/guide/)
 * Good [starting tutorial for RStudio users](https://nceas.github.io/training-git-intro/getting-started-with-git-rstudio.html)
-
-Branches
+* Great [link](https://bobbyhadz.com/blog/git-you-have-not-concluded-your-merge-merge-head-exists) to solve problem with MERGE_HEAD! 
+### Branches
 * Apparently you can [clone a single branch](https://stackoverflow.com/questions/4811434/clone-only-one-branch/14930421#14930421)
 * [Branches in a nutshell](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
 * [Basic branching tutorial](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
