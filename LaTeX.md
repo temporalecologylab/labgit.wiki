@@ -11,8 +11,6 @@ Dan found that if you are compiling in RStudio, make sure to check your Preferen
 
 Also, Lizzie often forgets how to get hyperref to work with this package. You need to load it after the hyper-xr package (in both documents) ... for example:
 
-
-
 ### Adding S (or whatever) to tables, figures
 `\renewcommand{\thetable}{S\arabic{table}}`<br/>
 `\renewcommand{\thefigure}{S\arabic{figure}}`
