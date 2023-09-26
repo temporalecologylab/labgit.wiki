@@ -9,6 +9,14 @@ Don't forget you need aux files on both files for this to work.
 
 Dan found that if you are compiling in RStudio, make sure to check your Preferences because there is a box you must uncheck to prevent RStudio from cleaning-up (IE not making) the necessary .aux files for cross-referencing. 
 
+Also, Lizzie often forgets how to get hyperref to work with this package. You need to load it after the hyper-xr package (in both documents) ... for example:
+
+````
+\usepackage{xr-hyper}
+\externaldocument{bayesianflowsysupp}
+\usepackage{hyperref}
+```
+
 ### Adding S (or whatever) to tables, figures
 `\renewcommand{\thetable}{S\arabic{table}}`<br/>
 `\renewcommand{\thefigure}{S\arabic{figure}}`
