@@ -47,6 +47,7 @@ And for the letter:
 \externaldocument{..//..//..//phencc}
 \newcommand{\lr}[1]{line~\lineref{#1}}
 ```
+Dan B found (in 2023): There is indeed some conflict with the `hyperref` package. And, even if you delete it in some of your documents, if it is present in any of your `\externaldoccument{}`, it will mess things up for all of them. 
 
 Doing a second revision? You can remove your old references with this regexp `\\R{\w*}` 
  and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions).
