@@ -7,6 +7,9 @@
 * [This has lots of color palettes that you can use in your figures](https://colorpalettes.net/category/orange/page/5/)
 * [This is a good way to find the best way to present your data accordingly to what you have.](https://datavizproject.com/)
 
+## Finding articles not available through UBC library
+* [SciHub](https://sci-hub.live/)
+* [Request via UBC document delivery](https://ill-docdel.library.ubc.ca/login)
 
 ## Travis
 
