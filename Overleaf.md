@@ -9,7 +9,9 @@ Every time you arrive at Overleaf and every time you finish work for the day, yo
 
 ## Pulling and pushing to GitHub
 
-Next, we need to make sure changes show up and go to GitHub. So, every time you start working on this *and* every time you stop working on it, please go to to the top left 'Menu' and scroll down to GitHub. At most you'd see two blue boxes (see below) -- you need to click on each in turn. This will pull any edits I have made and (second blue box) send any edits you make to me. 
+We need to make sure changes show up and go to GitHub. 
+
+So, every time you start working on this *and* every time you stop working on it, please go to to the top left 'Menu' and scroll down to GitHub. At most you'd see two blue boxes (see below) -- you need to click on each in turn. This will pull any edits I have made and (second blue box) send any edits you make to me. 
 ![OverleafScreenshotGithub](https://github.com/temporalecologylab/labgit/assets/2153556/4d9f76f5-4029-4d8d-b152-c13bf3ee25ff)
 
 ## Misc 
