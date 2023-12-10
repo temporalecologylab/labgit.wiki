@@ -7,7 +7,7 @@ When you arrive at Overleaf you will generally see the WHOLE repo, so be sure to
 
 I also recommend you click on 'Visual editor' instead of 'Code editor' mostly (it's just to the right of the left-side menu, towards the top). You can move the middle-page slider around so you see more or less of the PDF. See screenshot of how it should look. 
 
-Visual Editor
+Visual Editor view looks like the below (note the selected file from the left hand menu):
 ![OverleafScreenshotGrephonVisualEditor](https://github.com/temporalecologylab/labgit/assets/2153556/6ff6109a-9e72-4406-bec1-d74e81538041)
 
 
@@ -30,3 +30,18 @@ You can add references while in the `Code Editor' mode, so switch off `Visual Ed
 
 ![OverleafScreenshotGithub](https://github.com/temporalecologylab/labgit/assets/2153556/56b7cd51-9e96-410c-acf4-6c1a842e9cab)
 
+The steps are as follows:
+
+1. You need bibtex formatted references. You can export to bibtex from ANY reference software, or you can find your references in Google Scholar (shown in the video). Bibtex formatter references look like (one entry shown):
+```
+@article{goldanskii1973quantum,
+  title={Quantum low-temperature limit of a chemical reaction rate},
+  author={Goldanskii, Vitalii I and Frank-Kamenetskii, MD and Barkalov, IM},
+  journal={Science},
+  volume={182},
+  number={4119},
+  pages={1344--1345},
+  year={1973},
+  publisher={American Association for the Advancement of Science}
+}
+```
