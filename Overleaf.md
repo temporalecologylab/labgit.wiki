@@ -52,7 +52,7 @@ You need to grab the text after the first `{` but before the comma. Here that wo
 
 3. Remember to add your bibtex entries to the ref file!
 
-Here's a quick video of how to do it. But it's pretty blurry, you can download a better example [here](https://github.com/lizzieinvancouver/grephon/blob/main/notes/presentations/OverleafAddingRefsLong.mov)
+Here's a quick video of how to do it. But it's pretty blurry, you can download a better example [here](https://github.com/lizzieinvancouver/grephon/blob/main/notes/presentations/OverleafAddingRefsLong.mov) (click on 'View raw' to download the file and then watch it).
 
 https://github.com/temporalecologylab/labgit/assets/2153556/62f9eca2-63d5-4f45-9ec7-a9a7fc2cf632
 
