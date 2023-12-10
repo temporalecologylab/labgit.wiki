@@ -3,7 +3,13 @@ This page is for people collaborating with the lab (not people in the lab genera
 ## Getting started 
 You should see an invitation to join the Overleaf project. Join! Or suggest a better email address if you use a different one for Overleaf. 
 
-When you arrive at Overleaf you will generally see the WHOLE repo, so be sure to click on <xxxx.tex> on the left side that someone mentioned to you -- that's the file you need to edit (you may need to navigate some folders to find it). I also recommend you click on 'Visual editor' instead of 'Code editor' (it's just to the right of the left-side menu, towards the top). You can move the middle-page slider around so you see more or less of the PDF. See screenshot of how it should look. 
+When you arrive at Overleaf you will generally see the WHOLE repo, so be sure to click on <xxxx.tex> on the left side that someone mentioned to you -- that's the file you need to edit (you may need to navigate some folders to find it). 
+
+I also recommend you click on 'Visual editor' instead of 'Code editor' mostly (it's just to the right of the left-side menu, towards the top). You can move the middle-page slider around so you see more or less of the PDF. See screenshot of how it should look. 
+
+Visual Editor
+![OverleafScreenshotGrephonVisualEditor](https://github.com/temporalecologylab/labgit/assets/2153556/6ff6109a-9e72-4406-bec1-d74e81538041)
+
 
 Every time you arrive at Overleaf and every time you finish work for the day, you need to PULL and PUSH from Github. See below. 
 
@@ -17,3 +23,10 @@ So, every time you start working on this *and* every time you stop working on it
 ## Misc 
 
 Things after a percent sign (%) are comments or stuff I have commented out. 
+
+## Adding references
+
+You can add references while in the `Code Editor' mode, so switch off `Visual Editor' and into `Code Editor.' It should now look like this:
+
+![OverleafScreenshotGithub](https://github.com/temporalecologylab/labgit/assets/2153556/56b7cd51-9e96-410c-acf4-6c1a842e9cab)
+
