@@ -45,3 +45,16 @@ The steps are as follows:
   publisher={American Association for the Advancement of Science}
 }
 ```
+
+You need to grab the text after the first `{` but before the comma. Here that would be: `goldanskii1973quantum'
+
+2. Now, in the code editor, find where you want the ref to be and add your special text (`goldanskii1973quantum`) with \citep{} around it. In this example: `\citep{goldanskii1973quantum}` This will give you the ref in parentheses. If you want the name year written out then use `\citet{}`
+
+3. Remember to add your bibtex entries to the ref file!
+
+Here's a quick video of how to do it.
+
+https://github.com/temporalecologylab/labgit/assets/2153556/62f9eca2-63d5-4f45-9ec7-a9a7fc2cf632
+
+
+
