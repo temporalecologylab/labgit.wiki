@@ -48,7 +48,17 @@ The steps are as follows:
 
 You need to grab the text after the first `{` but before the comma. Here that would be: `goldanskii1973quantum'
 
-2. Now, in the code editor, find where you want the ref to be and add your special text (`goldanskii1973quantum`) with \citep{} around it. In this example: `\citep{goldanskii1973quantum}` This will give you the ref in parentheses. If you want the name year written out then use `\citet{}` You can have multiple references inside a `\citet{}` or `citep{}`, for example: `\citep{wolkovich2014aob,memegan2021}` ... for more details and examples, please see [our lab wiki on Latex citations](https://github.com/temporalecologylab/labgit/wiki/LaTeX#citations)
+2. Now, in the code editor, find where you want the ref to be and add your special text (`goldanskii1973quantum`) with `\citep{}` around it. In this example: `\citep{goldanskii1973quantum}` This will give you the ref in parentheses. If you want the name year written out then use `\citet{}` You can have multiple references inside a `\citet{}` or `citep{}`, for example: `\citep{wolkovich2014aob,memegan2021}` 
+
+Just to reiterate that , Use `\citet{}` for in-text citations. `\citet{Chesson2020} found that ...' will end up like ``Chesson 2020 found that ...'' Use `\citep{} `for parenthetical. 
+
+And you can have multiple citations inside one citep{}, so don't use:
+
+`(\citet{stearns1998evolution},  \citet{adler2014functional}, \citet{westoby2002plant}) `
+
+Instead, use: `\citep{stearns1998evolution,adler2014functional,westoby2002plant}`
+
+For more details and examples, please see [our lab wiki on Latex citations](https://github.com/temporalecologylab/labgit/wiki/LaTeX#citations)
 
 3. Remember to add your bibtex entries to the ref file!
 
