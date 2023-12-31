@@ -48,7 +48,7 @@ The steps are as follows:
 
 You need to grab the text after the first `{` but before the comma. Here that would be: `goldanskii1973quantum'
 
-2. Now, in the code editor, find where you want the ref to be and add your special text (`goldanskii1973quantum`) with \citep{} around it. In this example: `\citep{goldanskii1973quantum}` This will give you the ref in parentheses. If you want the name year written out then use `\citet{}`
+2. Now, in the code editor, find where you want the ref to be and add your special text (`goldanskii1973quantum`) with \citep{} around it. In this example: `\citep{goldanskii1973quantum}` This will give you the ref in parentheses. If you want the name year written out then use `\citet{}` You can have multiple references inside a `\citet{}` or `citep{}`, for example: `\citep{wolkovich2014aob,memegan2021}`
 
 3. Remember to add your bibtex entries to the ref file!
 
