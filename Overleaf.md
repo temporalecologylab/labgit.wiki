@@ -57,7 +57,7 @@ Here's a quick video of how to do it. But it's pretty blurry, you can download a
 https://github.com/temporalecologylab/labgit/assets/2153556/62f9eca2-63d5-4f45-9ec7-a9a7fc2cf632
 
 
-**And just to reiterate that citation formatting...** Use `\citet{}` for in-text citations. `\citet{Chesson2020} found that ...' will end up: Chesson 2020 found that ... Use `\citep{}` for parenthetical, so `the storage effect is da bomb for coexistence theory in the 2000s \citep{Chesson2020}' would end up as: the storage effect is da bomb for coexistence theory in the 2000s (Chesson 2020). 
+**And just to reiterate that citation formatting...** Use `\citet{}` for in-text citations. `\citet{Chesson2020} found that'... will end up: Chesson 2020 found that ... Use `\citep{}` for parenthetical, so `the storage effect is da bomb for coexistence theory in the 2000s \citep{Chesson2020}' would end up as: the storage effect is da bomb for coexistence theory in the 2000s (Chesson 2020). 
 
 And you can have multiple citations inside one citep{}, so don't use:
 
