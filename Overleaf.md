@@ -50,7 +50,7 @@ You need to grab the text after the first `{` but before the comma. Here that wo
 
 2. Now, in the code editor, find where you want the ref to be and add your special text (`goldanskii1973quantum`) with `\citep{}` around it. In this example: `\citep{goldanskii1973quantum}` This will give you the ref in parentheses. If you want the name year written out then use `\citet{}` You can have multiple references inside a `\citet{}` or `citep{}`, for example: `\citep{wolkovich2014aob,memegan2021}` 
 
-Just to reiterate that , Use `\citet{}` for in-text citations. `\citet{Chesson2020} found that ...' will end up: Chesson 2020 found that ... Use `\citep{}` for parenthetical, so `the storage effect is da bomb for coexistence theory in the 2000s \citep{Chesson2020}' would end up as: the storage effect is da bomb for coexistence theory in the 2000s (Chesson 2020). 
+Just to reiterate that... Use `\citet{}` for in-text citations. `\citet{Chesson2020} found that ...' will end up: Chesson 2020 found that ... Use `\citep{}` for parenthetical, so `the storage effect is da bomb for coexistence theory in the 2000s \citep{Chesson2020}' would end up as: the storage effect is da bomb for coexistence theory in the 2000s (Chesson 2020). 
 
 And you can have multiple citations inside one citep{}, so don't use:
 
