@@ -99,6 +99,17 @@ I want to comment out.
 \fi
 ```
 
+
+### I always forget how to diff ...
+
+You can make yourself a diff of two tex files in Terminal (or similar). Just do:
+
+```
+latexdiff old.tex new.tex > diff.tex
+```
+
+And then (critical step here) -- you **compile** the diff.tex file and you get very easy-to-see edits. 
+
 ### Other stuff ... 
 
 `\renewcommand{\thesection}{\thechapter\arabic{section}.} % period after section numbers`
