@@ -118,6 +118,9 @@ And then (critical step here) -- you **compile** the diff.tex file and you get v
 
 `\usepackage[labelsep=period]{caption} % period instead of a colon after Table`
 
+### Non-ASCII character errors
+
+You can either find and remove them (most text editors will do this I think, or try [this link](https://pages.cs.wisc.edu/~markm/ascii.html)) or you can declare an encoding ([more here](https://tug.org/TUGboat/tb39-3/tb123schulz-encoding.pdf))
 
 ### todo notes
 [This page](https://tex.stackexchange.com/questions/9796/how-to-add-todo-notes) has nice formatting for todo notes.
