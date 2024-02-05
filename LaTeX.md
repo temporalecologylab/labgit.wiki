@@ -87,17 +87,6 @@ pdflatex file_diff.tex
 
 To get the ref lines not to wrap I just manually added breaks (`//`) as needed. Not pretty but worked. 
 
-### To comment out large sections in LaTeX
-
-```
-\iffalse 
-Here's
-a
-couple
-lines 
-I want to comment out.
-\fi
-```
 
 
 ### I always forget how to diff ...
@@ -118,9 +107,22 @@ And then (critical step here) -- you **compile** the diff.tex file and you get v
 
 `\usepackage[labelsep=period]{caption} % period instead of a colon after Table`
 
+
+### To comment out large sections in LaTeX
+
+```
+\iffalse 
+Here's
+a
+couple
+lines 
+I want to comment out.
+\fi
+```
+
 ### Non-ASCII character errors
 
-You can either find and remove them (most text editors will do this I think, or try [this link](https://pages.cs.wisc.edu/~markm/ascii.html)) or you can declare an encoding ([more here](https://tug.org/TUGboat/tb39-3/tb123schulz-encoding.pdf))
+You can either find and remove them (most text editors will do this I think, or try [this link](https://pages.cs.wisc.edu/~markm/ascii.html)) or you can declare an encoding ([more here](https://tug.org/TUGboat/tb39-3/tb123schulz-encoding.pdf)).
 
 ### todo notes
 [This page](https://tex.stackexchange.com/questions/9796/how-to-add-todo-notes) has nice formatting for todo notes.
