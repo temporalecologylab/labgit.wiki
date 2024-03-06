@@ -12,6 +12,6 @@ You can also do a travel advance by completing the _Travel Advance (Form A)_. Tr
 
 All lab expenses should be entered into the labexpenses spreadsheet on the 'Wolkovich lab general/Orders & Travel/UBC Orders & Other expenses' google drive. PDFs of the receipts should go in the appropriate folders. 
 
-Need more info?
+**Need more info?**
 
 Check out a txt file we have in the resources folder of [labgitshadow](https://github.com/temporalecologylab/labgitshadow/tree/master/resources)
