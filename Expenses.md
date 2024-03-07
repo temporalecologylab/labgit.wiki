@@ -12,7 +12,7 @@ You can also do a travel advance by completing the _Travel Advance (Form A)_. Tr
 
 All lab expenses should be entered into the labexpenses spreadsheet on the 'Wolkovich lab general/Orders & Travel/UBC Orders & Other expenses' google drive. PDFs of the receipts should go in the appropriate folders. 
 
-# Grab Amazon invoices
+### Amazon specific: Getting invoices
 
 UBC Finance wants invoices from Amazon, which they never send you. To track down what they want: 
 * Go to Amazon (logged in) and click on orders
