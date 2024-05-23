@@ -1,3 +1,7 @@
+## Where is everything for git resources?
+
+Good question. Lizzie made some [notes here.](https://github.com/temporalecologylab/labgit/blob/master/datacodemgmt/gitresources_where.md)
+
 ## Links, etc. 
 
 * **gitignore** best link [here, including how to remove and untrack files you never should have tracked in the first place](https://www.atlassian.com/git/tutorials/saving-changes/gitignore)
