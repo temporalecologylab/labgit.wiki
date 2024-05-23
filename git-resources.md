@@ -1,4 +1,4 @@
-## Where is everything for git resources?
+## Where are all the lab resources for learning/using git?
 
 Good question. Lizzie made some [notes here.](https://github.com/temporalecologylab/labgit/blob/master/datacodemgmt/gitresources_where.md)
 
