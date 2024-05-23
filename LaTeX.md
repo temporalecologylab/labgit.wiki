@@ -79,6 +79,10 @@ A bunch of small weird things Lizzie has had to change ...
 4. Tex this file to check it works (it should).
 5. Voila! That was easy.
 
+### Citations common query: Where do I get style files?
+
+You usually find one on the web. For example, I just googled and [found this handy website.](https://github.com/seananderson/bst). I also have included some of the bst files I use in datacodemgmt/latexresources
+
 ### Diff your file
 Sometimes journals want you to show all the changes you made on revision. They suggest color-coding your file or track changes. This is fairly straightforward in Latex. Here's how Lizzie does it:
 
