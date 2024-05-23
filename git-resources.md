@@ -68,3 +68,9 @@ Cheat sheets etc.
 All your repos should have one of these (in the MAIN folder, for example in ospree the .gitignore file is in the ospree folder, be careful to not start one in ospree/analyses or ospree/data or such as at that can get confusing. 
 
 [This tutorial](https://coursework.vschool.io/create-a-gitignore/) has some good info, though I personally would use `nano` instead of `vim` ... (more info on [setting up your text editor](https://github.com/temporalecologylab/labgit/wiki/helpful-unix-stuff))
+
+## Why can't I use a GUI or edit git from GitHub?
+
+The lab uses git from terminal or bash (command line, basically). For one, knowing basic Unix is a life skill you will be happy to have, but more importantly are two reasons>
+1. You get a ton of helpful info on what git is doing from using it on the command line. Read those messages! They are handy.
+2. When things go wrong in git you have fix them via command line. It's really bad if you have no idea how to use command line git at this point. Which means these _friendly_ options are actually a little mean as they desert you in your time of need. 
