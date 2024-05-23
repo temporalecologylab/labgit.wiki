@@ -1,3 +1,5 @@
+Some of the best refs are still on the [lab webpage](https://temporalecology.org/resources/). **So be sure to check the lab's resources webpage!**
+
 ### Cross-referencing ...
 
 `\usepackage{xr-hyper}`<br/>
