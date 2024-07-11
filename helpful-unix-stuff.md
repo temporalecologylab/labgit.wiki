@@ -1,5 +1,5 @@
 ## Changing your default editor to nano
-Go to Terminal  ... 
+Go to Terminal  ... (**if you are using a new computer your default may be zsh, these instructions are for bash**)
 
 type (this should work from most directories): `nano ~/.bash_profile`
 
