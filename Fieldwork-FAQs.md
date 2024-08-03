@@ -1,7 +1,7 @@
 ### I am going on a multi-day trip for field work! What does the lab provide?
 Generally we provide: your transit, food (at $65 per person per week; was $50 until 2024) and housing (often not glamorous, can include camping). If you have your own personal grant, you are welcome to adjust these amounts as long as you stay within UBC reimbursement guidelines (and any guidelines or budget for your grant).
 
-Our goal in covering food is to cover the costs of basic shared food (shared homemade dinners etc.) during field work when people are away from their regular homes. Thus the food budget includes all days people are away (so does include days in transit or a rest day when you are still away from home) and the weekly total does include eating out etc. (there is no additional budget for meals out). If you think you have a special situation (where you cannot cook shared meals etc.) that means you need a higher budget, you should discuss it with Lizzie in advance. 
+Our goal in covering food is to cover the costs of basic shared food (shared homemade dinners etc.) during field work when people are away from their regular homes. Thus the food budget includes all days people are away (it does include days in transit or a rest day when you are still away from home) and the weekly total does include eating out etc. (there is no additional budget for meals out). If you think you have a special situation (where you cannot cook shared meals etc.) that means you need a higher budget, you should discuss it with Lizzie in advance. 
 
 ### I am going on a multi-day trip for field work! What should I bring? 
 Excellent question! [We have a list.](https://github.com/temporalecologylab/labgit/wiki/What-to-bring-for-fieldwork)
