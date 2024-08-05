@@ -2,7 +2,7 @@
 
 [Recommended beginner Swirl courses](https://github.com/swirldev/swirl_courses#swirl-courses)
 
-[Rstudio](https://rstudio.com/products/rstudio/download/) (we use the free version!)
+[Rstudio](https://rstudio.com/products/rstudio/download/) (we use the free version!, but see some [notes](https://github.com/temporalecologylab/labgit/wiki/R-resources-(starting-up-plus)#some-notes-on-rstudio) below)
 
 Software Carpentry's [R for Reproducible Scientific Analysis](https://swcarpentry.github.io/r-novice-gapminder/) -- list (with links) of their courses to take
 
