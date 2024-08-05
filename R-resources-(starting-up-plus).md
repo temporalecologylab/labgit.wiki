@@ -93,3 +93,9 @@ At the same time once you start trying to overlap more than two histograms I thi
 
 ## Shiny
 See also [Google Charts](https://developers.google.com/chart)
+
+## Some notes on RStudio
+I generally recommend RStudio because it provide a decent interface for R, including a structured way for you to manage your windows (and for Matlab people, it will look familiar).  That said, I see the following bad habits developing from it. If you are developing these, I encourage you to try to unlearn them now (some may be avoided/fixed by using RStudio on a larger monitor):
+* Typing a ton of random code in your saved .R files. This is my biggest complaint and happens because the actual R session is a tiny rectangle in your lower left screen and so people avoid using it. But stuff like `head(df)` and other statements that just let you inspect items or check something should be in your R session and not in your .R file. Your .R file should be clean executable code.
+* Visually looking at your datafiles (shown in your top right window) instead of learning how to inspect them and make sure their sizes and contents are correct (e.g., `dim(df), mode(columnname)` etc.)
+* Tiny graphics that you cannot get a good look at, because they are in that tiny window. Try using RStudio on a larger monitor to avoid this problem. 
