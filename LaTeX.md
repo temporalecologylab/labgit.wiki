@@ -56,7 +56,7 @@ And for the letter:
 Dan B found (in 2023): There is indeed some conflict with the `hyperref` package. And, even if you delete it in some of your documents, if it is present in any of your `\externaldoccument{}`, it will mess things up for all of them. 
 
 Doing a second revision? You can remove your old references with this regexp `\\R{\w*}` 
- and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions).
+ and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions). If you are using Sublime, remember to click on the [button](https://sublime-text-unofficial-documentation.readthedocs.io/en/latest/search_and_replace/search_and_replace_overview.html) so it searches RegExp. 
 
 ### Citations
 Lots of people love [biblatex](https://en.wikibooks.org/wiki/LaTeX/Bibliographies_with_biblatex_and_biber). If you use it or end up using it, please add notes here on how to use it!
