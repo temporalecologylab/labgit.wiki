@@ -171,6 +171,8 @@ There are a lot of great resources to start and handy cheatsheets available, som
 * Overleaf's: [Writing Markdown in LaTeX Documents](https://www.overleaf.com/learn/how-to/Writing_Markdown_in_LaTeX_Documents)
 * Xie et al. (2022) also has a great [online book to reference.](https://bookdown.org/yihui/rmarkdown/)
 
+Markdown has limited functionality, so you may need/want to also install Extended Markdown. Here is [info on how to do that in Sublime](https://packagecontrol.io/packages/Markdown%20Extended)
+
 ### knitr
 
 Knitr is essentially the embedded package in Rmarkdown (the rendering button is called "knit" after all). But it can also be used to convert other document types with embedded text and code to generate dynamic reports. Knitr allows you to convert Rmarkdown files (.Rmd) to standard markdown files (.md), or Sweave files (.Rnw) to text files (.txt). For example using "knitr:knit2pdf", you can convert a .Rnw file to a handy .pdf.
