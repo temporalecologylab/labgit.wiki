@@ -1,3 +1,7 @@
+## Helpful sites for teaching ideas 
+
+[EcoEvo Apps](https://ecoevoapps.gitlab.io/)
+
 ## General information about teaching assistantships
 
 Depending on your funding package or interests, you might have to work as a teaching assistant (TA) during your degree. While TAships can be time intensive, there are courses with lighter requirements, and it provides an opportunity for you to gain experience teaching and to engage with undergraduate students. There are different tiers of TA pay, one for undergraduate students, Masters students, and PhD students. To TA you must be enrolled during the semester and if you are an international student, you must have a study permit and a SIN. A full TAship is generally 192 hours a semester, but half TAships are also available. 
