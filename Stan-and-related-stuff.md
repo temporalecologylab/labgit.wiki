@@ -65,6 +65,8 @@ Dan Simpson on [conjugate priors](https://dansblog.netlify.app/posts/2021-10-14-
 
 About to start plotting density plots? Check out our notes on histograms instead [here](https://github.com/temporalecologylab/labgit/wiki/R-resources-(starting-up-plus))
 
+[What is lp in Stan output](https://www.jax.org/news-and-insights/jax-blog/2015/october/lp-in-stan-output#)
+
 ## N effective
 
 I used to aim for 10% of samples, but Betancourt explained, "Formally it depends on your inferential goals.  If you’re looking at broad summaries then an effective sample size of a few hundred for all relevant variables is often sufficient, but if you need really precise summaries, such an extreme tail probabilities or corresponding quantiles, then you might need thousands or even ten thousands.
