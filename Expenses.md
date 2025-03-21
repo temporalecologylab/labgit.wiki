@@ -11,3 +11,15 @@ for us. Beyond just me and Christine and Andrea who have to personally review ea
 You can also do a travel advance by completing the _Travel Advance (Form A)_. Travel advances must be submitted at least **three weeks** prior to the date of travel to be processed, but the actual funds may take two to four weeks to be received. If the value of the travel advance is less than the actual costs, you can be reimbursed for the difference by submitting the actual receipts. If the value exceeds the actuals costs, the difference will need to be returned by cheque or cash to settle the advance. **Receipts should still be kept to verify actual travel expenses**.
 
 All lab expenses should be entered into the labexpenses spreadsheet on the 'Wolkovich lab general/Orders & Travel/UBC Orders & Other expenses' google drive. PDFs of the receipts should go in the appropriate folders. 
+
+### Amazon specific: Getting invoices
+
+UBC Finance wants invoices from Amazon, which they never send you. To track down what they want: 
+* Go to Amazon (logged in) and click on orders
+* For each shipment there is an invoice (top right of each order box)
+* Click on 'View Invoice' and you should be able to download a PDF copy
+* If your order came across multiple shipments, grab every invoice (each shipment)
+
+# Need more info?
+
+Check out a txt file we have in the resources folder of [labgitshadow](https://github.com/temporalecologylab/labgitshadow/tree/master/resources), especially if you are making equipment purchases for the lab. 

@@ -1,3 +1,7 @@
+## Where are all the lab resources for learning/using git?
+
+Good question. Lizzie made some [notes here.](https://github.com/temporalecologylab/labgit/blob/master/datacodemgmt/gitresources_where.md)
+
 ## Links, etc. 
 
 * **gitignore** best link [here, including how to remove and untrack files you never should have tracked in the first place](https://www.atlassian.com/git/tutorials/saving-changes/gitignore)
@@ -6,8 +10,8 @@
 * Recommended [happygitwithR](https://happygitwithr.com/)
 * Software Carpentry's [Version Control with git](http://swcarpentry.github.io/git-novice/guide/)
 * Good [starting tutorial for RStudio users](https://nceas.github.io/training-git-intro/getting-started-with-git-rstudio.html)
-
-Branches
+* Great [link](https://bobbyhadz.com/blog/git-you-have-not-concluded-your-merge-merge-head-exists) to solve problem with MERGE_HEAD! 
+### Branches
 * Apparently you can [clone a single branch](https://stackoverflow.com/questions/4811434/clone-only-one-branch/14930421#14930421)
 * [Branches in a nutshell](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
 * [Basic branching tutorial](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
@@ -64,3 +68,9 @@ Cheat sheets etc.
 All your repos should have one of these (in the MAIN folder, for example in ospree the .gitignore file is in the ospree folder, be careful to not start one in ospree/analyses or ospree/data or such as at that can get confusing. 
 
 [This tutorial](https://coursework.vschool.io/create-a-gitignore/) has some good info, though I personally would use `nano` instead of `vim` ... (more info on [setting up your text editor](https://github.com/temporalecologylab/labgit/wiki/helpful-unix-stuff))
+
+## Why can't I use a GUI or edit git from GitHub?
+
+The lab uses git from terminal or bash (command line, basically). For one, knowing basic Unix is a life skill you will be happy to have, but more importantly are two reasons:
+1. You get a ton of helpful info on what git is doing from using it on the command line. Read those messages! They are handy.
+2. When things go wrong in git you have fix them via command line. It's really bad if you have no idea how to use command line git at this point. Which means these _friendly_ options are actually a little mean as they desert you in your time of need. 

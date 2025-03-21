@@ -24,6 +24,8 @@ Sources for information on rentals include:
 
 http://www.amsrentsline.com/ - the BC student union rental page.  More often shared housing.
 
+Advice from 2022: Deirdre found some housing through searching Facebook marketplace and searching `room for rent.' See also: [Facebook UBC Grad group](https://www.facebook.com/groups/750450585064013/) and you can ask students in the lab currently to post on BRC housing slack. [There is also this getting started page ... ](https://vancouver.housing.ubc.ca/getting-started/graduate-students/)
+
 Campus housing is available, with priorities for families (and a below-market rate).  No pets (as of a while ago, you should check and update this!), waiting list.
 
 It is common for landlords to ask for a year’s worth of rent checks in advance, appropriately dated, so they don’t have to ask you for one each month.  This can make obtaining housing a challenge if you do not have a local bank account.  Deposits are typically 50% of the monthly rent. After a year, your apartment should go month-to-month. 

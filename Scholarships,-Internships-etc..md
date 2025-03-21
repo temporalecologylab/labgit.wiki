@@ -28,6 +28,8 @@ additional costs of northern research. Information can be found: [here](https://
 
 **Global Scholarships:**
 
+[Company of biologists](https://www.biologists.com/travelling-fellowships/) "Travelling Fellowships of up to £3,000 to graduate students and post-doctoral researchers wishing to make collaborative visits to other laboratories. These are designed to offset the cost of travel/accommodation and other related expenses. There is no restriction on nationality."
+
 OIV funds graduate students sometimes, [see here](http://www.oiv.int/en/the-international-organisation-of-vine-and-wine/2020-oiv-research-grant-program)
 
 **Internships:**

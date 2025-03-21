@@ -1,3 +1,5 @@
+Some of the best refs are still on the [lab webpage](https://temporalecology.org/resources/). **So be sure to check the lab's resources webpage!**
+
 ### Cross-referencing ...
 
 `\usepackage{xr-hyper}`<br/>
@@ -9,9 +11,19 @@ Don't forget you need aux files on both files for this to work.
 
 Dan found that if you are compiling in RStudio, make sure to check your Preferences because there is a box you must uncheck to prevent RStudio from cleaning-up (IE not making) the necessary .aux files for cross-referencing. 
 
+Also, Lizzie often forgets how to get hyperref to work with this package. You need to load it after the hyper-xr package (in both documents) ... for example:
+
+`\usepackage{xr-hyper}`<br/>
+`\externaldocument{bayesianflowsysupp}`<br/>
+`\usepackage{hyperref}`
+
 ### Adding S (or whatever) to tables, figures
 `\renewcommand{\thetable}{S\arabic{table}}`<br/>
 `\renewcommand{\thefigure}{S\arabic{figure}}`
+
+## Wordcount?
+
+Several options are covered on the [tex FAQ](https://texfaq.org/FAQ-wordcount) ... your text editor may also offer options (for example, for Sublime [see here](https://packagecontrol.io/packages/LaTeX%20Word%20Count#:~:text=Go%20to%20Tools%20%2D%3E%20Word%20Count,file%20if%20nothing%20is%20selected.))
 
 ### Cross reference your line numbers for revision letters!
 Use tex to save yourself from line number hell in revisions! We've been following [this guide](https://seananderson.ca/2013/04/28/cross-referencing-reviewer-replies-in-latex/) ... which is pretty simple. You set up this code in the preamble of letter and main text:
@@ -41,6 +53,7 @@ And for the letter:
 \externaldocument{..//..//..//phencc}
 \newcommand{\lr}[1]{line~\lineref{#1}}
 ```
+Dan B found (in 2023): There is indeed some conflict with the `hyperref` package. And, even if you delete it in some of your documents, if it is present in any of your `\externaldoccument{}`, it will mess things up for all of them. 
 
 Doing a second revision? You can remove your old references with this regexp `\\R{\w*}` 
  and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions).
@@ -66,6 +79,10 @@ A bunch of small weird things Lizzie has had to change ...
 4. Tex this file to check it works (it should).
 5. Voila! That was easy.
 
+### Citations common query: Where do I get style files?
+
+You usually find one on the web. For example, I just googled and [found this handy website.](https://github.com/seananderson/bst), and [here is one more.](https://ctan.org/topic/bibtex-sty?lang=en). I also have included some of the bst files I use in datacodemgmt/latexresources
+
 ### Diff your file
 Sometimes journals want you to show all the changes you made on revision. They suggest color-coding your file or track changes. This is fairly straightforward in Latex. Here's how Lizzie does it:
 
@@ -80,6 +97,27 @@ pdflatex file_diff.tex
 
 To get the ref lines not to wrap I just manually added breaks (`//`) as needed. Not pretty but worked. 
 
+
+
+### I always forget how to diff ...
+
+You can make yourself a diff of two tex files in Terminal (or similar). Just do:
+
+```
+latexdiff old.tex new.tex > diff.tex
+```
+
+And then (critical step here) -- you **compile** the diff.tex file and you get very easy-to-see edits. 
+
+### Other stuff ... 
+
+`\renewcommand{\thesection}{\thechapter\arabic{section}.} % period after section numbers`
+
+`\renewcommand{\figurename}{Fig.} % change figure names to Fig.`
+
+`\usepackage[labelsep=period]{caption} % period instead of a colon after Table`
+
+
 ### To comment out large sections in LaTeX
 
 ```
@@ -92,14 +130,9 @@ I want to comment out.
 \fi
 ```
 
-### Other stuff ... 
+### Non-ASCII character errors
 
-`\renewcommand{\thesection}{\thechapter\arabic{section}.} % period after section numbers`
-
-`\renewcommand{\figurename}{Fig.} % change figure names to Fig.`
-
-`\usepackage[labelsep=period]{caption} % period instead of a colon after Table`
-
+You can either find and remove them (most text editors will do this I think, or try [this link](https://pages.cs.wisc.edu/~markm/ascii.html)) or you can declare an encoding ([more here](https://tug.org/TUGboat/tb39-3/tb123schulz-encoding.pdf)).
 
 ### todo notes
 [This page](https://tex.stackexchange.com/questions/9796/how-to-add-todo-notes) has nice formatting for todo notes.
