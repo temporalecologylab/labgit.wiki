@@ -8,7 +8,7 @@ Software Carpentry's [R for Reproducible Scientific Analysis](https://swcarpentr
 
 While many find they really like the Hadleyverse (tidyverse, dplyr, ggplot2 and on and on) Lizzie is actually not a big fan, nor is Geoff who recommends [this excellent overview](https://github.com/matloff/TidyverseSkeptic/blob/master/README.md) of some issues in the Hadleyverse. Maybe once reading it you too will be [all about that base](https://www.youtube.com/watch?v=yKWGUPy3n3Q) R.
 
-[Dolph maintains a friendly website on how to g et started in R](https://www.zoology.ubc.ca/~schluter/R/)
+[Dolph maintains a friendly website on how to get started in R](https://www.zoology.ubc.ca/~schluter/R/)
 
 Want to learn more about why open source and its history? Check out the [Revolution OS documentary](https://www.youtube.com/watch?v=k0RYQVkQmWU&t=1s)
 

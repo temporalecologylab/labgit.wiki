@@ -17,6 +17,8 @@ Also, Lizzie often forgets how to get hyperref to work with this package. You ne
 `\externaldocument{bayesianflowsysupp}`<br/>
 `\usepackage{hyperref}`
 
+You need hyperref loaded in both documents! In January 2025, I found that I was missing it in the supp and that was causing weird stuff to print (either the entire caption or the word `figure' after the reference number). 
+
 ### Adding S (or whatever) to tables, figures
 `\renewcommand{\thetable}{S\arabic{table}}`<br/>
 `\renewcommand{\thefigure}{S\arabic{figure}}`
@@ -56,7 +58,7 @@ And for the letter:
 Dan B found (in 2023): There is indeed some conflict with the `hyperref` package. And, even if you delete it in some of your documents, if it is present in any of your `\externaldoccument{}`, it will mess things up for all of them. 
 
 Doing a second revision? You can remove your old references with this regexp `\\R{\w*}` 
- and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions).
+ and you can check it works for you [using this regular expression builder](https://content.breatheco.de/en/lesson/regex-tutorial-regular-expression-examples#building-and-testing-regular-expressions). If you are using Sublime, remember to click on the [button](https://sublime-text-unofficial-documentation.readthedocs.io/en/latest/search_and_replace/search_and_replace_overview.html) so it searches RegExp. 
 
 ### Citations
 Lots of people love [biblatex](https://en.wikibooks.org/wiki/LaTeX/Bibliographies_with_biblatex_and_biber). If you use it or end up using it, please add notes here on how to use it!
@@ -170,6 +172,8 @@ There are a lot of great resources to start and handy cheatsheets available, som
 * Alex Douglas also has a great tutorial: [Introduction to R markdown](https://alexd106.github.io/intro2R/Rmarkdown_intro.html)
 * Overleaf's: [Writing Markdown in LaTeX Documents](https://www.overleaf.com/learn/how-to/Writing_Markdown_in_LaTeX_Documents)
 * Xie et al. (2022) also has a great [online book to reference.](https://bookdown.org/yihui/rmarkdown/)
+
+Markdown has limited functionality, so you may need/want to also install Extended Markdown. Here is [info on how to do that in Sublime](https://packagecontrol.io/packages/Markdown%20Extended)
 
 ### knitr
 

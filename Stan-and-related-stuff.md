@@ -1,4 +1,4 @@
-### Stan 
+## Stan 
 
 Spelled with only one capital letter, despite what else you may see.
 
@@ -53,11 +53,11 @@ Lizzie (or someone) need to make a Sweave file to show others how to understand 
 
 [Useful post on how to plot divergences, and deal with divergences due to small values of sigma](https://discourse.mc-stan.org/t/help-reparameterize-gp-model-to-remove-divergent-transitions/26425/22)
 
+[Good post on least squares versus Bayesian linear regression](https://towardsdatascience.com/introduction-to-bayesian-linear-regression-e66e60791ea7)
+
 Lizzie's write-up on the [Bayesian/Stan workflow](https://github.com/lizzieinvancouver/bayesforever/blob/master/misc/bayesworkflow_tempeco.pdf)
 
 Making cool plots [like the eye ones Dan had](https://cran.r-project.org/web/packages/tidybayes/vignettes/tidybayes.html#intervals-with-posterior-violins-eye-plots-stat_eye)
-
-[Good post on least squares versus Bayesian linear regression](https://towardsdatascience.com/introduction-to-bayesian-linear-regression-e66e60791ea7)
 
 [Comparing partial pooling, no pooling and other models with shrinkage plots etc.](https://www.tjmahr.com/plotting-partial-pooling-in-mixed-effects-models/)
 
@@ -65,13 +65,15 @@ Dan Simpson on [conjugate priors](https://dansblog.netlify.app/posts/2021-10-14-
 
 About to start plotting density plots? Check out our notes on histograms instead [here](https://github.com/temporalecologylab/labgit/wiki/R-resources-(starting-up-plus))
 
+[What is lp in Stan output](https://www.jax.org/news-and-insights/jax-blog/2015/october/lp-in-stan-output#)
+
 ## N effective
 
 I used to aim for 10% of samples, but Betancourt explained, "Formally it depends on your inferential goals.  If you’re looking at broad summaries then an effective sample size of a few hundred for all relevant variables is often sufficient, but if you need really precise summaries, such an extreme tail probabilities or corresponding quantiles, then you might need thousands or even ten thousands.
 
 A decent incremental effective sample size, n_eff / iteration of 0.10 or higher, indicates that the sampler is working pretty efficiently.  Conveniently it also means that for Stan’s default of 4000 iterations (1000 iterations from 4 Markov chains) the total effective sample size should hit the 100 heuristic needed for broad summaries."
 
-## See also the Bayes repo
+## See also the Bayes repo 
 
 This covers Bayes reading groups 2018 (UBC) onward. Check out the [wiki](https://github.com/lizzieinvancouver/bayesforever/wiki)
 
