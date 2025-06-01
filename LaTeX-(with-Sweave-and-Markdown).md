@@ -85,7 +85,7 @@ A bunch of small weird things Lizzie has had to change ...
 
 You usually find one on the web. For example, I just googled and [found this handy website.](https://github.com/seananderson/bst), and [here is one more.](https://ctan.org/topic/bibtex-sty?lang=en). I also have included some of the bst files I use in datacodemgmt/latexresources
 
-In Lizzie's install a lot of style files are automatically included and this [website has good info, here showing an example for Nature]{https://www.bibtex.com/s/bibliography-style-nature-naturemag/}.
+In Lizzie's install a lot of style files are automatically included and this [website has good info, here showing an example for Nature](https://www.bibtex.com/s/bibliography-style-nature-naturemag/).
 
 ### Diff your file
 Sometimes journals want you to show all the changes you made on revision. They suggest color-coding your file or track changes. This is fairly straightforward in Latex. Here's how Lizzie does it:
