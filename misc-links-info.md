@@ -17,7 +17,7 @@
 * [Request via UBC document delivery](https://ill-docdel.library.ubc.ca/login)
 
 ## Reviewing
-Some of the discussion [here](https://dynamicecology.wordpress.com/2025/06/10/youre-probably-why-it-takes-so-long-for-your-paper-to-get-reviewed-and-your-excuses-are-bad/) is also good, most especially:
+There's likely good info online. Some of the discussion [here](https://dynamicecology.wordpress.com/2025/06/10/youre-probably-why-it-takes-so-long-for-your-paper-to-get-reviewed-and-your-excuses-are-bad/) is good IMHO (says Lizzie), most especially:
 
 "As an editor, the things I wanted out of a review were:
 - A brief recap of what the reviewer thinks the paper says
