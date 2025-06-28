@@ -24,6 +24,7 @@ There's likely good info online. Some of the discussion [here](https://dynamicec
 - An assessment of novelty and importance
 - A description of any major flaws (i.e. broken science)
 - Some helpful feedback on how to improve the paper (primarily to communicate better or make the results more convincing)
+
 That is probably a more focused list than a lot of people do. I have in a few cases gotten back a document that was edited and marked up as if it was a PhD adviser giving edits of a student’s first draft. Not only is that too much work, but that is actually inappropriate and outside the role of peer review."
 
 ## Travis
