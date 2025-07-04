@@ -28,6 +28,8 @@ Mike's other resources:
 https://betanalpha.github.io/writing/
 https://betanalpha.github.io/assets/case_studies/modeling_and_inference.html Probabilistic Modeling and Statistical Inference (tricky)
 
+Mike also runs a great Discord server on generative modeling. Ask Lizzie for the link.
+
 When you start, we are note going to be asking you to write models de novo, we'll be asking for your help running models, so things to focus on reading up on are diagnostics of Stan models. Some reading on that:
 https://betanalpha.github.io/assets/case_studies/identifiability.html
 https://mc-stan.org/misc/warnings.html
