@@ -91,9 +91,12 @@ Some good links that Lizzie has picked up along the way ...
 * Best [brief explanation](https://arogozhnikov.github.io/2016/12/19/markov_chain_monte_carlo.html) of HMC that I have found 
 * Betancourt [video explaining HMC](https://www.youtube.com/watch?v=jUSZboSq1zg)
 
-## Gaussian processes!
+## Gaussian processes
 
-"Gaussian processes are a powerful approach for modeling functional behavior" (Betancourt) ... "[GPs] are a flexible class of models for which any finite-dimensional marginal distribution is Gaussian, and which can be viewed as a potentially infinite-dimensional generalization of Gaussian distribution" From Bayesian Data Analysis which also says that setting them up as your "prior distribution [for the regression function has] some distinct computational and theoretical advantages."
+> Gaussian processes are a powerful approach for modeling functional behavior
+Betancourt
+> [GPs] are a flexible class of models for which any finite-dimensional marginal distribution is Gaussian, and which can be viewed as a potentially infinite-dimensional generalization of Gaussian distribution" 
+From _Bayesian Data Analysis_ which also says that setting them up as your "prior distribution [for the regression function has] some distinct computational and theoretical advantages."
 
 Want to read more? 
 * Check out Chapter 21 of Gelman et al.'s book `Bayesian Data Analysis' (Third edition), there's an online copy through UBC library.
