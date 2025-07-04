@@ -34,8 +34,8 @@ When you start, we are note going to be asking you to write models de novo, we'l
 https://betanalpha.github.io/assets/case_studies/identifiability.html
 https://mc-stan.org/misc/warnings.html
 
-https://github.com/temporalecologylab/labgit/wiki/Stan-stuff
 https://github.com/temporalecologylab/labgit/wiki/Stats-books-and-links
+
 https://github.com/lizzieinvancouver/bayesforever/wiki/Useful-links
 
 Lizzie (or someone) need to make a Sweave file to show others how to understand rstanarm output. I do have some notes [here](https://github.com/lizzieinvancouver/localadaptclim/blob/main/Analyses/script_stan_glmer.R) for now.
