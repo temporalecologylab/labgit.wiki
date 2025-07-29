@@ -9,6 +9,13 @@
 * [This has lots of color palettes that you can use in your figures](https://colorpalettes.net/category/orange/page/5/)
 * [This is a good way to find the best way to present your data accordingly to what you have.](https://datavizproject.com/)
 
+## Finding some nice color palettes!
+https://www.color-hex.com/color-palettes/
+
+https://colorhunt.co/
+
+
+
 ## Phylogenetics!
 [Luke Harmon and Liam Revell wrote a book that explains it all](https://bio.libretexts.org/Bookshelves/Evolutionary_Developmental_Biology/Phylogenetic_Comparative_Methods_(Harmon))
 
