@@ -16,3 +16,8 @@ Containers in which to grow trees
 Comments from colleagues when Lizzie asked where they buy stuff...
 * Mary said, "I don’t know about our lab coats but I do know we get this kind of stuff from staples, dollar stores, chem stores and amazon. We are a nightmare on pcard reconciliation b/c dollar stores often don’t give itemized receipts, but oh well."
 * Jenn said "I think we bought a lab coat at the UBC bookstore once - no idea about how cost effective it was. And we've ordered paper bags from Staples before, but not sure about the rest of the stuff."
+
+### Chemstores
+
+The chem store is located on the lower floor of Chemistry B Block, South Wing, Room B170 - 2036 Main Mall
+It's kind of like a grocery store, You can just drop by, browse, and buy without preordering!
