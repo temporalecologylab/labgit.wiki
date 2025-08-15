@@ -65,6 +65,9 @@ options(stringsAsFactors = FALSE)
 
 # libraries
 ```
+## Graph gallery
+
+See [R Graph Gallery](https://r-graph-gallery.com/)
 
 ## Visualizing histograms
 
