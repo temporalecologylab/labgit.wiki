@@ -34,6 +34,10 @@ There's likely good info online. Some of the discussion [here](https://dynamicec
 
 That is probably a more focused list than a lot of people do. I have in a few cases gotten back a document that was edited and marked up as if it was a PhD adviser giving edits of a student’s first draft. Not only is that too much work, but that is actually inappropriate and outside the role of peer review."
 
+## Bud/leaf temp R function
+
+My friend Alana Chin says, "This might be a really nice tool to add leaf/bud temp into phenology models. From Matthew Gilbert, who would calculate it right if anyone could." GitHub - MatthewGilbertUCD/RefTleaf: A R function to calculate a Reference Leaf Temperature given environmental inputs https://github.com/MatthewGilbertUCD/RefTleaf 
+
 ## Travis
 
 Someday we could want to want [Travis](https://travis-ci.org/), Will P says "I'm not sure I would use it for anything other than package development, but I find it (combined with something like coveralls for tests) tremendously useful when doing group projects. I have a "I won't merge unless it all passes" rule, which is extremely helpful given GitHub automatically incorporates all that stuff."
