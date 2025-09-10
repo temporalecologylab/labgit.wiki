@@ -77,9 +77,14 @@ A decent incremental effective sample size, n_eff / iteration of 0.10 or higher,
 
 ## See also the Bayes repo 
 
-This covers Bayes reading groups 2018 (UBC) onward. Check out the [wiki](https://github.com/lizzieinvancouver/bayesforever/wiki)
+This covers Bayes reading groups 2018-2021 (UBC). Check out the [wiki](https://github.com/lizzieinvancouver/bayesforever/wiki)
 
 This repo includes Faith's [lovely drawings of normal distributions](https://github.com/lizzieinvancouver/bayesforever/blob/master/Projects/Faith/NormalDistributions.png). More of her drawings on NCP, funnels etc. [one level up](https://github.com/lizzieinvancouver/bayesforever/blob/master/Projects/Faith)
+
+It also has [my ultra-short four-step workflow explanation](https://github.com/temporalecologylab/bayes2020to2021/blob/master/misc/bayesworkflow_tempeco.pdf)
+
+And the OG repo, have some [vocab](https://github.com/lizzieinvancouver/gelmanhill/wiki/Vocabulary)
+
 
 ## MCMC
 
