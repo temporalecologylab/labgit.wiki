@@ -83,7 +83,7 @@ This repo includes Faith's [lovely drawings of normal distributions](https://git
 
 It also has [my ultra-short four-step workflow explanation](https://github.com/temporalecologylab/bayes2020to2021/blob/master/misc/bayesworkflow_tempeco.pdf)
 
-And the OG repo, have some [vocab](https://github.com/lizzieinvancouver/gelmanhill/wiki/Vocabulary)
+And the OG repo, has some [vocab](https://github.com/lizzieinvancouver/gelmanhill/wiki/Vocabulary)
 
 
 ## MCMC
