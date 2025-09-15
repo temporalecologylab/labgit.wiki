@@ -63,7 +63,7 @@ Making cool plots [like the eye ones Dan had](https://cran.r-project.org/web/pac
 
 [Comparing partial pooling, no pooling and other models with shrinkage plots etc.](https://www.tjmahr.com/plotting-partial-pooling-in-mixed-effects-models/)
 
-Dan Simpson on [conjugate priors](https://dansblog.netlify.app/posts/2021-10-14-priors2/) or, as he calls them, 'The crystal deoderant of Bayesian statistics' (okay, this link is no longer working but I loved the post so am leaving the ref here for posteriority and in hopes I find a new version of it or any old version on the way back machine or such)
+Dan Simpson on [conjugate priors](https://web.archive.org/web/20220516085032/https://dansblog.netlify.app/posts/2021-10-14-priors2/) or, as he calls them, 'The crystal deoderant of Bayesian statistics' (okay, this link is no longer working but I loved the post so am leaving the ref here for posteriority and in hopes I find a new version of it or any old version on the way back machine or such). *Link updated from archive*
 
 About to start plotting density plots? Check out our notes on histograms instead [here](https://github.com/temporalecologylab/labgit/wiki/R-resources-(starting-up-plus))
 
