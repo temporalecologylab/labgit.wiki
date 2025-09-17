@@ -1,3 +1,7 @@
+Regression and Other Stories ([link to free PDF](https://avehtari.github.io/ROS-Examples/))
+
+Bayesian Data Analysis, 3rd edition ([link to free PDF](https://sites.stat.columbia.edu/gelman/book/))
+
 [Bayesian Workflow Using Stan (R edition)](http://www.stat.columbia.edu/~gelman/workflow_book/bayes-workflow-book-master/_book/index.html) (in development)
 
 [Modern Statistics for Biology](http://web.stanford.edu/class/bios221/book/)
@@ -27,6 +31,8 @@ Discrete parameters in Stan: [Stan manual](https://mc-stan.org/docs/2_22/stan-us
 [Ecology in Stan](http://stanecology.github.io/ )
 
 Good link on [beta regression](http://mc-stan.org/rstanarm/articles/betareg.html)
+
+See also our wiki page
 
 ### Data visualization 
 Graphical Data Analysis with R -- [This link has most of the code and lots of pictures](http://www.gradaanwr.net/content/) so you can get a LOT out of it by poking around
