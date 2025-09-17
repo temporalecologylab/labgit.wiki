@@ -30,6 +30,8 @@ https://betanalpha.github.io/assets/case_studies/modeling_and_inference.html Pro
 
 Mike also runs a great Discord server on generative modeling. Ask Lizzie for the link.
 
+Bob Carpenter has a [Getting Started page for Bayesian Statistics](https://bob-carpenter.github.io/stan-getting-started/stan-getting-started.html) with a focus on Stan
+
 When you start, we are note going to be asking you to write models de novo, we'll be asking for your help running models, so things to focus on reading up on are diagnostics of Stan models. Some reading on that:
 https://betanalpha.github.io/assets/case_studies/identifiability.html
 https://mc-stan.org/misc/warnings.html
