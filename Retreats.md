@@ -7,3 +7,5 @@ Things to remember:
 * Games
 * Slippers
 * Spices and small kitchen items
+
+[Useful link for team building exercises](https://www.sessionlab.com/library) and/or we can do slideshow karaoke
