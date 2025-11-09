@@ -17,7 +17,7 @@ Also, Lizzie often forgets how to get hyperref to work with this package. You ne
 `\externaldocument{bayesianflowsysupp}`<br/>
 `\usepackage{hyperref}`
 
-You need hyperref loaded in both documents! In January 2025, I found that I was missing it in the supp and that was causing weird stuff to print (either the entire caption or the word `figure' after the reference number). 
+You need hyperref loaded in both documents! In January 2025, I found that I was missing it in the supp and that was causing weird stuff to print (either the entire caption or the word `figure' after the reference number). Here are [some other hints](https://texfaq.org/FAQ-crossref) when working with labels and cross-ref
 
 ### Adding S (or whatever) to tables, figures
 `\renewcommand{\thetable}{S\arabic{table}}`<br/>
