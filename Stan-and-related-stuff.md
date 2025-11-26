@@ -77,6 +77,12 @@ I used to aim for 10% of samples, but Betancourt explained, "Formally it depends
 
 A decent incremental effective sample size, n_eff / iteration of 0.10 or higher, indicates that the sampler is working pretty efficiently.  Conveniently it also means that for Stan’s default of 4000 iterations (1000 iterations from 4 Markov chains) the total effective sample size should hit the 100 heuristic needed for broad summaries."
 
+## Distribution
+
+A good tool to [explore distributions](https://distribution-explorer.github.io).
+In particular, the PDF and CDF plots for each distribution can help set priors based on domain expertise. \
+"_I want a Beta distribution whose mass is mostly concentrated between 0.5 and 2_" and the like.
+
 ## See also the Bayes repo 
 
 This covers Bayes reading groups 2018-2021 (UBC). Check out the [wiki](https://github.com/lizzieinvancouver/bayesforever/wiki)
