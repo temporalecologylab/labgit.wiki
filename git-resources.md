@@ -74,3 +74,7 @@ All your repos should have one of these (in the MAIN folder, for example in ospr
 The lab uses git from terminal or bash (command line, basically). For one, knowing basic Unix is a life skill you will be happy to have, but more importantly are two reasons:
 1. You get a ton of helpful info on what git is doing from using it on the command line. Read those messages! They are handy.
 2. When things go wrong in git you have fix them via command line. It's really bad if you have no idea how to use command line git at this point. Which means these _friendly_ options are actually a little mean as they desert you in your time of need. 
+
+# Leaving git?
+
+Cam Webb told me in 2026: ... [the GitHub] the issues tracker system is truly very good. For code, I switched to https://sourcehut.org/ a few years ago. I really like it.
