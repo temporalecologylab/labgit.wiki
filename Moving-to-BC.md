@@ -74,6 +74,8 @@ For trips outside of Canada, you should check if your extended benefits cover me
 
 Primary care physicians:  access to medical care in Canada is similar to the US under HMOs.  If you do not have a primary care physician, you may still go to a walk-in clinic or emergency room, but to see a specialist you must be referred by your primary care physician (sort of: you can be referred for physical therapy and other things covered just under some extended benefit plans from a walk-in).  Many primary care physicians in Vancouver do not seem to be taking new patients.  If you find one that will, get on their roster immediately. The clinics on campus and environs seem to take new patients more often.
 
+Near UBC is the [the University Village Clinic](https://universityvillageclinic.com/medical), which people in the lab have used.
+
 ## V.  Money
 
 Canadian banks will accept checks from US banks without a fee (while the reverse is rarely true:  most US banks will charge $25-75 for a non US check, even if it is in US dollars).  To get the best exchange rate, use cash or bank drafts rather than personal checks.  Travellers’ checks get a rate nearly equal to cash, while wire transfers lose 1% or more. Note that most banks will hold foreign checks for at least two weeks before making the cash available.
