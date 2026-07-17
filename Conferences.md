@@ -7,3 +7,6 @@ A few guidelines:
 
 ## Conferences people have gone to ...
 * [North American Congree for Conservation Biology](http://scbnorthamerica.org/index.php/naccb-2020/)
+
+## Funding for conferences
+Some funds suggested under [Expenses](https://github.com/temporalecologylab/labgit/wiki/Expenses).
