@@ -10,7 +10,9 @@ Here's my (Lizzie's) experience with Spoonflower in June 2022. You should follow
 
 The poster was $22 USD or $28 CAD. Base shipping of 7-9 days is $3 USD or $3.77 CAD. Cheap! I ordered on 3 June to get it by 16 June was an additional $19 USD or about $24 CAD so I just ordered rush (guaranteed by 13 June for an additional $34 USD beyond the base $3 price, or $41 additional CAD; I did rushed so I would have time to print it elsewhere if there were issues). 
 
-Basically, if you need your poster soon, then UBC printing may be a fair price; if you can plan ahead Spoonflower is cheap and of super high quality! 
+Basically, if you need your poster soon, then UBC printing may be a fair price; if you can plan ahead Spoonflower is cheap and of super high quality!
+
+If you don't need a fabric poster, Deirdre also shared that you can print your poster at BRC with a very cheap price (20 CAD for a paper poster and 27 CAD for a plastic one). You can find more details [here](https://zoology.ubc.ca/resources/computing-zcu/printing). 
 
 ## Some info on poster design
 
