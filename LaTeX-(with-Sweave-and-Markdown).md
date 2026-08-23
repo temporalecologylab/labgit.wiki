@@ -27,6 +27,9 @@ You need hyperref loaded in both documents! In January 2025, I found that I was 
 
 Several options are covered on the [tex FAQ](https://texfaq.org/FAQ-wordcount) ... your text editor may also offer options (for example, for Sublime [see here](https://packagecontrol.io/packages/LaTeX%20Word%20Count#:~:text=Go%20to%20Tools%20%2D%3E%20Word%20Count,file%20if%20nothing%20is%20selected.))
 
+There is also this website that gives the count per section:
+https://app.uio.no/ifi/texcount/online.php
+
 ### Cross reference your line numbers for revision letters!
 Use tex to save yourself from line number hell in revisions! We've been following [this guide](https://seananderson.ca/2013/04/28/cross-referencing-reviewer-replies-in-latex/) ... which is pretty simple. You set up this code in the preamble of letter and main text:
 
