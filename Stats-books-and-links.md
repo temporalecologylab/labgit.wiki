@@ -2,7 +2,7 @@ Regression and Other Stories ([link to free PDF](https://avehtari.github.io/ROS-
 
 Bayesian Data Analysis, 3rd edition ([link to free PDF](https://sites.stat.columbia.edu/gelman/book/))
 
-[Bayesian Workflow Using Stan (R edition)](http://www.stat.columbia.edu/~gelman/workflow_book/bayes-workflow-book-master/_book/index.html) (in development)
+[Bayesian Workflow (using Stan)](https://avehtari.github.io/Bayesian-Workflow/) (published, PDF free from link)
 
 [Modern Statistics for Biology](http://web.stanford.edu/class/bios221/book/)
 
