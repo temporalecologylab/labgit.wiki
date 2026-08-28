@@ -104,7 +104,27 @@ pdflatex file_diff.tex
 
 To get the ref lines not to wrap I just manually added breaks (`//`) as needed. Not pretty but worked. 
 
+### I hate wrapfigure but I also need it from time to time ...
 
+I still have no idea how to use wrapfigure successfully I do know that:
+* It is really bad to use it around lists etc.
+* It is best if you put it before a long paragraph of text since it is bad with paragraph breaks. 
+
+Here's some code that runs:
+```
+\setlength{\intextsep}{6pt} 
+\begin{wrapfigure}{r}{0.35\textwidth} % get the brackets right! I have messed this up before...
+\centering
+\includegraphics[width=0.33\textwidth]{figs/metree.png} % adding `width=` here should make it actually stay within the text margins, I think
+\caption{An example of a tree.} 
+\label{fig:onetree}
+\end{wrapfigure}
+```
+And maybe you need the package, and you maybe want a smaller caption font...
+```
+\usepackage{wrapfig}
+\usepackage[font=small,labelfont=bf]{caption}
+```
 
 ### I always forget how to diff ...
 
