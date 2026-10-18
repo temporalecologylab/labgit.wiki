@@ -163,10 +163,11 @@ You can either find and remove them (most text editors will do this I think, or 
 
 ### Need Arial or similar?
 Lizzie worked on this for a grant in 2026; the preamble I settled on was:
-
-`\usepackage[T1]{fontenc}`
-`\usepackage[scaled=1.05]{helvet} % as close as physically possible to get to 11 pt Arial in LaTex (pdftex)`
-`\renewcommand{\familydefault}{\sfdefault}`
+```
+\usepackage[T1]{fontenc}
+\usepackage[scaled=1.05]{helvet} % as close as physically possible to get to 11 pt Arial in LaTex (pdftex)
+\renewcommand{\familydefault}{\sfdefault}
+```
 
 In the end I used `scaled=1.05` because it puts it closer to Word, but the goal is no more than 6 lines per inch (which I figured out later) so now I think `scaled=1` would have worked. Double check the guidelines and a print out.
 
