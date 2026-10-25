@@ -21,3 +21,7 @@ What's the minimum font? 24 pt is recommended by [UCLA guidelines](https://guide
 Also, here's a website that has some nice [walk-throughs of alternative poster designs that work and why](https://www.animateyour.science/post/best-examples-of-scientific-posters), and [this website](https://guides.nyu.edu/posters), which just contrasts good and bad. 
 
 This [website has a long video](https://catalyst.harvard.edu/writing-communication-center/poster-design/) and [good handout](https://catalyst.harvard.edu/wp-content/uploads/2025/02/qualities_of_a_strong_poster_handout_harvard_catalyst.pdf) on poster design. It links to [VIZBI](https://www.vizbi.org/Posters/2026) which has a poster section and is very handy (even if more molecular focused). 
+
+## How much can I spend printing my poster?
+
+The lab usually can generally up 40 CAD for printing; if you expect printing to cost more, please get approval beforehand. 
